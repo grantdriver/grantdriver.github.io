@@ -1,0 +1,145 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Laundry: Sorting, Care Tags, and Folding</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#0b1f4d;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf7ee;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde8a6}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#dbe5f5;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#0b1f4d;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#1d4fa3;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#1d4fa3;
+  box-shadow:0 10px 0 #0b1f4d;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#1d4fa3}
+.pill{display:inline-block;background:#ffc82e;color:#0b1f4d;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#1d4fa3;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#1d4fa3;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde8a6;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#1d4fa3;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#1d4fa3;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde8a6;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#0b1f4d}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#1d4fa3;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#1d4fa3;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#0b1f4d;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde8a6;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #1d4fa3;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #0b1f4d;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#1d4fa3;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#1d4fa3;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>
+section.L2{--fs:31px}
+section.gameslide .vid .url a.gamelink{color:#1d4fa3;text-decoration:underline}
+section.gameslide .vid .qr img{width:270px;height:270px}section.gameslide .vid .qr{padding:12px}
+.docwrap{display:flex;gap:.7em;flex:1;min-height:0}
+.doc{flex:1.35;background:#fff;border:2px solid #b9c4d6;border-radius:10px;padding:.5em .75em;font-size:.66em;line-height:1.32;box-shadow:0 4px 12px rgba(11,31,77,.08);overflow:hidden}
+.doc .dh{font-weight:800;font-size:1.12em;border-bottom:3px solid #f2b705;padding-bottom:.15em;margin-bottom:.3em}
+.doc .dm{font-size:.86em;color:#4a5876;font-weight:600;margin-bottom:.25em}
+.doc p{margin:.22em 0}
+.doc table{border-collapse:collapse;width:100%;margin:.25em 0;font-size:.95em}
+.doc td,.doc th{border:1.5px solid #8d99ad;padding:.18em .4em;text-align:left;vertical-align:top}
+.doc th{background:#eef3f8}
+.doc ul{margin:.2em 0 .2em 1.1em;padding:0}
+.doc .sig{margin-top:.3em;font-style:italic}
+.dqs{flex:1;display:flex;flex-direction:column;gap:.4em}
+.dqs .q{background:#fff;border:2px solid #f5d36a;border-radius:14px;padding:.4em .6em;font-size:.66em;font-weight:600;line-height:1.3}
+.dqs h3{margin:0 0 .2em;font-size:.72em}
+.scn{display:flex;flex-direction:column;gap:.45em}
+.scn .sit{background:#fff7dc;border:2px solid #f5d36a;border-radius:16px;padding:.45em .75em;font-size:.8em;font-weight:600;line-height:1.3}
+.scn .op{background:#fff;border:2px solid #cfdcf0;border-radius:14px;padding:.35em .7em;font-size:.74em;font-weight:600;line-height:1.28;display:flex;gap:.5em}
+.scn .op .k{color:#1d4fa3;font-weight:800}
+.rub{border-collapse:collapse;width:100%;font-size:.6em;background:#fff}
+.rub td,.rub th{border:2px solid #b9c4d6;padding:.3em .5em;vertical-align:top;text-align:left}
+.rub th{background:#eef3f8;font-weight:800}
+.rub td:first-child{font-weight:700;width:22%}
+section.docslide .docwrap{align-items:stretch}
+section.docslide .doc{font-size:.74em;display:flex;flex-direction:column}
+section.docslide .dqs .q{font-size:.62em}
+</style></head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🧺</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</span></div><h1 class='big'>Laundry: Sorting, Care Tags, and Folding</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Lesson Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Learn + Document</span><span class='tm'></span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Practice, Game + Project</span><span class='tm'></span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'></span><span class='mn'>15 min</span></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Warm-Up &amp; Objective</h1><div class='uline'></div><div class='rows'><div class='card'><b class='hl'>Objective:</b> I can read laundry care tag symbols, sort clothes by color and care needs, and fold a towel and a T-shirt with a quality check.</div><div class='card'><b class='hl'>Warm-up:</b> What could happen if a sweater that says “hand wash” goes into a hot dryer?</div><div class='card'>Warm-Up → Review → Learn → Document → Practice → Game → Project → Wrap-Up</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Lesson: Sweeping by Myself</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>What are the 4 problem-solving steps?</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>How do you know if a solution worked?</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🏷️</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Reading Care Tag Symbols 🏷️</h1><div class='uline'></div><div class='grid2'><div class='card'><div class='mini'><span class='ic'>🛁</span></div><div><h3>Wash tub</h3><div class='sub'>Dots show water temperature: 1 cold, 2 warm, 3 hot.</div></div></div><div class='card'><div class='mini'><span class='ic'>✋</span></div><div><h3>Hand wash</h3><div class='sub'>Wash gently by hand, not in the machine.</div></div></div><div class='card'><div class='mini'><span class='ic'>🌀</span></div><div><h3>Dryer circle</h3><div class='sub'>Dots show heat; an X means do not tumble dry.</div></div></div><div class='card'><div class='mini'><span class='ic'>❌</span></div><div><h3>X over a symbol</h3><div class='sub'>Do not do that action, such as no bleach.</div></div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🧺</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Laundry Routine 🧺</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span><b class='hl'>Check pockets</b> for tissues, coins, and pens.</span></div><div class='st'><span class=n>2.</span><span><b class='hl'>Read care tags</b> for special instructions.</span></div><div class='st'><span class=n>3.</span><span><b class='hl'>Sort</b> into lights, darks, and special-care items.</span></div><div class='st'><span class=n>4.</span><span><b class='hl'>Wash and dry</b> following the tags.</span></div><div class='st'><span class=n>5.</span><span><b class='hl'>Fold</b> and put away; check edges line up.</span></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='docslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Real-World Document</span></div><h1 class=''>Read Sample Laundry Care Tags</h1><div class='uline'></div><div class='docwrap'><div class='doc'><div class='dh'>Laundry Care Tags · Symbol Guide and Sample Tags (practice sample)</div><div class='dm'>Care tags use symbols for washing, bleaching, drying, and ironing. Practice samples only.</div><table><tr><th>Symbol</th><th>Meaning</th><th>Symbol</th><th>Meaning</th></tr><tr><td>Tub with water</td><td>Wash</td><td>Square with circle</td><td>Tumble dry</td></tr><tr><td>Dots in tub (• / •• / •••)</td><td>Cold / warm / hot water</td><td>Dots in circle</td><td>Low / medium / high heat</td></tr><tr><td>Triangle</td><td>Bleach (X = do not bleach)</td><td>Iron</td><td>Iron (X = do not iron)</td></tr><tr><td>Hand in tub</td><td>Hand wash</td><td>X over any symbol</td><td>Do not do this</td></tr></table><p><b>Tag 1 · T-shirt:</b> tub with one dot · triangle · square with circle and one dot</p><p><b>Tag 2 · Sweater:</b> hand in tub · X over square with circle · iron with one dot</p><p><b>Tag 3 · Towel:</b> tub with two dots · triangle with X · square with circle and two dots</p></div><div class='dqs'><h3>Read and analyze</h3><div class='q'>How should the sweater be washed and dried?</div><div class='q'>Which item should not be bleached?</div><div class='q'>What water temperature does the T-shirt tag show?</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Video</span></div><h1 class=''>🎬 Video: Doing Laundry using a Washer and Dryer</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeAQAAAADlUEq3AAACmElEQVR4nO2bTWrgMAxGn8aBWSYwB+hR0puVuVlyoAFnWUj4ZiHbSdpNaacdF6RFyM9bCIRsf5Ji4s12/Hg7CwF/DYyWdidJWsYdSTtAErPfAYx7Jz4HfDMtoyRpR8pJMMrjpgUoH0poO/E54JfwYWYTsD7saOEwIMmechLrBKxm9vluBPwueLg+bAaMScAxCHZszsdXuBHwP4O1bGZm9lOs02H/y42A32wD4EkHkHYDENsvTz+t0x+Y9dluBPwR2JNuAMZn0zLusD48m35PhTEzM3vsyeeAmw0twYBtaBtfksGAzZn2PfRgjzCedFD1oDJFV8w6laHrik58DvhmrujnU8znpvLHHVf0c/bHTnwO+GaSJOYMWkiqJZpUsnEZS2iZIwe7hOs66ZUYiTmX4Ll5cgKRg53Ct2WTti2O0nmp5baIYI9wrYvm5EtpTcQSWkf8LiLYJVzL1tzWU8b67vwQ+2CfcA1PTgJSO7WcuqJdIoJdwr7xnV1BXzF9FfUWU1LjOvE54Jtd9kHG0tctiZgr41ojItglfEm6cu4se96l9du0fSc+B3yH14d2dNnMWKckv7AN2CPl7rPdCPiD8Ga1F7gNMOfDSiL6o3frO/M5YKDW0k49WNqFZ32tFLpjH+wU5npqaUNOLaD1LOqtik58DvhmWsZSDa3Bq+9aebs0KCKCXcLX/mApiVYVeBkVJSkUfadw7eveSmunji+H1BLaTnwO+GavZrbbSabWs8+KTSc+B/wCbsJ9reNOzPkwe2yHGLaBUBOdwvfd7+wk1Un8xak4i34feJ2SXNGzDdhTTvJJ/MjBPuHXOSi9VPSl2RQ52CV8/3cJbhMz1+mniGCn8H1EpsiKMu50aUso9sFeYYt/eL85/BeqqGEzHKFzGAAAAABJRU5ErkJggg=='><div class='qcap'>Watch video</div></div><div class='info'><div class='ln'>Length: 3:40 (play 0:24–1:29)</div><div class='ln'>Shows collecting laundry, checking pockets, and sorting. Supports reading care tags and sorting.</div><div class='ln'>Watch for: what the person checks before sorting and how the clothes are sorted.</div><div class='url'>https://www.youtube.com/watch?v=ot_6bEP8vL4&amp;t=24s</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Optional Choice Board</span></div><h1 class=''>Optional Choice Board: Laundry Sorting</h1><div class='uline'></div><div class='cols'><div class='card col' style='border-color:#1d4fa3'><div class='ch' style='background:#1d4fa3;color:#ffffff'>☐ Option</div><div class='ci'>👕 White T-shirt</div><div class='ci'>👖 Dark jeans</div><div class='ci'>🧶 Hand-wash sweater</div></div><div class='card col' style='border-color:#f2b705'><div class='ch' style='background:#f2b705;color:#0b1f4d'>☐ Option</div><div class='ci'>🧦 Black socks</div><div class='ci'>🛏️ White towel</div><div class='ci'>👔 Dry-clean shirt</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 1 of 3: Care tag decision</h1><div class='uline'></div><div class='scn'><div class='sit'>A sweater tag shows a hand in a tub and an X over the dryer symbol. What should you do?</div><div class='op'><span class='k'>A.</span><span>Wash it in hot water and dry it on high.</span></div><div class='op'><span class='k'>B.</span><span>Hand wash it and lay it flat or hang it to dry.</span></div><div class='op'><span class='k'>C.</span><span>Skip washing it forever.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>Hand wash it and lay it flat or hang it to dry</h1><div class='why'>The hand-wash symbol and the X over the dryer mean no machine wash and no tumble dry.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 2 of 3: Sorting colors</h1><div class='uline'></div><div class='scn'><div class='sit'>A new red shirt is washed with white socks. Afterward, the socks look pink. What most likely happened, and how can it be prevented?</div><div class='op'><span class='k'>A.</span><span>The socks got old; nothing can prevent it.</span></div><div class='op'><span class='k'>B.</span><span>The red dye bled onto the socks; sort new bright colors with similar colors.</span></div><div class='op'><span class='k'>C.</span><span>The dryer was too hot.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>The red dye bled; sort bright colors separately</h1><div class='why'>New bright items can bleed dye, so sort by color.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 3 of 3: Pocket check</h1><div class='uline'></div><div class='scn'><div class='sit'>You forget to check pockets, and a tissue goes through the wash. What happens, and what should you do next time?</div><div class='op'><span class='k'>A.</span><span>Nothing happens.</span></div><div class='op'><span class='k'>B.</span><span>Tissue bits stick to clothes; check every pocket before washing.</span></div><div class='op'><span class='k'>C.</span><span>The clothes get cleaner.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>Tissue bits stick to clothes; check pockets next time</h1><div class='why'>Checking pockets is the first step of the laundry routine.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Care Tags and Laundry Sorting</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADTElEQVR4nO2cQW7cMAxFH2sBWcpADpCjKDfokYoeqTewj5IDDCAvB5DBLkR57HTRGaCZ2ga5MBxLD7CgkcRP0hHlMZu/PQiAE/si0GG509ypDrHYs6QF1Qw6xNI6xbLPcTjxgOkQVVW11DuSLpcMtcEuqjr4nJ+DmEWkbw9GEWHsgbHvVN7ZNDzxrZx4CjEFSBlIHwFgFv0pL1p/Av/trZz4x0RY3af82m7rAd4VWT174ls58ZXE+jyvPhyLI3dr8PP8ZMQkIiIBxrerQLxKa5yXkx1ERETedzwOJ+60QFop9E5JHwFJmfpUUp6twcz1+eGJrVYzGa6qpepz6wJVqZPU9/bDE/WcroIcgKTNBjA3nnhr9Tk/PIE5bWCBt7rsMyvPrfbT3KnH4c5A2Fym3H1e2H8E6Cwyu89xOPGA2fqFpsa2Wm2IqlWuJ9dqJyECMIud1lOPwizVeYdQJH2EAnQqTK9FUna//fBE29tbTKZ5c7bVVw/efDg/z89C1GD69GIb/ACo5lnqTI896DCJkPLsOZZTEKa7gSWXagvblvgtHFMPdV/nhyeWhX2LtHVqv4NFlbNKrPucH56o+nwVeklqPvqnu8Wh3+c4nLjfAin3okxdK3+aXu1kH/sLjH1GR1kR+xyHEw9Yy6DSat8A0uLLbxtUfW8/PlH1OdAVxveuSNI53BKqknQOkn51BeIlPOutnPhKotW9xlIv68g7Swamenh+np+DCBAzAGoiPWYY+6xCvAQhXoKOfVd7C3Gn43DiAVvVt1v+vGVbmiDnFm/3ONxJiBZYlR81W3q1EBxTK3lNtzRM3u84nLjXLHOGrfPP+fPBouzY78DX+fEJm2mzspRFrc3S6eCx11MQLU0OtCi7atXsdfbzprPr8xMQrNbzAMskmzhrlRKrspl9jsOJR4hRzKqPPr41b7267JMIFrYBxn6343DiXlv0+WxfMaVhBqbeQu1QghDNb3d9fgaiqfLY3LdqrQrO/Pb6zPPn5yA2c55bKmUA7Pvz1cVjr+cgwuYvy7HUiCsTQCyB8btCPdR9bz8HcSuMuQpML7p8vwDQqbxPof4LAh32PA4n7rRNvN3q29s3DWVV8+717achRP/eZ2Ne33544je1LdhXlD9kJwAAAABJRU5ErkJggg=='><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play on the big screen or on Chromebooks.</div><div class='ln'>Justify step: explain WHY your answer fits before or after you tap.</div><div class='ln'>Local copy: cycle-a-transitions-u2-l11-L3-game.html (same folder as this deck)</div><div class='url'><a class='gamelink' href='https://ferndaleinclusion.com/games/cycle-a-transitions-u2-l11-L3-game.html' target='_blank' rel='noopener'>https://ferndaleinclusion.com/games/cycle-a-transitions-u2-l11-L3-game.html</a></div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>My Clean-Up Routine Binder · Laundry Page</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>🏷️ Read the care tag symbols.</span></div><div class='st'><span class=n>2.</span><span>🎨 Sort by color and care needs.</span></div><div class='st'><span class=n>3.</span><span>👕 Fold a towel and a T-shirt.</span></div><div class='st'><span class=n>4.</span><span>📝 Write your laundry page, then self-check.</span></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Strong Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>🏷️ Care tags tell you how to wash and dry each item.</div><div class='ln'>🎨 Sort by color and special care needs.</div><div class='ln'>➡️ Next lesson: Skills Circuit</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 11</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Job Applications</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#1c2f4f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf8f1;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde9a9}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#cfe8e4;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#1c2f4f;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#2f9e97;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#2f9e97;
+  box-shadow:0 10px 0 #1c2f4f;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#2f9e97}
+.pill{display:inline-block;background:#ffc82e;color:#1c2f4f;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#2f9e97;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#2f9e97;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde9a9;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#2f9e97;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#2f9e97;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#1c2f4f}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#2f9e97;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#2f9e97;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#1c2f4f;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #2f9e97;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #1c2f4f;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#2f9e97;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#2f9e97;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>
+section.gameslide .vid .qr img{width:260px;height:260px}section.gameslide .vid .qr{padding:12px}
+.docwrap{display:flex;gap:.8em;align-items:stretch;flex:1;min-height:0}
+.doc{flex:1.35;background:#fff;border:2px solid #b9c6dc;border-radius:10px;padding:.55em .8em;font-size:.8em;line-height:1.34;box-shadow:0 4px 12px rgba(11,31,77,.08);overflow:hidden;align-self:flex-start}
+.doc .dh{font-weight:800;font-size:1.12em;border-bottom:2px solid #1c2f4f;padding-bottom:.2em;margin-bottom:.35em;display:flex;justify-content:space-between;gap:.5em}
+.doc .dh .tag{font-size:.72em;font-weight:700;color:#2f9e97;white-space:nowrap}
+.doc .dl{margin:.18em 0;font-weight:500}
+.doc table{border-collapse:collapse;width:100%;margin:.25em 0;font-size:.95em}
+.doc td,.doc th{border:1.5px solid #8d9bb5;padding:.18em .4em;text-align:left;vertical-align:top}
+.doc th{background:#eef3f8}
+.doc .sig{margin-top:.35em;font-style:italic}
+.dqs{flex:1;display:flex;flex-direction:column;gap:.4em;align-self:flex-start}
+.dqs .q{background:#fff;border:2px solid #f5d36a;border-radius:14px;padding:.35em .6em;font-size:.7em;font-weight:600;line-height:1.3}
+.dqs .qh{font-size:.66em;font-weight:800;color:#2f9e97}
+table.lt{border-collapse:collapse;width:100%;font-size:.64em;background:#fff}
+table.lt td,table.lt th{border:2px solid #b9c6dc;padding:.3em .5em;text-align:left;vertical-align:top;font-weight:600}
+table.lt th{background:#1c2f4f;color:#fff}
+.rub{display:flex;gap:.8em}
+.rub .card{flex:1}
+.rub h3{margin:0 0 .3em;font-size:.8em}
+.rub .ri{font-size:.62em;font-weight:600;margin:.25em 0;line-height:1.3}
+.scen{background:#fff;border-left:8px solid #2f9e97;border-radius:12px;padding:.45em .8em;font-size:.7em;font-weight:600;line-height:1.32;margin-bottom:.45em}
+</style>
+</head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>📝</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle B · Transitions Level 3 · Unit 4 · Lesson 5</span></div><h1 class='big'>Job Applications</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Lesson Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Learn + Document</span><span class='tm'></span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Problem Solving, Game + Project</span><span class='tm'></span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'></span><span class='mn'>15 min</span></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 4 · Lesson 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Warm-Up &amp; Objective</h1><div class='uline'></div><div class='rows'><div class='card'>Why do employers ask applicants to fill out an application? What could happen if information is missing?</div><div class='card'><b class='hl'>Objective:</b> I can complete a practice job application accurately, including availability and references.</div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 4 · Lesson 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Lesson: Drafting My Resume</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>What is an action word? Give an example.</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>What do you check when editing a resume for clarity?</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 4 · Lesson 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Parts of a Job Application 📝</h1><div class='uline'></div><table class='lt'><tr><th>Part</th><th>What to write</th><th>Accuracy tip</th></tr><tr><td>Personal information</td><td>Name, address, phone, email.</td><td>Check spelling and numbers.</td></tr><tr><td>Position</td><td>The job you are applying for.</td><td>Use the title from the posting.</td></tr><tr><td>Availability</td><td>Days and times you can work.</td><td>Be honest about your schedule.</td></tr><tr><td>Education</td><td>School name and program.</td><td>Write the full school name.</td></tr><tr><td>Experience</td><td>Jobs, volunteering, class jobs.</td><td>Use short action-word lines.</td></tr><tr><td>References</td><td>Name, relationship, phone (not family).</td><td>Ask permission before listing someone.</td></tr></table></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 4 · Lesson 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>✅</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Checking an Application ✅</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span><b class='hl'>Read</b> every question before writing.</span></div><div class='st'><span class=n>2.</span><span><b class='hl'>Fill</b> each blank or write “N/A” if it does not apply.</span></div><div class='st'><span class=n>3.</span><span><b class='hl'>Check</b> phone numbers, email, and spelling.</span></div><div class='st'><span class=n>4.</span><span><b class='hl'>Check</b> availability and references are complete.</span></div><div class='st'><span class=n>5.</span><span><b class='hl'>Sign</b> only if the application asks for a signature.</span></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 4 · Lesson 5</div><div class='band'></div></section><section class='docslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Real-World Document</span></div><h1 class=''>Read a Sample Practice Application</h1><div class='uline'></div><div class='docwrap'><div class='doc'><div class='dh'><span>Sample Practice Application: Riley T.</span><span class='tag'>Sample · practice only</span></div><table><tr><th>Question</th><th>Riley’s answer</th></tr><tr><td>Name</td><td>Riley T.</td></tr><tr><td>Phone / Email</td><td>555-0163 / riley.t@example.com</td></tr><tr><td>Position applied for</td><td>Stock Helper</td></tr><tr><td>Availability</td><td>After school and weekends</td></tr><tr><td>Education</td><td>Ferndale High School</td></tr><tr><td>Experience</td><td>School store volunteer: stocked shelves</td></tr><tr><td>Reference 1</td><td>Ms. Grant, school store supervisor, 555-0188</td></tr><tr><td>Reference 2</td><td>(blank)</td></tr></table><div class='sig'>Note: Please list two references who are not family members.</div></div><div class='dqs'><div class='qh'>🔎 Read closely, then discuss:</div><div class='q'>Which position is Riley applying for?</div><div class='q'>When is Riley available to work?</div><div class='q'>What is missing on Riley’s application?</div><div class='q'>Why should references not be family members? Explain.</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 4 · Lesson 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Video</span></div><h1 class=''>🎬 Video: Filling out Job Applications</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeAQAAAADlUEq3AAACgElEQVR4nO2bS4rbQBCGv4oavGxDDjBHkY4uHcUHCEjLAYk/i36oNbOZTGLTgapFu2V9i4KiXE+b+LIcP77OgsOvgdF83uKOZgZpBqQVJO3lfdw70dnhi2iOkqQ9W2tUkTlKyar50S3YK3yY2R1Y7CbNW8DMArAFbAJYzOz5ajj81/C4HsbytsOoeqwvV8Ph78Nxx6bycN5erYbDfwoPklZgsYD0MIOtHpBi4/PVcPhb8Odc9PORxTOZLmHUyEqOfsTzOF+7BXuEKfXCDuM61BqiHJLEqOSNnejscCshfSzTIJY7BhhA2C3d4q8gtp8eB/uFx8dNEN+tuFp2OoiqLbfD68FeYXL0WwelAy63bMZBnsl0Cqdc9EMwTBFRKSyWdMbjYJ8w2VAMyi3RarySgWarug/2Cbf14NUHi92kkqS6BXuE8zjp9LyZbMt8rBXxerBL+DQPZ8w7i/l0K43uTnR2+CLNXPeDGetsQvI42C+czVO6Lu1QflypYRHvyfQKZ6cbJeVZYJ3MN4VEylTdgj3CJRdtrHWRUXttfrsFe4Rpar/0K1oT0tY5vZroGF7uh6VNmHEdZBOQ09DtJlJLNL57X7RXODAKbBQYDCmLMeIRIK7AdkeLDTJiLzo7fJEU+GreWbZE83wwQ9HrwW7hdkbfVPSnxGpLj4OdwotlAUDzFspqU0pNj3PnqRudHW7ksrPdzibOznbexHcf7BYuO9tsAZa3dmkUNjOb8sJaRzo7XCRcng6DeATBjmAHGHZjC/tz1XD4n8DLfRDj45aKQpu2UPdFD7OpS50dvsTBFaBOKfJ3eWPGu2qdwped7bJqUUaDTSHhs4leYfP/8P7n8G9n7meXr5yOMgAAAABJRU5ErkJggg=='><div class='qcap'>Watch video</div></div><div class='info'><div class='ln'>Length: 6:09</div><div class='ln'>Shows how to fill out a job application carefully and completely.</div><div class='ln'>Watch for 1 idea you can use in your work today.</div><div class='url'>https://www.youtube.com/watch?v=wfUTZzDhGC0</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 4 · Lesson 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Problem Solving</span></div><h1 class=''>Scenario: A Rushed Application</h1><div class='uline'></div><div class='scen'>📄 Avery is filling out an application for a café job. Avery writes “anytime” for availability but cannot work mornings. Avery also lists a cousin as a reference and leaves the phone number blank. The application is due soon.</div><div class='steps'><div class='st' style='font-size:.78em'><span class='n'>1.</span><span>What problems are on Avery’s application?</span></div><div class='st' style='font-size:.78em'><span class='n'>2.</span><span>List two things Avery should fix first. For each, explain why.</span></div><div class='st' style='font-size:.78em'><span class='n'>3.</span><span>What should Avery write for availability, and how can Avery check the application before turning it in?</span></div></div><div class='note'>Problem-solving steps: Identify the problem → Compare options → Decide → Check → Explain.</div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 4 · Lesson 5</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Match Questions to Answer Types, Then Justify</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADMElEQVR4nO2cUYqkQAyGv6zCPCrsAeYo9s2GuZkeZQ8wUD42KNmHSqrseVhG2OlVN/XQoPiBRSqVP0nZouwb64+dAARxNGISGzC3MEkLsApTD3LLj63+UH/YeQSxg+hUVXXxO92CSN+ovKVVdGQVuQGqqqrjgecRxA5iFZEemF4XYBZhSMAkLyo3gKkHJhF55lsF8RxiFXlLjeYNftAFfZeWvAT+3VsF8XeJ9uGqUaG7C8MITNIsMqSfC1P/8dy3CuI7iRZoFFjztU59Upn6j1anGyjchSGtMOjz3iqIbyZmEZGi1mEVHQHo7lm863sPWbbfDjyPIL46tI6xW1BNjRaNnoO6S/us7485jyB2DB07S9NUU6NAY6nb4Pnb9pGw+fmJjaWhW9y+7tgM7vYM+SdsfnoCHf0HqrlT9um88+fn8trowuanJ1BNwJAazQn5COjYqepYdnk683Mdw+bnJ/CNe6Hu7bYOSj12SCWoh83PT5h9S9E9+3m5l+P52EU8vxCBG3TB1HoCoFGzftnbXeYdcx5B7BhVqtm2vhFtZUUkMMOHzc9PFA23TcMf+quNn6rocs5+zHkEsWOYPM+63Vy8bvD2iEf2sPkViKrH8VzNi3GjZ+p52AYfNj89YWE7+3lqclZuuTjg8q3k7GHzyxBTby01+5lb5E0XdJxFzNntAM2h5xHEV0aO5xbUwRNyl2/m8Rbyo8dyBWKj270Op9sqbGm0YDE+bH56glpkq3W4GsUfyjHRP78GYTbHN3Mv0XidxsSd6fvw8ysQm0aabeFdKbb6YnjopIfNT09sq2/Dxru9KDvyaR2EzU9PbA7GUMO29c8fqvHecz3mPILYMSxOA5ujEZ6XffqcIc7DXYL4fO51W4AtXfPs+0Q8vwbhLk4N4IDn4n5vczgybH56ooUuAawt061RyZ+rzL0AL+Xj9EZhflF50lsF8d2Ef5dKdxcARF5V7TsWeVG5zSJy6+5Rb78g0Wj+44Hhl0i+LBouy/j3/hTzCOKPo/bPrdtSLjdJeu2kRzw/P+EG1eXxpHstzLhkj/75VYitbq/yvBg+l9prJhd+fgFC4n+j/jviNymjEevfpFHHAAAAAElFTkSuQmCC'><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play on Chromebooks or the big screen.</div><div class='ln'>After each answer, a justify step asks you to explain your reason.</div><div class='ln'>Local copy: cycle-b-transitions-u4-l05-L3-game.html (same folder as this deck)</div><div class='url'>https://ferndaleinclusion.com/games/cycle-b-transitions-u4-l05-L3-game.html</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 4 · Lesson 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>My Application Page</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>Complete the practice application.</span></div><div class='st'><span class=n>2.</span><span>Include availability and two references.</span></div><div class='st'><span class=n>3.</span><span>Check for missing or incorrect information.</span></div><div class='st'><span class=n>4.</span><span>Complete the self-check rubric and revise one part.</span></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 4 · Lesson 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Self-Monitoring</span></div><h1 class=''>Self-Check Before You Finish</h1><div class='uline'></div><div class='rub'><div class='card'><h3>✅ Self-check rubric</h3><div class='ri'>☐ I completed each part.</div><div class='ri'>☐ I wrote accurate availability.</div><div class='ri'>☐ I listed two references who are not family.</div><div class='ri'>☐ I checked for missing information.</div><div class='ri'>☐ I explained one fix.</div></div><div class='card gold'><h3>🧰 Optional supports</h3><div class='ri'>🖍️ Highlight key words in the document.</div><div class='ri'>📋 Use the problem-solving steps: Identify → Compare → Decide → Check → Explain.</div><div class='ri'>💬 Starter: “The evidence shows ___ because ___.”</div><div class='ri'>🖼️ Picture supports are available if you want them.</div><div class='ri'>👥 Check your reasoning with a partner.</div></div></div><div class='note'>Rate yourself: 3 = I did this well · 2 = mostly · 1 = I need to revise. Revise anything rated 1 or 2.</div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 4 · Lesson 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Great Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>📝 You completed and checked a practice application.</div><div class='ln'>➡️ Next lesson: Interview Basics 🎤</div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 4 · Lesson 5</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

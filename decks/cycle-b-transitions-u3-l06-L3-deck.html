@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Pharmacy and Prescription Labels</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#1c2f4f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf8f1;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde9a9}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#cfe8e4;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#1c2f4f;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#2f9e97;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#2f9e97;
+  box-shadow:0 10px 0 #1c2f4f;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#2f9e97}
+.pill{display:inline-block;background:#ffc82e;color:#1c2f4f;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#2f9e97;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#2f9e97;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde9a9;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#2f9e97;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#2f9e97;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#1c2f4f}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#2f9e97;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#2f9e97;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#1c2f4f;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #2f9e97;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #1c2f4f;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#2f9e97;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#2f9e97;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>
+section.gameslide .vid .qr img{width:260px;height:260px}section.gameslide .vid .qr{padding:12px}
+.docwrap{display:flex;gap:.8em;align-items:stretch;flex:1;min-height:0}
+.doc{flex:1.35;background:#fff;border:2px solid #b9c6dc;border-radius:10px;padding:.55em .8em;font-size:.8em;line-height:1.34;box-shadow:0 4px 12px rgba(11,31,77,.08);overflow:hidden;align-self:flex-start}
+.doc .dh{font-weight:800;font-size:1.12em;border-bottom:2px solid #1c2f4f;padding-bottom:.2em;margin-bottom:.35em;display:flex;justify-content:space-between;gap:.5em}
+.doc .dh .tag{font-size:.72em;font-weight:700;color:#2f9e97;white-space:nowrap}
+.doc .dl{margin:.18em 0;font-weight:500}
+.doc table{border-collapse:collapse;width:100%;margin:.25em 0;font-size:.95em}
+.doc td,.doc th{border:1.5px solid #8d9bb5;padding:.18em .4em;text-align:left;vertical-align:top}
+.doc th{background:#eef3f8}
+.doc .sig{margin-top:.35em;font-style:italic}
+.dqs{flex:1;display:flex;flex-direction:column;gap:.4em;align-self:flex-start}
+.dqs .q{background:#fff;border:2px solid #f5d36a;border-radius:14px;padding:.35em .6em;font-size:.7em;font-weight:600;line-height:1.3}
+.dqs .qh{font-size:.66em;font-weight:800;color:#2f9e97}
+table.lt{border-collapse:collapse;width:100%;font-size:.64em;background:#fff}
+table.lt td,table.lt th{border:2px solid #b9c6dc;padding:.3em .5em;text-align:left;vertical-align:top;font-weight:600}
+table.lt th{background:#1c2f4f;color:#fff}
+.rub{display:flex;gap:.8em}
+.rub .card{flex:1}
+.rub h3{margin:0 0 .3em;font-size:.8em}
+.rub .ri{font-size:.62em;font-weight:600;margin:.25em 0;line-height:1.3}
+.scen{background:#fff;border-left:8px solid #2f9e97;border-radius:12px;padding:.45em .8em;font-size:.7em;font-weight:600;line-height:1.32;margin-bottom:.45em}
+</style>
+</head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🏥</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle B · Transitions Level 3 · Unit 3 · Lesson 6</span></div><h1 class='big'>Pharmacy and Prescription Labels</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Lesson Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Learn + Document</span><span class='tm'></span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Problem Solving, Game + Project</span><span class='tm'></span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'></span><span class='mn'>15 min</span></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 3 · Lesson 6</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Warm-Up &amp; Objective</h1><div class='uline'></div><div class='rows'><div class='card'>Have you ever picked up medicine at a pharmacy? What information is on the label?</div><div class='card'><b class='hl'>Objective:</b> I can read a sample prescription label: name, dose, directions, warnings, and refills.</div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 3 · Lesson 6</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Lesson: Medication and Health Routines</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>Why should you check the name on a medicine label?</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>When should you ask a trusted adult or pharmacist?</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 3 · Lesson 6</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Parts of a Prescription Label 🏷️</h1><div class='uline'></div><table class='lt'><tr><th>Label part</th><th>What it tells you</th></tr><tr><td>Patient name</td><td>Who the medicine is for.</td></tr><tr><td>Medicine name and strength</td><td>What the medicine is and how strong it is.</td></tr><tr><td>Directions (dose and timing)</td><td>How much to take, how often, and how.</td></tr><tr><td>Warnings</td><td>Safety notes, such as “May cause drowsiness.”</td></tr><tr><td>Refills</td><td>How many times the prescription can be refilled.</td></tr><tr><td>Pharmacy name and phone</td><td>Where to call with questions.</td></tr></table></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 3 · Lesson 6</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔍</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Checking a Label Before Leaving the Pharmacy 🔍</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span><b class='hl'>Check</b> the patient name.</span></div><div class='st'><span class=n>2.</span><span><b class='hl'>Check</b> the medicine name.</span></div><div class='st'><span class=n>3.</span><span><b class='hl'>Read</b> the directions and warnings.</span></div><div class='st'><span class=n>4.</span><span><b class='hl'>Look</b> at the refills.</span></div><div class='st'><span class=n>5.</span><span><b class='hl'>Ask</b> the pharmacist if anything is unclear.</span></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 3 · Lesson 6</div><div class='band'></div></section><section class='docslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Real-World Document</span></div><h1 class=''>Read a Sample Prescription Label</h1><div class='uline'></div><div class='docwrap'><div class='doc'><div class='dh'><span>Sample Prescription Label (Practice Only)</span><span class='tag'>Sample · practice only</span></div><div class='dl'>EAGLE COMMUNITY PHARMACY · Phone: 555-0100 · Rx #100200</div><div class='dl'>Patient: Jordan P.</div><div class='dl'>Medicine: Sample Antibiotic 250 mg capsules</div><div class='dl'>Directions: Take 1 capsule by mouth 2 times a day, morning and evening, until finished.</div><div class='dl'>Warning: Take with food if stomach upset occurs. Finish all medicine unless your doctor says to stop.</div><div class='dl'>Refills: 0 · Quantity: 14 capsules</div><div class='sig'>Practice label only. Not real medical advice.</div></div><div class='dqs'><div class='qh'>🔎 Read closely, then discuss:</div><div class='q'>Who is the medicine for, and what is the medicine name?</div><div class='q'>What are the directions? Include the dose and timing.</div><div class='q'>What warnings are on the label?</div><div class='q'>How many refills are left? What should Jordan do if more medicine is needed?</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 3 · Lesson 6</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Video</span></div><h1 class=''>🎬 Video: Pharmacies &amp; Prescription Label Reading</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeAQAAAADlUEq3AAACu0lEQVR4nO2bS2rcQBCGv4oEs2zdYI6iuYGPZHIz6Sg+gKG1HGjxZ9EPabwIjomHDqlaCelbFBT1Lpn4tOw/Ps+Cw8+B0fLwpIVB+UkRJKX6PaROdHb4AxykYqiQsBu7MStht6DsoJIkLT3p7PADvJvZVF/MEcymQVq2EdYJWM3s+9Vw+EvweHqe30YEaQT2UevL3SA8RQ2H/wq8XiXYLgIGMUeySz5ZDYf/tJKpeVCKpYiBIDHHQVpCqnnQK5le4c3MzEZYr3eDkNDCbvp5vRsAZmZmt550dvgQnSSWbuJUn86nz+6DfcLrVL3MpkEQ7pbLUBgEuSDN5Wo3Ojv8Ec59vCLY69tF9hp3s9s2AiGRzfgENRz+AlyHMCFRSpcWRZeQGgI+k+kUbnOz0j5IcVDxPMpojVkJz4OdwsVGhFSfsi0HlebCu4nOYR7CplT8LcIplGbndB/sEm4WLJPtGjaVBzNHjHULdgrXxFd3SnUS01wyfwWPop3C5EyX686gUovOSvUDUJzTfbBLuO0mcveebI6TwTZhc6S43/oCRnjvRGeHH6RG0eqNx1L+2E3kBYVH0V7hGkBhu8hu26WkwKMp/Dnltr4fnR0+5Eh8pQJtxptj2z2VzrATnR1+kOpvUrZgG8xI+rAkdAv2COdKRmyG1ul9FIh881SI3Zgj8kqmU7g1DWU3QZuqnfJg6TXcB3uEqX081GloOy+s14ZZZo+iXcLnHX2egR5jtAjHcNTzYLfwWhb0Je+tdsnlTL343cuxzK0jnR0+ZIQQAfYRthGtL++mdcJYs+nKqYW+VQ2HvwwfZQr1b4k66C6FDbQesROdHf4dbHa9mxZ2q8umQfmYe+lW5/8bPvtgc7/a2w869fvug33Cjzfbx3j7PFor4hbsEn78f/C8lM/HvnmDj19ZdAub/8P7j8O/ACgETDv+vtPNAAAAAElFTkSuQmCC'><div class='qcap'>Watch video</div></div><div class='info'><div class='ln'>Length: 3:54</div><div class='ln'>Shows parts of a pharmacy and how to read a prescription label.</div><div class='ln'>Watch for 1 idea you can use in your work today.</div><div class='url'>https://www.youtube.com/watch?v=4WSKP4wPp1o</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 3 · Lesson 6</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Problem Solving</span></div><h1 class=''>Scenario: Wrong Name on the Bag</h1><div class='uline'></div><div class='scen'>📄 At the pharmacy counter, Sam picks up a prescription bag. The label says “Sam T.,” but Sam’s last name starts with a different letter. The medicine name looks unfamiliar. The pharmacist is helping another customer.</div><div class='steps'><div class='st' style='font-size:.78em'><span class='n'>1.</span><span>What is the problem?</span></div><div class='st' style='font-size:.78em'><span class='n'>2.</span><span>List two options Sam could choose. For each, give one advantage and one disadvantage.</span></div><div class='st' style='font-size:.78em'><span class='n'>3.</span><span>What should Sam do before leaving, and why?</span></div></div><div class='note'>Problem-solving steps: Identify the problem → Compare options → Decide → Check → Explain.</div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 3 · Lesson 6</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Match Label Parts to Meanings, Then Justify</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADH0lEQVR4nO2cUYrbQAyGP9WGPNrQA+xRJjcrezP7KD3AwuQxYKM+zGhmnEJZL92t40oPISH+wIOikeaXHFH22fptJwBOHItAp/JOY/6oqgs6DaoEVVXVxS4almOuw4ldxFC92ikMqsxjp/IjrqITq4iMkHw/HXgdTrzXdBoWYLDABiCoKtApQRcL+3zxMdfhxEeJVQixU2bpSe5+lR65/tu7cuLvEn374XZRYbgLYQJm6RYJ8fvCPL597V058ZlET8rirACr6CzAPL71Ol9B4S6EuELQr7srJz6ZuImISA/UzA7AcBfmEfR1BBERkeuB1+HEe02rTYO2NkFK6lbap/r+mOtwYoflup3s/VqoZ3c/XuI+f3qCJsSnelK3wCbEzt7lX8Qx1+HEDmt1uOruaGKcaj6zq8ZOXYc7A5F8mV6moUovqjrRNWGfVFjXZE5AbHJ3EuOWpLzXfE6IjV53zHU4scOSf4vo3vg8RXfaADyfn4iwaj1axg6xS1J77bAl7+cOjPv86YnSQOk2CZzSWh3yLyI73n3+/ERx7dJ02H7rr0L+wvf2ExCY3KZqx7TOAtvcbcHeeT4/BWHnskZqL/ncTurJ8gbvPn964rFys3A2vR2boyi/jWOuw4kdluUYsGN4emcjMhOPg3LHXIcTO+yxZA+myJFno4oil5R39/nTE6WGs2o96y8lxK3RQs7x7vOnJ5qivG7hNYtv5Bjvn5+DKIU62Cy7qbDJ7OhWjvDHXIcTO8x6qZuzOM3L0mzwHudnIGg6qLnDtumfT1llx7XX0xBFcd2k7dw/bwcnbFjGff70RBPnzWiEnctMfSsX+95+AmI795qnJ2xHt655in08n5+D2D6X2soxdXpi23U75jqceL/1MESAtWe+IoSIwm0U4KIwKKREf7uofNFdOfHZRH7amOxaEZEX1fwci/TI9SYi1+EuhHjgdTjxAaJUc+GnCLnNlr9LZfzr+AzrcOLP9tg6rxOwzSG9dtI9n5+DyFI7Ia4Ct0tpqgB5v+9hflH/n4lTEG3dXufhyuBEHogtJzmP8xMQ4v8b9d8RvwAUsjsWWjPmewAAAABJRU5ErkJggg=='><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play on Chromebooks or the big screen.</div><div class='ln'>After each answer, a justify step asks you to explain your reason.</div><div class='ln'>Local copy: cycle-b-transitions-u3-l06-L3-game.html (same folder as this deck)</div><div class='url'>https://ferndaleinclusion.com/games/cycle-b-transitions-u3-l06-L3-game.html</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 3 · Lesson 6</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>Label Practice Page</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>Read the sample prescription label.</span></div><div class='st'><span class=n>2.</span><span>Find each label part and write what it says.</span></div><div class='st'><span class=n>3.</span><span>Write questions you would ask the pharmacist.</span></div><div class='st'><span class=n>4.</span><span>Complete the self-check rubric and revise one part.</span></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 3 · Lesson 6</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Self-Monitoring</span></div><h1 class=''>Self-Check Before You Finish</h1><div class='uline'></div><div class='rub'><div class='card'><h3>✅ Self-check rubric</h3><div class='ri'>☐ I found the patient and medicine names.</div><div class='ri'>☐ I read the directions.</div><div class='ri'>☐ I read the warnings.</div><div class='ri'>☐ I found the refills.</div><div class='ri'>☐ I explained how to check a label.</div></div><div class='card gold'><h3>🧰 Optional supports</h3><div class='ri'>🖍️ Highlight key words in the document.</div><div class='ri'>📋 Use the problem-solving steps: Identify → Compare → Decide → Check → Explain.</div><div class='ri'>💬 Starter: “The evidence shows ___ because ___.”</div><div class='ri'>🖼️ Picture supports are available if you want them.</div><div class='ri'>👥 Check your reasoning with a partner.</div></div></div><div class='note'>Rate yourself: 3 = I did this well · 2 = mostly · 1 = I need to revise. Revise anything rated 1 or 2.</div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 3 · Lesson 6</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Great Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>🏥 You read a prescription label.</div><div class='ln'>➡️ Next lesson: First Aid and Getting Help 🩹</div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 3 · Lesson 6</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

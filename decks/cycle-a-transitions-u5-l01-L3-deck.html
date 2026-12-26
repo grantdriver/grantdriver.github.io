@@ -1,0 +1,145 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Meet Our Money: Values and Features</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#0b1f4d;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf7ee;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde8a6}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#dbe5f5;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#0b1f4d;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#1d4fa3;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#1d4fa3;
+  box-shadow:0 10px 0 #0b1f4d;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#1d4fa3}
+.pill{display:inline-block;background:#ffc82e;color:#0b1f4d;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#1d4fa3;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#1d4fa3;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde8a6;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#1d4fa3;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#1d4fa3;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde8a6;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#0b1f4d}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#1d4fa3;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#1d4fa3;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#0b1f4d;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde8a6;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #1d4fa3;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #0b1f4d;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#1d4fa3;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#1d4fa3;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>
+section.L2{--fs:31px}
+section.gameslide .vid .url a.gamelink{color:#1d4fa3;text-decoration:underline}
+section.gameslide .vid .qr img{width:270px;height:270px}section.gameslide .vid .qr{padding:12px}
+.docwrap{display:flex;gap:.7em;flex:1;min-height:0}
+.doc{flex:1.35;background:#fff;border:2px solid #b9c4d6;border-radius:10px;padding:.5em .75em;font-size:.66em;line-height:1.32;box-shadow:0 4px 12px rgba(11,31,77,.08);overflow:hidden}
+.doc .dh{font-weight:800;font-size:1.12em;border-bottom:3px solid #f2b705;padding-bottom:.15em;margin-bottom:.3em}
+.doc .dm{font-size:.86em;color:#4a5876;font-weight:600;margin-bottom:.25em}
+.doc p{margin:.22em 0}
+.doc table{border-collapse:collapse;width:100%;margin:.25em 0;font-size:.95em}
+.doc td,.doc th{border:1.5px solid #8d99ad;padding:.18em .4em;text-align:left;vertical-align:top}
+.doc th{background:#eef3f8}
+.doc ul{margin:.2em 0 .2em 1.1em;padding:0}
+.doc .sig{margin-top:.3em;font-style:italic}
+.dqs{flex:1;display:flex;flex-direction:column;gap:.4em}
+.dqs .q{background:#fff;border:2px solid #f5d36a;border-radius:14px;padding:.4em .6em;font-size:.66em;font-weight:600;line-height:1.3}
+.dqs h3{margin:0 0 .2em;font-size:.72em}
+.scn{display:flex;flex-direction:column;gap:.45em}
+.scn .sit{background:#fff7dc;border:2px solid #f5d36a;border-radius:16px;padding:.45em .75em;font-size:.8em;font-weight:600;line-height:1.3}
+.scn .op{background:#fff;border:2px solid #cfdcf0;border-radius:14px;padding:.35em .7em;font-size:.74em;font-weight:600;line-height:1.28;display:flex;gap:.5em}
+.scn .op .k{color:#1d4fa3;font-weight:800}
+.rub{border-collapse:collapse;width:100%;font-size:.6em;background:#fff}
+.rub td,.rub th{border:2px solid #b9c4d6;padding:.3em .5em;vertical-align:top;text-align:left}
+.rub th{background:#eef3f8;font-weight:800}
+.rub td:first-child{font-weight:700;width:22%}
+section.docslide .docwrap{align-items:stretch}
+section.docslide .doc{font-size:.74em;display:flex;flex-direction:column}
+section.docslide .dqs .q{font-size:.62em}
+</style></head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>💵</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</span></div><h1 class='big'>Meet Our Money: Values and Features</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Lesson Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Learn + Document</span><span class='tm'></span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Practice, Game + Project</span><span class='tm'></span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'></span><span class='mn'>15 min</span></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Warm-Up &amp; Objective</h1><div class='uline'></div><div class='rows'><div class='card'><b class='hl'>Objective:</b> I can identify coins and bills by value and features, explain how to tell similar coins apart, and count a mixed group of money.</div><div class='card'><b class='hl'>Warm-up:</b> Where do you see prices or money in everyday life?</div><div class='card'>Warm-Up → Review → Learn → Document → Practice → Game → Project → Wrap-Up</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Lesson: Showcase: Work Simulation (Unit 4)</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>What are the 4 parts of the quality check?</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>What did the Job Try-Out Passport record?</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🪙</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Coins and Their Values 🪙</h1><div class='uline'></div><div class='grid2'><div class='card'><div class='mini'><span class='ic'>🟤</span></div><div><h3>Penny · $0.01</h3><div class='sub'>Copper color.</div></div></div><div class='card'><div class='mini'><span class='ic'>⚪</span></div><div><h3>Nickel · $0.05</h3><div class='sub'>Bigger than a penny.</div></div></div><div class='card'><div class='mini'><span class='ic'>🔘</span></div><div><h3>Dime · $0.10</h3><div class='sub'>Smallest coin.</div></div></div><div class='card'><div class='mini'><span class='ic'>🪙</span></div><div><h3>Quarter · $0.25</h3><div class='sub'>Ridged edge.</div></div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>💵</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Bills and Counting Tips 💵</h1><div class='uline'></div><div class='rows'><div class='card'>Bills: <b class='hl'>$1, $5, $10, $20</b>. Read the number or word on the bill.</div><div class='card'>Count bills from <b class='hl'>largest to smallest</b>.</div><div class='card'>Then count coins: quarters, dimes, nickels, pennies.</div><div class='card'>A dime is worth more than a nickel even though it is <b class='hl'>smaller</b>.</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='docslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Real-World Document</span></div><h1 class=''>Read the Cash Tray Chart</h1><div class='uline'></div><div class='docwrap'><div class='doc'><div class='dh'>Eagle Bank Practice Cash Tray (practice sample)</div><div class='dm'>Practice money chart. Practice sample only.</div><table><tr><th>Money</th><th>Value</th><th>How to recognize it</th></tr><tr><td>Penny</td><td>$0.01</td><td>Copper color; “ONE CENT”</td></tr><tr><td>Nickel</td><td>$0.05</td><td>Larger than a penny; “FIVE CENTS”</td></tr><tr><td>Dime</td><td>$0.10</td><td>Smallest coin; “ONE DIME”</td></tr><tr><td>Quarter</td><td>$0.25</td><td>Ridged edge; “QUARTER DOLLAR”</td></tr><tr><td>$1 bill</td><td>$1.00</td><td>Says “ONE”</td></tr><tr><td>$5 bill</td><td>$5.00</td><td>Says “FIVE”</td></tr><tr><td>$10 bill</td><td>$10.00</td><td>Says “TEN”</td></tr><tr><td>$20 bill</td><td>$20.00</td><td>Says “TWENTY”</td></tr></table><p><b>Sample count:</b> 1 ten-dollar bill, 1 five-dollar bill, 2 quarters, 1 dime = $15.60.</p></div><div class='dqs'><h3>Read and analyze</h3><div class='q'>How can you tell a dime from a nickel?</div><div class='q'>Which coin has a ridged edge?</div><div class='q'>How does the sample count reach $15.60?</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Video</span></div><h1 class=''>🎬 Video: Intro to Money</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeAQAAAADlUEq3AAACkklEQVR4nO2bQYrdMAyGf9WBWSbQA8xR/G5W5mbJgQrOcsDh70KWE2c1nfZNVZAWj8T5FgIhS7/sJ8SH7fj2cRYI+GtgcO1PJAnMFSQrACQi6xMAzNWJzwHf4JlsIdtFACTKAy20+kOSXD35HPAAHyKyANheSeRytDD+KIdgWwBsIvJ8NwL+FDwNb8dEILE97akK5i9xI+C/BCfKYxcRkRdie30XsvwDNwL+DZtgSQcAx4RtAYj9OySXA4L5J5D5bDcC/hNYk65tp1znCk2/t6V1MiIiIg9PPgfcbeoJNlqiABMkF/TvoQc9wi3pAIAsXT4Uk4JdD5IMPegRvqh31fa5dJU/WwR1LRS9S9iE+1yhIWuWVOVznUn9miMHXcIaPB2o5ZL0p2mIua31lHTic8CDXWreZb42s/cvyUIbOegS7hvoLWQttJahusc68TngwbTSkdUG2BZQ60oNjBz0CdsuqvnGVgIz25NVxBpqwits3SagcdNF3UVZwVVnbrqfOvE54MEuelC30mK1MRdjckHsol7hFsE2f+FlEsPVotq1vROfA77B+wS+Lcl60X0CNn09RB5I1LVnuxHw5+BBNJTEc5bWPlgdDDXhFG69Sms++zjGxqRsVmMu6hXGRbOfJbApDFgxjJmMX9j6Tr1oyIsyxCURCxC7qGM4EdtyCLCLtJnMPgGZ7wIAEFlS3Db0CvdKdx4i0fqXc742x1zULTze2bab2hikYC+VTnwO+Ab3M6VNXiwRS5eCXQ9uiyOfAz7tPJ6/HtT3s4lVqehF3cL3CGobepUUpvdDD/qEhwgCsMsy/W4FcB5VOPE54MGGE946jmjQW9OIoFv42ouuMPWu151Yr3o/6qBPWOI/vP85/AtcrmHQCJuPiwAAAABJRU5ErkJggg=='><div class='qcap'>Watch video</div></div><div class='info'><div class='ln'>Length: 3:03</div><div class='ln'>Introduces coins and bills, their values, and why people use money.</div><div class='ln'>Watch for: the value of each coin and bill.</div><div class='url'>https://www.youtube.com/watch?v=Wa3qejAhB0E</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Optional Choice Board</span></div><h1 class=''>Optional Choice Board: Ways to Check Money</h1><div class='uline'></div><div class='cols'><div class='card col' style='border-color:#1d4fa3'><div class='ch' style='background:#1d4fa3;color:#ffffff'>☐ Option</div><div class='ci'>🔢 Read the number</div><div class='ci'>🔤 Read the word</div><div class='ci'>📏 Compare size</div></div><div class='card col' style='border-color:#f2b705'><div class='ch' style='background:#f2b705;color:#0b1f4d'>☐ Option</div><div class='ci'>👆 Feel the edge</div><div class='ci'>🎨 Look at color</div><div class='ci'>🧮 Use a chart</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 1 of 3: Dime or nickel</h1><div class='uline'></div><div class='scn'><div class='sit'>A coin is small and says “ONE DIME.” What is it worth?</div><div class='op'><span class='k'>A.</span><span>$0.05</span></div><div class='op'><span class='k'>B.</span><span>$0.10</span></div><div class='op'><span class='k'>C.</span><span>$0.25</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>$0.10</h1><div class='why'>A dime is worth 10 cents.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 2 of 3: Mixed count</h1><div class='uline'></div><div class='scn'><div class='sit'>You have 1 five-dollar bill, 3 quarters, and 1 nickel. What is the total?</div><div class='op'><span class='k'>A.</span><span>$5.75</span></div><div class='op'><span class='k'>B.</span><span>$5.80</span></div><div class='op'><span class='k'>C.</span><span>$8.30</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>$5.80</h1><div class='why'>$5.00 + $0.75 + $0.05 = $5.80.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 3 of 3: Feature</h1><div class='uline'></div><div class='scn'><div class='sit'>Which feature helps you know a coin is a quarter?</div><div class='op'><span class='k'>A.</span><span>It is copper colored.</span></div><div class='op'><span class='k'>B.</span><span>It has a ridged edge and says “QUARTER DOLLAR.”</span></div><div class='op'><span class='k'>C.</span><span>It is the smallest coin.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>It has a ridged edge and says “QUARTER DOLLAR.”</h1><div class='why'>These features identify a quarter.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Meet Coins and Bills: Values and Features</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADHklEQVR4nO2cTW6cQBCFvwpIs+yRcgAfhblBzuSbwVF8gJFgaQlUWXT1D84mRLEDnaqFNRieROvRVa9+QJRjtn07CABHnAuBjvmXzp09AYOu6BhUGVRVVdd0UVjPuQ5HHDAdg7FqnMdD1Uh8pDusxH+OznkbiE1E7sD0ssLwJhJPTXJTeeQrJ4knzrsOR/wJYhMd6ZRJenPwr9LDMP/Tu3LE30X09cFyUxnGd2FQYJJulWH+vjLdn197V474TEQdz8egGvc5YUVHOpNvFtk9njeDWEREpAfYBMK7mJYP78J0B329g4iIyOPE63DE75oWG4MJdTuEuMWLlldV3+eXR6BjsOQ75mrDXHv0Xy5xzq+PQHVOQT1SG3SXpMdHwKozDM759RGYaMO2s3E9U3n5eNYqNs755RGRy0xozMWLgk91uFSFdd3eAIKqzmq+fY3+vsTz9BzEs+dchyMOWOK3JOmJ87i7505Lt8XjeQuItM9nC+CRWuhirlb5dvB43gaCRG0J4EW0kRqqMyRB75xfHpHl+T6Kp3osJFVvCs99+/UROYB3VocbITfSShJnkd05bwFhnI8ht1LisIwpN1NzkJ4D9+3XR1jYLkzHAmyut5t8q0p151yHIw6YSbX0K1ry49WJLOPPuQ5HHDBT61VnJVfeKTu+uuSc63DEAat2d56UqLd4arRgMd45vzwi115zHQ4oUXxXjvH8vA1E6quVUrvuBiesp17p+3OuwxEHLCbfJtlJtddQ/qyVg/d43gKCqhIT43nKypOrL17AfXsbCKrpmKGk5kGrHotm8zpcC4hqn6epZ92lbvPuYvftDSA+zr2aXstCPYf3PDZzznU44oDt3kstM66p5ZIfBp+TaQbRQ5gBtp7px9rL8NajLHcBbgpsvcb8fLmpfNFdOeIzET2w9RCewGJvrwlBEcJTdHp0KiBAeArD6N8cuDyinnwcS+11BhucmHeT0F6TaQCx4zyV2svwq5aXF20u0jm/PGL/nQmgdNOM8yTZvX/eECK/lzq9rMS3UVl65BFU5bGIpEn3zd9LbQIh/t2o/w7xE9GbZkPgQU/DAAAAAElFTkSuQmCC'><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play on the big screen or on Chromebooks.</div><div class='ln'>Justify step: explain WHY your answer fits before or after you tap.</div><div class='ln'>Local copy: cycle-a-transitions-u5-l01-L3-game.html (same folder as this deck)</div><div class='url'><a class='gamelink' href='https://ferndaleinclusion.com/games/cycle-a-transitions-u5-l01-L3-game.html' target='_blank' rel='noopener'>https://ferndaleinclusion.com/games/cycle-a-transitions-u5-l01-L3-game.html</a></div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>Purchase List &amp; Budget Plan · Money Page</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>💵 Review values.</span></div><div class='st'><span class=n>2.</span><span>🔎 Check features.</span></div><div class='st'><span class=n>3.</span><span>🧮 Count mixed money.</span></div><div class='st'><span class=n>4.</span><span>✅ Self-check.</span></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Strong Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>💵 Coins and bills each have a value and features.</div><div class='ln'>🔢 Count largest to smallest.</div><div class='ln'>➡️ Next lesson: Sort and Match Money</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 5 · Lesson 1</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

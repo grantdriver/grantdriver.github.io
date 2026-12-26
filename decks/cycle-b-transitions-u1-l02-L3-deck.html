@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>What Happens in My IEP Meeting</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#1c2f4f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf8f1;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde9a9}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#cfe8e4;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#1c2f4f;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#2f9e97;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#2f9e97;
+  box-shadow:0 10px 0 #1c2f4f;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#2f9e97}
+.pill{display:inline-block;background:#ffc82e;color:#1c2f4f;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#2f9e97;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#2f9e97;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde9a9;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#2f9e97;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#2f9e97;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#1c2f4f}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#2f9e97;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#2f9e97;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#1c2f4f;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #2f9e97;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #1c2f4f;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#2f9e97;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#2f9e97;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>
+section.gameslide .vid .qr img{width:260px;height:260px}section.gameslide .vid .qr{padding:12px}
+.docwrap{display:flex;gap:.8em;align-items:stretch;flex:1;min-height:0}
+.doc{flex:1.35;background:#fff;border:2px solid #b9c6dc;border-radius:10px;padding:.55em .8em;font-size:.8em;line-height:1.34;box-shadow:0 4px 12px rgba(11,31,77,.08);overflow:hidden;align-self:flex-start}
+.doc .dh{font-weight:800;font-size:1.12em;border-bottom:2px solid #1c2f4f;padding-bottom:.2em;margin-bottom:.35em;display:flex;justify-content:space-between;gap:.5em}
+.doc .dh .tag{font-size:.72em;font-weight:700;color:#2f9e97;white-space:nowrap}
+.doc .dl{margin:.18em 0;font-weight:500}
+.doc table{border-collapse:collapse;width:100%;margin:.25em 0;font-size:.95em}
+.doc td,.doc th{border:1.5px solid #8d9bb5;padding:.18em .4em;text-align:left;vertical-align:top}
+.doc th{background:#eef3f8}
+.doc .sig{margin-top:.35em;font-style:italic}
+.dqs{flex:1;display:flex;flex-direction:column;gap:.4em;align-self:flex-start}
+.dqs .q{background:#fff;border:2px solid #f5d36a;border-radius:14px;padding:.35em .6em;font-size:.7em;font-weight:600;line-height:1.3}
+.dqs .qh{font-size:.66em;font-weight:800;color:#2f9e97}
+table.lt{border-collapse:collapse;width:100%;font-size:.64em;background:#fff}
+table.lt td,table.lt th{border:2px solid #b9c6dc;padding:.3em .5em;text-align:left;vertical-align:top;font-weight:600}
+table.lt th{background:#1c2f4f;color:#fff}
+.rub{display:flex;gap:.8em}
+.rub .card{flex:1}
+.rub h3{margin:0 0 .3em;font-size:.8em}
+.rub .ri{font-size:.62em;font-weight:600;margin:.25em 0;line-height:1.3}
+.scen{background:#fff;border-left:8px solid #2f9e97;border-radius:12px;padding:.45em .8em;font-size:.7em;font-weight:600;line-height:1.32;margin-bottom:.45em}
+</style>
+</head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👥</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 2</span></div><h1 class='big'>What Happens in My IEP Meeting</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Lesson Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Learn + Document</span><span class='tm'></span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Problem Solving, Game + Project</span><span class='tm'></span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'></span><span class='mn'>15 min</span></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Warm-Up &amp; Objective</h1><div class='uline'></div><div class='rows'><div class='card'>If you could ask one person on your IEP team a question, who would it be and what would you ask?</div><div class='card'><b class='hl'>Objective:</b> I can read a sample IEP meeting agenda and explain each team member’s role and contribution.</div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Lesson: Strengths and Asking for Help</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>Read your strengths statement. What evidence did you use?</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>Who did you plan to ask for help, and why that person?</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Who Is on the IEP Team? 👥</h1><div class='uline'></div><table class='lt'><tr><th>Team member</th><th>What they contribute</th><th>A question I could ask them</th></tr><tr><td>Student</td><td>Shares strengths, goals, needs, and preferences; can lead parts of the meeting.</td><td>“Can I present my goals first?”</td></tr><tr><td>Parent or guardian</td><td>Shares what helps at home and hopes for the future.</td><td>“What do you see me doing well at home?”</td></tr><tr><td>Case manager</td><td>Organizes the meeting, reviews progress, and keeps the plan updated.</td><td>“How will we track my goal?”</td></tr><tr><td>Teachers</td><td>Share progress in class and suggest supports.</td><td>“Which support helps me most in your class?”</td></tr><tr><td>Specialists (speech, OT, counselor)</td><td>Share results and strategies in their area.</td><td>“What strategy should I practice?”</td></tr></table></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 2</div><div class='band'></div></section><section class='docslide 'L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Real-World Document</span></div><h1 class=''>Read a Sample IEP Meeting Agenda</h1><div class='uline'></div><div class='docwrap'><div class='doc'><div class='dh'><span>Sample IEP Meeting Agenda</span><span class='tag'>Sample · practice only</span></div><div class='dl'>Student: Jordan P. · Meeting type: Annual IEP review · Location: Room 109</div><table><tr><th>#</th><th>Agenda item</th><th>Led by</th><th>Time</th></tr><tr><td>1</td><td>Welcome and introductions</td><td>Case manager</td><td>5 min</td></tr><tr><td>2</td><td>Student shares strengths and interests</td><td>Student</td><td>5 min</td></tr><tr><td>3</td><td>Review progress on current goals</td><td>Teachers and specialists</td><td>10 min</td></tr><tr><td>4</td><td>Discuss needs and supports that help</td><td>Student and team</td><td>10 min</td></tr><tr><td>5</td><td>Set goals for the next year</td><td>Student and case manager</td><td>10 min</td></tr><tr><td>6</td><td>Questions, next steps, and signatures</td><td>Case manager</td><td>5 min</td></tr></table></div><div class='dqs'><div class='qh'>🔎 Read closely, then discuss:</div><div class='q'>Which agenda items does the student lead or help lead? List the numbers.</div><div class='q'>During item 3, who shares progress, and why are those people the right ones?</div><div class='q'>Choose one team member. Explain their role and one thing they contribute.</div><div class='q'>Write one question you would ask during item 6, and who you would ask.</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Video</span></div><h1 class=''>🎬 Video: What is my IEP Meeting?</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeAQAAAADlUEq3AAACmUlEQVR4nO2bTW7cMAyFH2sBWcpAD5CjyFfLzeyj5AAB5GUAGa8LUT+TdJFOOwELkAtDtr4FAYES+UQL8WW7fnydBRz+Hhjcb0bcsbCOmAGSpc3HYsRnh2+MeyRJlrpkSGy2R5J7LGivvoJW4UtEVgDHcwH3M0BEAoAzQDYAOETk8W44/Ndwen0iEAuQ2B/5291w+H44vots7WWMvtsNh/8UXliPwEMCuJ8iwHgA9Wx8vBsO3wXf5KKx/Pah5pmMSRicLPfyIY7HmPYVtAkf6yUALpENC3GsC1tRqNurbLgEx2rHZ4cn082y1fHNlqbVxAIyLx6DVuGPFT33SGrqEmv+0id8BS3CmskkkrUABBYi5YV1pMvoMWgc5st6CV9WTCW8Rh4uqdmNn4M24Z58qhAKLQ+XKT/V4PRd1Ch8VA1URDZcgpRVjpHtDJCtH4a7IZ8dnox7O/hG+aCJzbiv8FzULhwAAATeBYhvAkRCEN8giJmCWAKAS5B2Kz47/AGO74JDnjT8qi5a4/ISpNegYfpoNxy+D267KEurDHObSRl1A0XKXg+ahTUX1Xqw5aKzqK0HJJKfgybhIbigh9o8nTjkbV9Bi/AUgzrKveepCaa+i1qGe4caMClotcmpqmqj3vcVtAjX+0GNwdwl0XE1mIH+zYjPDt+YKtsZ7RIpo7cXsl8x0TMZq/B8R7+3yJvnh2DqMWgUPkQNgF5GjPvB+tp6nsz47PBk8w1vv+adT0S2pguPQbNw69kGFuJ4JmUbwCkim9aIhnx2uFmYX86fBSlfgUABgarJFAGuwIe64fA/gY8VkO18qjEo2xmaRKPfDPrs8Kd/l1pPTBNrWseMq2pG4dv/B7W3QkuK2CsMuKpmFhb/h/c/h38B3F5ZCbInfr4AAAAASUVORK5CYII='><div class='qcap'>Watch video</div></div><div class='info'><div class='ln'>Length: 2:04</div><div class='ln'>A social narrative about the IEP meeting, who is on the team, and how students can take part.</div><div class='ln'>Watch for 1 idea you can use in your work today.</div><div class='url'>https://www.youtube.com/watch?v=TIOzDFpyUPQ</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Problem Solving</span></div><h1 class=''>Scenario: A Question for the Right Person</h1><div class='uline'></div><div class='scen'>📄 At the practice meeting, Riley wants to know whether extra time on tests can continue next year. Riley is not sure who on the team can answer, and the agenda is moving quickly.</div><div class='steps'><div class='st' style='font-size:.78em'><span class='n'>1.</span><span>What is the problem Riley needs to solve?</span></div><div class='st' style='font-size:.78em'><span class='n'>2.</span><span>Which team members might answer this question? Compare at least two.</span></div><div class='st' style='font-size:.78em'><span class='n'>3.</span><span>What should Riley do and say? Include when to ask.</span></div></div><div class='note'>Problem-solving steps: Identify the problem → Compare options → Decide → Check → Explain.</div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 2</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Match Person to Role</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADI0lEQVR4nO2cUYrcMAyGf9WBfXSgB+hRPDfomfZmyVH2AAuexwGHvw+WbE+hMAPdaZJKD0tmJx/EKLZ+SfYI8Zxt354EACf2RYBLu2IGAAQisYBLJJFIkix2Uyz7HIcTj9sExAwA2wQgNN8GSsrbxPpF/ERdD9afOx2HE88Rm4jMANYfBcBVBOsMYJU3ygUAUgawisgrn8qJ1xCbyAWBXK4T6gL/LtM/fyon/i5x79FAQbwJEgGsEoqk/L1gnT9f+1ROfCUxAQgEsAHANnGVQFnnz4nrBSBwE6S8ob4HL3oqJ76YuIqI9CU83kS1fLzVyM73GRAREbnseBxOPGrstkATtv4RiQVA7Dd5rnZ4AlyiJmgkSbsq5u7fb3GfH55Q/yKSQCxAItknNlIOdlX/uM8PT4BL1XCj922BL3dzPwd6He4MhPoyqUNr/YVLJLkgcFgFEkku7vPjE7CFu1jYjkUr7y2e23tQv93nOJx4wkyeayuli3ed3Tmwd1s8np+BaO2zcrfKI1jq1hUePJ6fg2gTO1gAz03S5fZGZKBJ+32Ow4knTGN3toitaq53zYPtqqiZnPv88IRqdOam0QFtnjZ322QPHs9PQQxq3XK1Fs8tU6+mC7z7/PDEoNx0stfpbPV2lW8tZ3efH59o8g0W1OtV2xSHpubg9fZzELX2OtTcNCE3+aYzPvSQv89xOPGEdd1eP/Z0fUGr0g0x3n1+eKLVXq2zopKOLUPr5Rjvn5+FWOsWmU3kYv4l8ybaTf2YgJQ34YJNsM67HYcTD5v1UpuQG9rp2lO/66T7PD880fqmf+ifL7Amq9dez0KoaENf1mubfHwP2MzrcGcgqmir/h0OqOWeut3d7Gv7KYhkhbd6bKmdXRKZA3tkb3uo9joOJx628Vwqu2u1MKNVulh8n8x5iPFc6nqph5VAXGcB8GbyDYHA9Y3yoqdy4iuJcRfccld/0f95//zkhJVe0ocIar0961dV5r17Teb4xN08R2uv2OZXTdJ7J93j+fEJcyjbDufWPx9PrtkWCu+xnIAYdXuX5z1/S7k53nX7SQjx343674hfWvEeHfGVHKkAAAAASUVORK5CYII='><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play on Chromebooks or the big screen.</div><div class='ln'>After each answer, a justify step asks you to explain your reason.</div><div class='ln'>Local copy: cycle-b-transitions-u1-l02-L3-game.html (same folder as this deck)</div><div class='url'>https://ferndaleinclusion.com/games/cycle-b-transitions-u1-l02-L3-game.html</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>My Meeting Page · Part 2: My Team and My Questions</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>List the team members who will be at your practice meeting.</span></div><div class='st'><span class=n>2.</span><span>Write what each person contributes.</span></div><div class='st'><span class=n>3.</span><span>Write one question you will ask each person.</span></div><div class='st'><span class=n>4.</span><span>Complete the self-check rubric.</span></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Self-Monitoring</span></div><h1 class=''>Self-Check Before You Finish</h1><div class='uline'></div><div class='rub'><div class='card'><h3>✅ Self-check rubric</h3><div class='ri'>☐ I listed the team members.</div><div class='ri'>☐ I explained what each person contributes.</div><div class='ri'>☐ I wrote a question for each person.</div><div class='ri'>☐ I chose an agenda item to lead.</div><div class='ri'>☐ I checked my page against the agenda.</div></div><div class='card gold'><h3>🧰 Optional supports</h3><div class='ri'>🖍️ Highlight key words in the document.</div><div class='ri'>📋 Use the problem-solving steps: Identify → Compare → Decide → Check → Explain.</div><div class='ri'>💬 Starter: “The evidence shows ___ because ___.”</div><div class='ri'>👥 Check your reasoning with a partner.</div></div></div><div class='note'>Rate yourself: 3 = I did this well · 2 = mostly · 1 = I need to revise. Revise anything rated 1 or 2.</div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Great Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>👥 You can read an agenda and explain your team.</div><div class='ln'>➡️ Next lesson: Preparing What I Will Share 🗣️</div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 2</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

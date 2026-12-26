@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Stress during Transitions</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#1c2f4f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf8f1;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde9a9}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#cfe8e4;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#1c2f4f;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#2f9e97;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#2f9e97;
+  box-shadow:0 10px 0 #1c2f4f;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#2f9e97}
+.pill{display:inline-block;background:#ffc82e;color:#1c2f4f;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#2f9e97;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#2f9e97;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde9a9;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#2f9e97;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#2f9e97;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#1c2f4f}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#2f9e97;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#2f9e97;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#1c2f4f;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #2f9e97;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #1c2f4f;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#2f9e97;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#2f9e97;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>
+section.gameslide .vid .qr img{width:260px;height:260px}section.gameslide .vid .qr{padding:12px}
+.docwrap{display:flex;gap:.8em;align-items:stretch;flex:1;min-height:0}
+.doc{flex:1.35;background:#fff;border:2px solid #b9c6dc;border-radius:10px;padding:.55em .8em;font-size:.8em;line-height:1.34;box-shadow:0 4px 12px rgba(11,31,77,.08);overflow:hidden;align-self:flex-start}
+.doc .dh{font-weight:800;font-size:1.12em;border-bottom:2px solid #1c2f4f;padding-bottom:.2em;margin-bottom:.35em;display:flex;justify-content:space-between;gap:.5em}
+.doc .dh .tag{font-size:.72em;font-weight:700;color:#2f9e97;white-space:nowrap}
+.doc .dl{margin:.18em 0;font-weight:500}
+.doc table{border-collapse:collapse;width:100%;margin:.25em 0;font-size:.95em}
+.doc td,.doc th{border:1.5px solid #8d9bb5;padding:.18em .4em;text-align:left;vertical-align:top}
+.doc th{background:#eef3f8}
+.doc .sig{margin-top:.35em;font-style:italic}
+.dqs{flex:1;display:flex;flex-direction:column;gap:.4em;align-self:flex-start}
+.dqs .q{background:#fff;border:2px solid #f5d36a;border-radius:14px;padding:.35em .6em;font-size:.7em;font-weight:600;line-height:1.3}
+.dqs .qh{font-size:.66em;font-weight:800;color:#2f9e97}
+table.lt{border-collapse:collapse;width:100%;font-size:.64em;background:#fff}
+table.lt td,table.lt th{border:2px solid #b9c6dc;padding:.3em .5em;text-align:left;vertical-align:top;font-weight:600}
+table.lt th{background:#1c2f4f;color:#fff}
+.rub{display:flex;gap:.8em}
+.rub .card{flex:1}
+.rub h3{margin:0 0 .3em;font-size:.8em}
+.rub .ri{font-size:.62em;font-weight:600;margin:.25em 0;line-height:1.3}
+.scen{background:#fff;border-left:8px solid #2f9e97;border-radius:12px;padding:.45em .8em;font-size:.7em;font-weight:600;line-height:1.32;margin-bottom:.45em}
+</style>
+</head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔄</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle B · SEL Level 3 · Block 3 · Session 2</span></div><h1 class='big'>Stress during Transitions</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>🗣️</span><span class='lb'>Verbal Check-In</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Session Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>🔍</span><span class='lb'>Learn + Document</span><span class='tm'></span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Problem Solving + Game</span><span class='tm'></span><span class='mn'>20 min</span><span class='ic'>📒</span><span class='lb'>Project Work</span><span class='tm'></span><span class='mn'>20 min</span><span class='ic'>👋</span><span class='lb'>Closing</span><span class='tm'></span><span class='mn'>10 min</span></div></div><div class='flabel'>Cycle B · SEL Level 3 · Block 3 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🗣️</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Check-In</span></div><h1 class=''>Verbal Check-In</h1><div class='uline'></div><div class='rows'><div class='card'>Quick verbal check-in: share one word or a number 1–5 for how you are arriving. Passing is okay.</div><div class='card'>If this is the first class of the week: complete the weekly self-check-in Google Form (the link is in the SEL Canvas course).</div><div class='card'><b class='hl'>Objective:</b> I can identify stress during a transition and write a plan I can start without a reminder.</div></div></div><div class='flabel'>Cycle B · SEL Level 3 · Block 3 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Session: Tools I Know</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>What is one calm tool you know, and how do you know it worked?</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>What is your backup plan if a tool does not work?</div></div></div></div><div class='flabel'>Cycle B · SEL Level 3 · Block 3 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Transitions That Can Cause Stress 🔄</h1><div class='uline'></div><div class='cols'><div class='card col' style='border-color:#1d4fa3'><div class='ch' style='background:#1d4fa3;color:#ffffff'>Between classes</div><div class='ci'>Changing rooms, people, or noise levels.</div><div class='ci'>Signal: rushing, forgetting materials.</div></div><div class='card col' style='border-color:#f2b705'><div class='ch' style='background:#f2b705;color:#0b1f4d'>Schedule changes</div><div class='ci'>Assembly, substitute, or changed routine.</div><div class='ci'>Signal: worry about what happens next.</div></div><div class='card col' style='border-color:#1f8a4c'><div class='ch' style='background:#1f8a4c;color:#ffffff'>School to work or home</div><div class='ci'>New place, new expectations.</div><div class='ci'>Signal: nervousness, wanting to stay where you are.</div></div></div></div><div class='flabel'>Cycle B · SEL Level 3 · Block 3 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🧭</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>A Plan I Can Start on My Own 🧭</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span><b class='hl'>Know the cue:</b> what tells me a transition is coming?</span></div><div class='st'><span class=n>2.</span><span><b class='hl'>Notice</b> my stress signal.</span></div><div class='st'><span class=n>3.</span><span><b class='hl'>Use</b> my transition strategy (preview, checklist, breathing, self-talk).</span></div><div class='st'><span class=n>4.</span><span><b class='hl'>Check</b> whether I am ready for the next activity.</span></div><div class='st'><span class=n>5.</span><span><b class='hl'>Adjust</b> if needed, without waiting for a reminder.</span></div></div></div><div class='flabel'>Cycle B · SEL Level 3 · Block 3 · Session 2</div><div class='band'></div></section><section class='docslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Real-World Document</span></div><h1 class=''>Read a Sample Transition Schedule</h1><div class='uline'></div><div class='docwrap'><div class='doc'><div class='dh'><span>Sample Transition Schedule: Room 109</span><span class='tag'>Sample · practice only</span></div><table><tr><th>Transition</th><th>Cue that it is coming</th><th>What can be stressful</th><th>Helpful strategy</th></tr><tr><td>Arrival to warm-up</td><td>Bell and agenda on the board</td><td>Settling in after a busy morning</td><td>Check the agenda and put materials away</td></tr><tr><td>Lesson to project work</td><td>Teacher says “project time”</td><td>Finding materials and switching tasks</td><td>Use the project checklist</td></tr><tr><td>Class to lunch</td><td>Clock and clean-up signal</td><td>Crowded hallway</td><td>Pack up early; walk with a friend</td></tr><tr><td>School to job site</td><td>End-of-day announcement</td><td>New place and new supervisor</td><td>Preview the job checklist before leaving</td></tr><tr><td>Changed schedule</td><td>Announcement or posted sign</td><td>Not knowing what happens next</td><td>Read the posted schedule; ask one question if needed</td></tr></table><div class='sig'>Tip: A cue tells you a transition is coming, so you can start your plan before stress grows.</div></div><div class='dqs'><div class='qh'>🔎 Read closely, then discuss:</div><div class='q'>What cue tells students that project time is starting?</div><div class='q'>What can be stressful about going from school to a job site?</div><div class='q'>Which strategy helps with a changed schedule? Why?</div><div class='q'>Why is knowing the cue helpful for starting a plan without a reminder?</div></div></div></div><div class='flabel'>Cycle B · SEL Level 3 · Block 3 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Problem Solving</span></div><h1 class=''>Scenario: A Surprise Schedule Change</h1><div class='uline'></div><div class='scen'>📄 At the start of class, a sign says the usual lesson is replaced by a guest speaker in a different room. Sam feels worried and keeps asking classmates what is happening. Sam has a transition card in a folder but has not looked at it. The class leaves in a few minutes.</div><div class='steps'><div class='st' style='font-size:.78em'><span class='n'>1.</span><span>What is the transition, and what is Sam’s stress signal?</span></div><div class='st' style='font-size:.78em'><span class='n'>2.</span><span>List two options Sam could use. For each, give one advantage and one disadvantage.</span></div><div class='st' style='font-size:.78em'><span class='n'>3.</span><span>Write a plan Sam can start without a reminder. What cue would tell Sam to start it?</span></div></div><div class='note'>Problem-solving steps: Identify the problem → Compare options → Decide → Check → Explain.</div></div><div class='flabel'>Cycle B · SEL Level 3 · Block 3 · Session 2</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Match Changes to Strategies, Then Justify</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADLUlEQVR4nO2cQc6cMAxGnwvSLMMN5iiZm/1Xg6PMASrBciSQu0gcQjcdqnYK1FnBwJOwDI79xRlR9o3l204AnDgWgfblSFWVqDOqIxB1LhdmuynMx7TDiV1EUE1eHbpFGKSF4a4KU4v2YYahy2+E9ge2w4kdxCIiHWQn0+RwP3SNEkeQB8AgIp98Kif+FtHWJ+F7K3HsRJnaGVgEaFQ+/lROfIqIz5tCUJUvnYFg03v/L5/KiT9NoL3N56pjozm2h+xp1THncHk+9xzuEsQkIpIyt5dAeEn+sMMMwz3ncCIiIo8D2+HEm6MlrhX6dFPis0UIjcJ0U4njApS8zuvzCxB1bO/DXBXp1S0pwI9AVI/tpyey4BLTZK2aJnWrxSGOADbHu8+vQGBOnrdH1J89YLKc53DnJ3IhFlWT/qJ9UDVtzgS6mBzfeN5+GaJRE9kala+niPZFmxu6RpMom6P8ge1w4r2RdbjYA0ygw31uJT7z71Lmc8mnnrefnsjTdh9q4Y0Ux8nZXErfLJE7ph1O7BipBssOzf61HM5y+Z682uI+vwLBKrZaItdYDjcWJaaEAq/VLkCwFuSr49daLb0CcWzyK+A+vwBRQviMiXGqJtHYHE911X1+emKjw6XMzbqkCPPaHWOrbu7z8xNU0gvm8xzRdbOgmo48tl+FEJGbbrT1l8DUIl8jyKOkeR99Kif+DkHJzdYvmXxqs3hds3tsPz9RleEW0e20rKblbC5JNO7z0xNljWWzrpZ+s1cg3Wd53THtcOI3iGazoSXY+jkU2WYSUR2PbocTvx4W1mEjwRUhvmqJdL39OsQiacmU8BLiuIg8tvN5UmHT1QPb4cSbwz5ny+BTqmYze+6jqG8+ph1O7BhrQ4zJruu6qVZpfOmVPKYdTuwhBsmDmFpkcrlOfEoSZsi7mIChO6wdTrw7WggjwFJ2ri0tTB0M97lVeAmp3R0QwkHtcGLHsOWzTY8rJtFU21S91/kqxNbnZcmUIsqO654G116vQfzs8yy8hZKyh7lsdXEd7hrEZl+q1kdV20xRZ/w7vwKxLb6t35Gqd8bUmeix/SKE+P9G/XfED8vqGPfxHuk/AAAAAElFTkSuQmCC'><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play on Chromebooks or the big screen.</div><div class='ln'>After each answer, a justify step asks you to explain your reason.</div><div class='ln'>Local copy: cycle-b-sel-b3-s02-L3-game.html (same folder as this deck)</div><div class='url'>https://ferndaleinclusion.com/games/cycle-b-sel-b3-s02-L3-game.html</div></div></div></div><div class='flabel'>Cycle B · SEL Level 3 · Block 3 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>My Stress Plan · Transition Card</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>Choose a transition that can be stressful for you.</span></div><div class='st'><span class=n>2.</span><span>Write the cue and your stress signal.</span></div><div class='st'><span class=n>3.</span><span>Write the strategy you will start on your own and how you will check it.</span></div><div class='st'><span class=n>4.</span><span>Complete the self-check rubric and revise one part.</span></div></div></div><div class='flabel'>Cycle B · SEL Level 3 · Block 3 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Self-Monitoring</span></div><h1 class=''>Self-Check Before You Finish</h1><div class='uline'></div><div class='rub'><div class='card'><h3>✅ Self-check rubric</h3><div class='ri'>☐ I named a transition that can be stressful.</div><div class='ri'>☐ I named the cue and my stress signal.</div><div class='ri'>☐ My strategy is one I can start myself.</div><div class='ri'>☐ I explained how I know it worked.</div><div class='ri'>☐ I included a backup.</div></div><div class='card gold'><h3>🧰 Optional supports</h3><div class='ri'>🖍️ Highlight key words in the document.</div><div class='ri'>📋 Use the steps: Identify → Compare → Decide → Check → Explain.</div><div class='ri'>💬 Starter: “The evidence shows ___ because ___.”</div><div class='ri'>🖼️ Picture cards of calm tools are available if you want them.</div><div class='ri'>👥 Check your reasoning with a partner.</div></div></div><div class='note'>Rate yourself: 3 = I did this well · 2 = mostly · 1 = I need to revise. Revise anything rated 1 or 2.</div></div><div class='flabel'>Cycle B · SEL Level 3 · Block 3 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Great Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>🔄 You planned for stress during transitions.</div><div class='ln'>➡️ Next session: Stress at Work 💼</div></div></div><div class='flabel'>Cycle B · SEL Level 3 · Block 3 · Session 2</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

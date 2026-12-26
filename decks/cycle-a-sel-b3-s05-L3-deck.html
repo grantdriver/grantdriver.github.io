@@ -1,0 +1,145 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Toolkit Review: Rating My Tools</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#1c2f4f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf8f1;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde9a9}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#cfe8e4;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#1c2f4f;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#2f9e97;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#2f9e97;
+  box-shadow:0 10px 0 #1c2f4f;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#2f9e97}
+.pill{display:inline-block;background:#ffc82e;color:#1c2f4f;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#2f9e97;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#2f9e97;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde9a9;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#2f9e97;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#2f9e97;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#1c2f4f}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#2f9e97;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#2f9e97;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#1c2f4f;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #2f9e97;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #1c2f4f;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#2f9e97;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#2f9e97;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>
+section.L2{--fs:31px}
+section.gameslide .vid .url a.gamelink{color:#1d4fa3;text-decoration:underline}
+section.gameslide .vid .qr img{width:270px;height:270px}section.gameslide .vid .qr{padding:12px}
+.docwrap{display:flex;gap:.7em;flex:1;min-height:0}
+.doc{flex:1.35;background:#fff;border:2px solid #b9c4d6;border-radius:10px;padding:.5em .75em;font-size:.66em;line-height:1.32;box-shadow:0 4px 12px rgba(11,31,77,.08);overflow:hidden}
+.doc .dh{font-weight:800;font-size:1.12em;border-bottom:3px solid #f2b705;padding-bottom:.15em;margin-bottom:.3em}
+.doc .dm{font-size:.86em;color:#4a5876;font-weight:600;margin-bottom:.25em}
+.doc p{margin:.22em 0}
+.doc table{border-collapse:collapse;width:100%;margin:.25em 0;font-size:.95em}
+.doc td,.doc th{border:1.5px solid #8d99ad;padding:.18em .4em;text-align:left;vertical-align:top}
+.doc th{background:#eef3f8}
+.doc ul{margin:.2em 0 .2em 1.1em;padding:0}
+.doc .sig{margin-top:.3em;font-style:italic}
+.dqs{flex:1;display:flex;flex-direction:column;gap:.4em}
+.dqs .q{background:#fff;border:2px solid #f5d36a;border-radius:14px;padding:.4em .6em;font-size:.66em;font-weight:600;line-height:1.3}
+.dqs h3{margin:0 0 .2em;font-size:.72em}
+.scn{display:flex;flex-direction:column;gap:.45em}
+.scn .sit{background:#fff7dc;border:2px solid #f5d36a;border-radius:16px;padding:.45em .75em;font-size:.8em;font-weight:600;line-height:1.3}
+.scn .op{background:#fff;border:2px solid #cfdcf0;border-radius:14px;padding:.35em .7em;font-size:.74em;font-weight:600;line-height:1.28;display:flex;gap:.5em}
+.scn .op .k{color:#1d4fa3;font-weight:800}
+.rub{border-collapse:collapse;width:100%;font-size:.6em;background:#fff}
+.rub td,.rub th{border:2px solid #b9c4d6;padding:.3em .5em;vertical-align:top;text-align:left}
+.rub th{background:#eef3f8;font-weight:800}
+.rub td:first-child{font-weight:700;width:22%}
+section.docslide .docwrap{align-items:stretch}
+section.docslide .doc{font-size:.74em;display:flex;flex-direction:column}
+section.docslide .dqs .q{font-size:.62em}
+</style></head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle A · SEL Level 3 · Block 3 · Session 5</span></div><h1 class='big'>Toolkit Review: Rating My Tools</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>📝</span><span class='lb'>Verbal Check-In</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Session Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>🔍</span><span class='lb'>Learn, Analyze + Game</span><span class='tm'></span><span class='mn'>35 min</span><span class='ic'>📒</span><span class='lb'>Project Page</span><span class='tm'></span><span class='mn'>20 min</span><span class='ic'>👋</span><span class='lb'>Closing</span><span class='tm'></span><span class='mn'>10 min</span></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🔋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Check-In</span></div><h1 class=''>Verbal Check-In</h1><div class='uline'></div><div class='lines'><div class='ln'>Show your energy on your fingers.</div><div class='ln'>Say one word for how you feel, and one thing you want to get done today.</div></div><div class='vote'><span class='vbtn'>1 😴</span><span class='vbtn'>2 😕</span><span class='vbtn'>3 🙂</span><span class='vbtn'>4 😀</span><span class='vbtn'>5 🤩</span></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>💻</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Check-In</span></div><h1 class=''>Weekly Self-Check-In Form</h1><div class='uline'></div><div class='rows'><div class='card'><b class='hl'>First class of the week:</b> complete the weekly self-check-in Google Form (link in the SEL Canvas course).</div><div class='card'>Type your 2-letter code and rate each question 1 to 5.</div><div class='card'>Other days: verbal check-in only.</div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Session: Pick My Tool: My Reset Plan</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>What are the parts of a Reset Plan?</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>Why does a Reset Plan include Plan B?</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Rating a Tool 📊</h1><div class='uline'></div><div class='cols'><div class='card col' style='border-color:#1d4fa3'><div class='ch' style='background:#1d4fa3;color:#ffffff'>🙂 Better</div><div class='ci'>The feeling got smaller</div><div class='ci'>I could keep going with my task</div></div><div class='card col' style='border-color:#f2b705'><div class='ch' style='background:#f2b705;color:#0b1f4d'>😐 Same</div><div class='ci'>The feeling did not change</div><div class='ci'>The tool may not fit this situation</div></div><div class='card col' style='border-color:#1d4fa3'><div class='ch' style='background:#1d4fa3;color:#ffffff'>🙁 Worse</div><div class='ci'>The feeling got bigger</div><div class='ci'>Choose a different tool next time</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Organizing the Toolkit Binder 📒</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span><b class='hl'>Front:</b> Reset Plan.</span></div><div class='st'><span class=n>2.</span><span><b class='hl'>Next:</b> physical and breathing resets.</span></div><div class='st'><span class=n>3.</span><span><b class='hl'>Then:</b> grounding tools and cool-down words.</span></div><div class='st'><span class=n>4.</span><span><b class='hl'>Back:</b> toolkit review chart and calm-down goal.</span></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='docslide 'L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Real-World Document</span></div><h1 class=''>Read a Toolkit Review Chart</h1><div class='uline'></div><div class='docwrap'><div class='doc'><div class='dh'>Toolkit Review Chart · How Well Each Tool Works (practice sample)</div><div class='dm'>A toolkit review chart rates how well each tool works. Practice sample only.</div><table><tr><th>Tool</th><th>Type</th><th>Times I tried it</th><th>Result (better / same / worse)</th><th>Best for</th></tr><tr><td>Box breathing</td><td>Physical</td><td>4</td><td>Better 3 times, same 1 time</td><td>Feeling nervous before speaking</td></tr><tr><td>Sensory squeeze</td><td>Physical</td><td>2</td><td>Same 2 times</td><td>Not sure yet</td></tr><tr><td>5-4-3-2-1 grounding</td><td>Physical</td><td>3</td><td>Better 3 times</td><td>Feeling overwhelmed by noise</td></tr><tr><td>Cool-down words</td><td>Thinking</td><td>3</td><td>Better 2 times, same 1 time</td><td>Hot thoughts after a mistake</td></tr></table><p><b>Review note:</b> Grounding worked every time I tried it. Sensory squeeze did not change how I felt, so I may replace it.</p></div><div class='dqs'><h3>Read and analyze</h3><div class='q'>Which tool worked every time it was tried?</div><div class='q'>Which tool might the student replace? What is the evidence?</div><div class='q'>Why is it useful to record how many times a tool was tried?</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Optional Choice Board</span></div><h1 class=''>Optional Choice Board: Tools to Review</h1><div class='uline'></div><div class='cols'><div class='card col' style='border-color:#1d4fa3'><div class='ch' style='background:#1d4fa3;color:#ffffff'>☐ Option</div><div class='ci'>🌬️ Box breathing</div><div class='ci'>✊ Squeeze and release</div><div class='ci'>🌿 5-4-3-2-1</div></div><div class='card col' style='border-color:#f2b705'><div class='ch' style='background:#f2b705;color:#0b1f4d'>☐ Option</div><div class='ci'>🤲 Sensory squeeze</div><div class='ci'>💬 Cool-down words</div><div class='ci'>🚶 Break or walk</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 1 of 3: Use evidence</h1><div class='uline'></div><div class='scn'><div class='sit'>A student tried grounding three times and felt better all three times. How should the student rate grounding?</div><div class='op'><span class='k'>A.</span><span>Same, because it is boring.</span></div><div class='op'><span class='k'>B.</span><span>Better, because the evidence shows it helped each time.</span></div><div class='op'><span class='k'>C.</span><span>Worse, because it takes time.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #1c2f4f'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>Better</h1><div class='why'>Feeling better all three times is evidence the tool works.</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 2 of 3: Replace a tool</h1><div class='uline'></div><div class='scn'><div class='sit'>A tool was rated “same” both times it was tried. What is a reasonable decision?</div><div class='op'><span class='k'>A.</span><span>Keep using only that tool.</span></div><div class='op'><span class='k'>B.</span><span>Practice it once more in a different situation, or replace it with a tool that works better.</span></div><div class='op'><span class='k'>C.</span><span>Throw away the whole toolkit.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #1c2f4f'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>Practice it once more or replace it</h1><div class='why'>A tool that does not change the feeling may not fit, but one more try can confirm.</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 3 of 3: Binder organization</h1><div class='uline'></div><div class='scn'><div class='sit'>Where should the Reset Plan go in the toolkit binder?</div><div class='op'><span class='k'>A.</span><span>In the back, so it is hidden.</span></div><div class='op'><span class='k'>B.</span><span>In the front, so it is easy to find when needed.</span></div><div class='op'><span class='k'>C.</span><span>It does not belong in the binder.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #1c2f4f'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>In the front</h1><div class='why'>The Reset Plan is the quick guide for choosing tools.</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Toolkit Review: Better, Same, or Worse?</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADGUlEQVR4nO2cQW7jMAxFP0cGvHRu0KPIN5gjFb2Zc5QeoIC8DGDjz0KkpHSVDJCprSEXBhLrARFoUZ80FSGes/3XkwDgxNGIq6jhegGAVQTArh/1stugy2Hn4cQTxESS3AD1dCCwDpB5FZH3pANJklwOPA8nHjUu0wZg2tSralu+wQWAftTBx5yHE39HXGWAzHmJj5T3FCjzj/8qJ15JxATw4+0mXLALsA55sYtcfvBXOfEKIpBMADDdBPFzpMwTqZIOyGEdkeS//FVOvJBYRURkMI3+dhN+XHbhMt2kDsyyfT7wPJx40AbEmqGvIwVToAADED9HAgjlAsDz8w4I1e0xIUdvk+ckl4lEZFH1KRBw3X5+wnxpK5kLAi1nJxFTYB4SUyAi3eenJ9TJMX1b3Sy6bss38mC6z89PWMFlsjWdHwFuQLRKjDoe7vM+CLTbNoC6xK0eC03cFwC+n/dAIIfwdomzuWhlNlug1157IEy31zgOew40ogeVczbumPNw4gmz92Uq5NobqWZyquU9tvdAlMKqhvDyylRlPC3ol0fgmPNw4glT/+bN2uRbSdL1AmjZxtd5B4TlYAlo/AtTcxoF6l33+fkJbY1oKm3JXrPVsmsu1sDrcH0QJY5bY0ztiWEKpWnK6rG+n3dAtOu8ftR+qbY2Vx6BY87DiSespmSN41kCPEy8W53GfX56wjofq5MRWAN8Lruyqjn3+fkJ1OQbVa23mzru1Zz7/PRE2+G8AE0V1nL2tuvZc7UeCNvPcV9ntY6oaoDX2zsh7uVbTclKRc4UvAk59/npCXtNXkovZQOvAV5H+jrviLCON2AXPb+wDgCmDTKjNE0B4MflwPNw4lGinkvFOmoargcVR5K86TFVAJD5uPNw4lEbgCkBwD5Az6V+DYgLIJG7AFPKPe9QXef97acn7s6lJuuAJbdysSROFZ7v56cnWp8v0HTdWp9r6tYU4o85Dycet+H7F9ffXwOvl7AJJiCr9WzrSMTksf30hGVoFsztu3qSoap672/vg2i7XUuUt3NKGuW9v70vQvx/o/474g++mgfa7OW4SAAAAABJRU5ErkJggg=='><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play on the big screen or on Chromebooks.</div><div class='ln'>Justify step: explain WHY your answer fits before or after you tap.</div><div class='ln'>Local copy: cycle-a-sel-b3-s05-L3-game.html (same folder as this deck)</div><div class='url'><a class='gamelink' href='https://ferndaleinclusion.com/games/cycle-a-sel-b3-s05-L3-game.html' target='_blank' rel='noopener'>https://ferndaleinclusion.com/games/cycle-a-sel-b3-s05-L3-game.html</a></div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>Calm-Down Toolkit · Page 5: Toolkit Review</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>📒 Gather your toolkit pages.</span></div><div class='st'><span class=n>2.</span><span>📊 Rate at least 4 tools.</span></div><div class='st'><span class=n>3.</span><span>🔎 Use evidence for each rating.</span></div><div class='st'><span class=n>4.</span><span>🗂️ Organize the binder, then self-check.</span></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Strong Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>📊 Rate tools with evidence: better, same, or worse.</div><div class='ln'>📒 Keep the Reset Plan in front of the binder.</div><div class='ln'>➡️ Next session: My Calm-Down Goal</div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 3 · Session 5</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

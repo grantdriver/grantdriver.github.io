@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Recipe Budgeting</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#1c2f4f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf8f1;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde9a9}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#cfe8e4;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#1c2f4f;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#2f9e97;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#2f9e97;
+  box-shadow:0 10px 0 #1c2f4f;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#2f9e97}
+.pill{display:inline-block;background:#ffc82e;color:#1c2f4f;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#2f9e97;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#2f9e97;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde9a9;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#2f9e97;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#2f9e97;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#1c2f4f}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#2f9e97;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#2f9e97;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#1c2f4f;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #2f9e97;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #1c2f4f;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#2f9e97;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#2f9e97;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>
+section.gameslide .vid .qr img{width:260px;height:260px}section.gameslide .vid .qr{padding:12px}
+.docwrap{display:flex;gap:.8em;align-items:stretch;flex:1;min-height:0}
+.doc{flex:1.35;background:#fff;border:2px solid #b9c6dc;border-radius:10px;padding:.55em .8em;font-size:.8em;line-height:1.34;box-shadow:0 4px 12px rgba(11,31,77,.08);overflow:hidden;align-self:flex-start}
+.doc .dh{font-weight:800;font-size:1.12em;border-bottom:2px solid #1c2f4f;padding-bottom:.2em;margin-bottom:.35em;display:flex;justify-content:space-between;gap:.5em}
+.doc .dh .tag{font-size:.72em;font-weight:700;color:#2f9e97;white-space:nowrap}
+.doc .dl{margin:.18em 0;font-weight:500}
+.doc table{border-collapse:collapse;width:100%;margin:.25em 0;font-size:.95em}
+.doc td,.doc th{border:1.5px solid #8d9bb5;padding:.18em .4em;text-align:left;vertical-align:top}
+.doc th{background:#eef3f8}
+.doc .sig{margin-top:.35em;font-style:italic}
+.dqs{flex:1;display:flex;flex-direction:column;gap:.4em;align-self:flex-start}
+.dqs .q{background:#fff;border:2px solid #f5d36a;border-radius:14px;padding:.35em .6em;font-size:.7em;font-weight:600;line-height:1.3}
+.dqs .qh{font-size:.66em;font-weight:800;color:#2f9e97}
+table.lt{border-collapse:collapse;width:100%;font-size:.64em;background:#fff}
+table.lt td,table.lt th{border:2px solid #b9c6dc;padding:.3em .5em;text-align:left;vertical-align:top;font-weight:600}
+table.lt th{background:#1c2f4f;color:#fff}
+.rub{display:flex;gap:.8em}
+.rub .card{flex:1}
+.rub h3{margin:0 0 .3em;font-size:.8em}
+.rub .ri{font-size:.62em;font-weight:600;margin:.25em 0;line-height:1.3}
+.scen{background:#fff;border-left:8px solid #2f9e97;border-radius:12px;padding:.45em .8em;font-size:.7em;font-weight:600;line-height:1.32;margin-bottom:.45em}
+</style>
+</head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🥘</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle B · Transitions Level 3 · Unit 5 · Lesson 7</span></div><h1 class='big'>Recipe Budgeting</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Lesson Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Learn + Document</span><span class='tm'></span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Problem Solving, Game + Project</span><span class='tm'></span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'></span><span class='mn'>15 min</span></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 5 · Lesson 7</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Warm-Up &amp; Objective</h1><div class='uline'></div><div class='rows'><div class='card'>How can a budget help when planning meals? What could make a recipe cost more than expected?</div><div class='card'><b class='hl'>Objective:</b> I can build a recipe budget from ingredient prices and adjust it to stay within a limit (planning only).</div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 5 · Lesson 7</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Lesson: Comparing Unit Prices</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>How do you compare three items by unit price?</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>When is the better buy not the right choice?</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 5 · Lesson 7</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🥘</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Building a Recipe Budget 🥘</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span><b class='hl'>List</b> the ingredients.</span></div><div class='st'><span class=n>2.</span><span><b class='hl'>Write</b> the price of each ingredient.</span></div><div class='st'><span class=n>3.</span><span><b class='hl'>Check</b> which ingredients you already have.</span></div><div class='st'><span class=n>4.</span><span><b class='hl'>Add</b> the prices of ingredients you need to buy.</span></div><div class='st'><span class=n>5.</span><span><b class='hl'>Compare</b> the total to the limit and adjust if needed.</span></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 5 · Lesson 7</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Ways to Adjust a Recipe Budget 🔧</h1><div class='uline'></div><table class='lt'><tr><th>Adjustment</th><th>Example</th><th>Savings</th></tr><tr><td>Use what you already have</td><td>Use rice from the pantry.</td><td>Skip buying rice.</td></tr><tr><td>Choose a store brand</td><td>Store-brand cheese instead of name brand.</td><td>Often costs less.</td></tr><tr><td>Choose a lower-cost ingredient</td><td>Use beans instead of meat.</td><td>Lowers the total.</td></tr><tr><td>Buy the better unit price</td><td>Buy the larger bag if it will be used.</td><td>Lower cost per unit.</td></tr></table></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 5 · Lesson 7</div><div class='band'></div></section><section class='docslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Real-World Document</span></div><h1 class=''>Read a Sample Recipe Budget</h1><div class='uline'></div><div class='docwrap'><div class='doc'><div class='dh'><span>Sample Recipe Budget: Bean and Rice Bowls</span><span class='tag'>Sample · practice only · planning only</span></div><div class='dl'><b class='hl'>Limit: $12.00 · Serves 4</b></div><table><tr><th>Ingredient</th><th>Price</th><th>Already have?</th><th>Cost to buy</th></tr><tr><td>Rice</td><td>$2.50</td><td>Yes</td><td>$0.00</td></tr><tr><td>Black beans, 2 cans</td><td>$2.00</td><td>No</td><td>$2.00</td></tr><tr><td>Cheese</td><td>$3.50</td><td>No</td><td>$3.50</td></tr><tr><td>Salsa</td><td>$3.25</td><td>No</td><td>$3.25</td></tr><tr><td>Tortillas</td><td>$2.75</td><td>No</td><td>$2.75</td></tr><tr><td>Total to buy</td><td></td><td></td><td>$11.50</td></tr></table><div class='sig'>Planner note: Using rice from the pantry kept the total under $12.00.</div></div><div class='dqs'><div class='qh'>🔎 Read closely, then discuss:</div><div class='q'>Which ingredient is already at home?</div><div class='q'>What is the total to buy?</div><div class='q'>Is the budget within the limit? By how much?</div><div class='q'>If salsa cost $4.25, what adjustment could keep the budget within the limit? Explain.</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 5 · Lesson 7</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Video</span></div><h1 class=''>🎬 Video: Grocery Store Shopping</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeAQAAAADlUEq3AAACg0lEQVR4nO2bTWrkQAxGn8aGLN0wB8hR3DcLczP7KH2AQPVywOabRf243JlFaEhQQFo0dvVbCISq9EllE5+2/dfnWQj4e2C0tCcl0MIgLe1V2ur/0+bE54BPpmWSJG1omTage61PkqQlIugW3s3sAnB/EXPaza4MsrebGesFWM3s690I+Cl4PL3tpvXyDuvlfdT6uo3G9C1uBPw03EdwFth8G8nZCCDYv8ONgJ+GT8ddqotzGsScAKY4B33DfS26TNt/f4pFBF3CJcFyltHkwyTBtMHc/R8R9AmvFwB2ywurjUi3kbKL3s3gbmZXRz4H/AFe7UXMkuwtDbIru5VyZpJqkJ35HHC2vHcuQN42iw29rF9yORO7qEe41CqzVIrPrgxlEHN01ZzDXedTyyTVCA6S0tDSLyoZt3BTEyXfcme7NLWlohYTRA46hWmHHLmpfbS3F2gqP8fXic8Bn+xxppSfppJ+5OClHGknPgd8stJ6oWybeXFOxwE5qCWnE58DPlmNYJUP9czjKEPzWuyiPuGSeXOd8D4k4iEzIgedwt1kvupBOh1fXiFy0CvMoRdqoGpKZj1IkYehJpzC/TmYM48q5tX6NEB01bzCvR7MpctU0q9uoKXEiV3UKdxm9LWh1uRDubWWoE3rnfgc8MnK6ZfoM6811DowctAnfJrR5+KzJSJw6rRFBD3Cj3e265Cwnn5Mh1CMCDqF61016Jqju5nZmNfgPn69GwE/BzdFv50vOanFEojZhGP4FMFupFv7a0XMR2f7B8H3F9mVQXa9j+jP60bcVfMMj5S6cwfYTXP6jQAEf+2QE4rvB33CpzvbtElS6mvROqWIXdQjbPEN7w+H/wHo8n0hi9r56gAAAABJRU5ErkJggg=='><div class='qcap'>Watch video</div></div><div class='info'><div class='ln'>Length: 3:00</div><div class='ln'>Shows grocery store shopping, including finding items and comparing choices.</div><div class='ln'>Watch for 1 idea you can use in your work today.</div><div class='url'>https://www.youtube.com/watch?v=_7dHUN2ORDk</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 5 · Lesson 7</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Problem Solving</span></div><h1 class=''>Scenario: Over the Limit</h1><div class='uline'></div><div class='scen'>📄 Avery plans a pasta dinner with a $10.00 limit. Ingredients to buy: pasta $1.75, sauce $3.50, cheese $3.00, salad $3.25. Avery already has olive oil and spices.</div><div class='steps'><div class='st' style='font-size:.78em'><span class='n'>1.</span><span>What is the problem? State it in one sentence.</span></div><div class='st' style='font-size:.78em'><span class='n'>2.</span><span>Calculate the total. Show the math.</span></div><div class='st' style='font-size:.78em'><span class='n'>3.</span><span>List two adjustments. For each, explain how it helps and what the new total could be.</span></div></div><div class='note'>Problem-solving steps: Identify the problem → Compare options → Decide → Check → Explain.</div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 5 · Lesson 7</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Match Ingredients to Prices, Then Justify</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADKUlEQVR4nO2cTY6cMBCFvwpIvXRLOUAfBa42N4OjzAEimWVLoMqiXMa9m5aSCZDyogXCT8J6uF79uUV5b2w/3gRAII6FQKd6pdlvB13RKakyqKqqrj4prcdcRyDeGDqlwqpq7oxkMLpXCt1pxbifgvNrIDYRuQPzY4VZRGyzz3JTGevMWUS+860C8T2ITRhyp7D0xcB/SA9D/qdvFYg/i+jbm+WmYsQrMEu3ypB/rsz3X9/7VoH4m4hWz6e0ohOdmoBPdMV9K8oeen4ZxCIiInXDp2fRc9JTmO+gH3cQEREZD7yOQHx16D5sx+fOb8G2OKR9Uuzz0yPMotuV6ktAPnhU/jIlOD89ApdyNRXf4/PyCfi2twdDcH5+hCXemuybjewfg6padtYyNpGHuwCCIuCFUIvFTdl3v52ahQ2//QKIquIlxVryrJlGz/07sKfHXEcg3hhu1t2iT5Vz2925073aEnp+BYQnYSgCXnKvdBarNbYdQs+vgfAKatJK8u604QXVDIX44Pz8iOK3m6Oeu4Zfr5p33lVhkVxwfnpETat7QA6V+Gr0J1f24PwKiN0fx132quep+HU2igEIzk+PaMy6/Ux0HosD7r5VyQ/Oz4/AmaZtjXA73qq9XYVtPz+i6LmJeoaabgOaHe9WIDi/AIJGsaH6a/sW90ILReOD89MjamPMXkTfkzDwko6J+vmVEKp5ExmXHlh6uy3fwGcPQ95EJzZhvh96HYH4yuiBTYBOBUAG3XohZRVSRkhPUVBk+LwpQ45zLKdH1M5HmtMrTf28tkRG7vViCBmTKiy3ouLzQ5VZehj0KR69A0M+9DoC8aXR7POm1THXNuf8Mjl8uAsgXvpewQ28O+pNe5y3zRxzHYF4Y7TnUi1W0z0Wp+mjiD6ZqyB6SBlg65lHYMhbryx3AW4Kae2x+NxONh10HYF4D+HnUgu1PSIP1XKORW4q4yIiY3pK+HCXQ6SnReoMn+JXuTyzVOxH5GTOj2jq56Xa8tL8qvoSs4eeXwHx+j8TwF5NK5y7yx718wsh6rnU+bFSDPzSI2NSk3LvdN/iXOolEBL/G/XfIX4Dt6UuIDeHRWEAAAAASUVORK5CYII='><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play on Chromebooks or the big screen.</div><div class='ln'>After each answer, a justify step asks you to explain your reason.</div><div class='ln'>Local copy: cycle-b-transitions-u5-l07-L3-game.html (same folder as this deck)</div><div class='url'>https://ferndaleinclusion.com/games/cycle-b-transitions-u5-l07-L3-game.html</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 5 · Lesson 7</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>Smart Shopper Folder · Recipe Budget Page</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>Choose a meal to plan (planning only).</span></div><div class='st'><span class=n>2.</span><span>List ingredients and prices.</span></div><div class='st'><span class=n>3.</span><span>Add costs and adjust to stay within the limit.</span></div><div class='st'><span class=n>4.</span><span>Complete the self-check rubric and revise one part.</span></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 5 · Lesson 7</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Self-Monitoring</span></div><h1 class=''>Self-Check Before You Finish</h1><div class='uline'></div><div class='rub'><div class='card'><h3>✅ Self-check rubric</h3><div class='ri'>☐ I listed ingredients.</div><div class='ri'>☐ I wrote prices.</div><div class='ri'>☐ I checked what I already have.</div><div class='ri'>☐ I added the total.</div><div class='ri'>☐ I adjusted to stay within the limit.</div></div><div class='card gold'><h3>🧰 Optional supports</h3><div class='ri'>🖍️ Highlight key words in the document.</div><div class='ri'>📋 Use the problem-solving steps: Identify → Compare → Decide → Check → Explain.</div><div class='ri'>💬 Starter: “The evidence shows ___ because ___.”</div><div class='ri'>🖼️ Picture supports are available if you want them.</div><div class='ri'>👥 Check your reasoning with a partner.</div></div></div><div class='note'>Rate yourself: 3 = I did this well · 2 = mostly · 1 = I need to revise. Revise anything rated 1 or 2.</div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 5 · Lesson 7</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Great Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>🥘 You built and adjusted a recipe budget.</div><div class='ln'>➡️ Next lesson: Tip and Tax Math 🧾</div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 5 · Lesson 7</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

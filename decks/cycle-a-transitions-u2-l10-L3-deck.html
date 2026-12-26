@@ -1,0 +1,145 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Sweeping by Myself: Skills Check and “What If?” Problems</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#0b1f4d;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf7ee;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde8a6}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#dbe5f5;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#0b1f4d;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#1d4fa3;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#1d4fa3;
+  box-shadow:0 10px 0 #0b1f4d;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#1d4fa3}
+.pill{display:inline-block;background:#ffc82e;color:#0b1f4d;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#1d4fa3;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#1d4fa3;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde8a6;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#1d4fa3;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#1d4fa3;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde8a6;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#0b1f4d}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#1d4fa3;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#1d4fa3;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#0b1f4d;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde8a6;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #1d4fa3;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #0b1f4d;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#1d4fa3;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#1d4fa3;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>
+section.L2{--fs:31px}
+section.gameslide .vid .url a.gamelink{color:#1d4fa3;text-decoration:underline}
+section.gameslide .vid .qr img{width:270px;height:270px}section.gameslide .vid .qr{padding:12px}
+.docwrap{display:flex;gap:.7em;flex:1;min-height:0}
+.doc{flex:1.35;background:#fff;border:2px solid #b9c4d6;border-radius:10px;padding:.5em .75em;font-size:.66em;line-height:1.32;box-shadow:0 4px 12px rgba(11,31,77,.08);overflow:hidden}
+.doc .dh{font-weight:800;font-size:1.12em;border-bottom:3px solid #f2b705;padding-bottom:.15em;margin-bottom:.3em}
+.doc .dm{font-size:.86em;color:#4a5876;font-weight:600;margin-bottom:.25em}
+.doc p{margin:.22em 0}
+.doc table{border-collapse:collapse;width:100%;margin:.25em 0;font-size:.95em}
+.doc td,.doc th{border:1.5px solid #8d99ad;padding:.18em .4em;text-align:left;vertical-align:top}
+.doc th{background:#eef3f8}
+.doc ul{margin:.2em 0 .2em 1.1em;padding:0}
+.doc .sig{margin-top:.3em;font-style:italic}
+.dqs{flex:1;display:flex;flex-direction:column;gap:.4em}
+.dqs .q{background:#fff;border:2px solid #f5d36a;border-radius:14px;padding:.4em .6em;font-size:.66em;font-weight:600;line-height:1.3}
+.dqs h3{margin:0 0 .2em;font-size:.72em}
+.scn{display:flex;flex-direction:column;gap:.45em}
+.scn .sit{background:#fff7dc;border:2px solid #f5d36a;border-radius:16px;padding:.45em .75em;font-size:.8em;font-weight:600;line-height:1.3}
+.scn .op{background:#fff;border:2px solid #cfdcf0;border-radius:14px;padding:.35em .7em;font-size:.74em;font-weight:600;line-height:1.28;display:flex;gap:.5em}
+.scn .op .k{color:#1d4fa3;font-weight:800}
+.rub{border-collapse:collapse;width:100%;font-size:.6em;background:#fff}
+.rub td,.rub th{border:2px solid #b9c4d6;padding:.3em .5em;vertical-align:top;text-align:left}
+.rub th{background:#eef3f8;font-weight:800}
+.rub td:first-child{font-weight:700;width:22%}
+section.docslide .docwrap{align-items:stretch}
+section.docslide .doc{font-size:.74em;display:flex;flex-direction:column}
+section.docslide .dqs .q{font-size:.62em}
+</style></head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🧩</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</span></div><h1 class='big'>Sweeping by Myself: Skills Check and “What If?” Problems</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Lesson Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Learn + Document</span><span class='tm'></span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Practice, Game + Project</span><span class='tm'></span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'></span><span class='mn'>15 min</span></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Warm-Up &amp; Objective</h1><div class='uline'></div><div class='rows'><div class='card'><b class='hl'>Objective:</b> I can complete a sweeping skills check independently and use a 4-step problem-solving model to solve sweeping problems.</div><div class='card'><b class='hl'>Warm-up:</b> Think of a time a chore did not go as planned. What did you do?</div><div class='card'>Warm-Up → Review → Learn → Document → Practice → Game → Project → Wrap-Up</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Lesson: Sweeping a Floor Zone</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>Why do you start sweeping at the far side of a zone?</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>What should you do if you see broken glass?</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🧩</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>4-Step Problem Solving 🧩</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span><b class='hl'>Name</b> the problem in one sentence.</span></div><div class='st'><span class=n>2.</span><span><b class='hl'>Think</b> of two possible solutions.</span></div><div class='st'><span class=n>3.</span><span><b class='hl'>Choose</b> the safest solution that works.</span></div><div class='st'><span class=n>4.</span><span><b class='hl'>Try</b> it and check the result.</span></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>✅</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Sweeping Skills Check Standard ✅</h1><div class='uline'></div><div class='rows'><div class='card'>Complete the sweeping steps <b class='hl'>on your own</b>.</div><div class='card'>Make <b class='hl'>one pile</b> and empty the dustpan into the trash.</div><div class='card'>Pass the <b class='hl'>quality check</b>: edges, corners, and under furniture are clean.</div><div class='card'>Record the result and any problem you solved in your skills log.</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='docslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Real-World Document</span></div><h1 class=''>Read the “What If?” Problem Cards</h1><div class='uline'></div><div class='docwrap'><div class='doc'><div class='dh'>“What If?” Problem Cards · Sweeping Skills Check (practice sample)</div><div class='dm'>Problem cards and a 4-step problem-solving model. Practice sample only.</div><table><tr><th>Card</th><th>What if…</th><th>Problem-solving steps</th></tr><tr><td>1</td><td>The dirt keeps sliding under the dustpan.</td><td rowspan='4'>1. Name the problem.<br>2. Think of two possible solutions.<br>3. Choose the safest solution that works.<br>4. Try it and check the result.</td></tr><tr><td>2</td><td>A chair is in the middle of the zone you need to sweep.</td></tr><tr><td>3</td><td>You find a wet spot on the floor.</td></tr><tr><td>4</td><td>After you empty the dustpan, crumbs are still in the corner.</td></tr></table><p><b>Skills check standard:</b> Complete the sweeping steps on your own, make one pile, empty the dustpan, and pass the quality check (edges, corners, under furniture).</p></div><div class='dqs'><h3>Read and analyze</h3><div class='q'>For Card 2, what is the problem, and what is one safe solution?</div><div class='q'>Why does the model ask for two possible solutions before choosing?</div><div class='q'>How do you know if your chosen solution worked?</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Video</span></div><h1 class=''>🎬 Video: Kitchen Safety</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeAQAAAADlUEq3AAACmUlEQVR4nO2bTYrkMAyFn8aBWTo3qKO4bjBHGuZm8VH6AAWufcKbheW/WjUF3ahBWoRU+VsIHrL1bEeIT8f16/Ms4PD3wODR31jmB4BAJJ5tPJ5Gcnb4BY4k2YQS2QG5I5AHLuEBgCTJw1LODi/wJSI7gHw7wQOB9b+/JRB5B5BF5OvTcPgteJt/PDcI4kOYb6yCSirXd6Th8NvwoiDCCTx/U9KHgKlc66iVnB1+hQO1dYkn5I5LkHedQPlvB5BIfn0aDr8Fb8BT+q9rY76dG/OfhwyboePRSs4OL8ERB4J2pYnUukzTuLsJizB4RDUSkxVMRbUcNsMVNApX+8AjkkB9nE3VeKI6+lQAd/RG4aXy2gRaZWTRCq2CJq9Bk3DTqG7CACqeNp+6DrYBIzk7vASP2DWqG6HkXI0IrMvi4QqahLuCk1AAXkuyLotGcnZ4CbIEtq5lWAoSqaAvhrUujeTs8BK65sV57tTWFHr2pM2OK2gSrlPkKtTUmupRhTakRnJ2eImmYCBZ2uMAmgtsb16DRmGobuy2r/Sepm+ywf2gXRita9HKG1awFWLoztAVtAirm9BSI1tr2rezW0m6mzAKt1KrPp7TEjg3NrU/dQUtwrqrNq2DnB291iDdD5qF2yza2plRjXrEVAbnClqE5/PBdYd0GMU66m7CJryc0cfelbY9mdrTtONCIzk7vMJZNJA+NozrTm0Cveo1GbLYydnhBe5uIt9OIO+XIJVAude7v4HAcwPybihnh3tsAK4NiA8Az+1EOi6g3VoD810AIJySin/5YhGe7sSMrkVvzAAYmzW+DhqFXxVs12a6bsC4umYkZ4eXGLtqqlskJ1+RxtmTK2gSnh3feBsGH81h+J6MUVj8G94fDv8HAG2WkjO2YXwAAAAASUVORK5CYII='><div class='qcap'>Watch video</div></div><div class='info'><div class='ln'>Length: 4:29 (play 2:25–3:50)</div><div class='ln'>A problem-solving clip about staying safe in the kitchen. Use it with the “What if?” sweeping problems.</div><div class='ln'>Watch for: one problem and how the person handles it safely.</div><div class='url'>https://www.youtube.com/watch?v=KrJWxGHihuQ&amp;t=145s</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Optional Choice Board</span></div><h1 class=''>Optional Choice Board: Problem-Solving Tools</h1><div class='uline'></div><div class='cols'><div class='card col' style='border-color:#1d4fa3'><div class='ch' style='background:#1d4fa3;color:#ffffff'>☐ Option</div><div class='ci'>📋 Written procedure</div><div class='ci'>🪥 Small brush for corners</div><div class='ci'>🧽 Dustpan held flat</div></div><div class='card col' style='border-color:#f2b705'><div class='ch' style='background:#f2b705;color:#0b1f4d'>☐ Option</div><div class='ci'>🪑 Move the chair</div><div class='ci'>🧻 Paper towels for wet spots</div><div class='ci'>🧑‍🏫 Ask an adult</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 1 of 3: Name the problem</h1><div class='uline'></div><div class='scn'><div class='sit'>You are sweeping and the dirt keeps sliding under the dustpan. Which sentence best names the problem?</div><div class='op'><span class='k'>A.</span><span>“Sweeping is hard.”</span></div><div class='op'><span class='k'>B.</span><span>“There is a gap under the dustpan, so dirt slides under it.”</span></div><div class='op'><span class='k'>C.</span><span>“The broom is blue.”</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>“There is a gap under the dustpan, so dirt slides under it.”</h1><div class='why'>A clear problem statement describes exactly what is going wrong.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 2 of 3: Choose the safest solution</h1><div class='uline'></div><div class='scn'><div class='sit'>A wet spot is on the floor in your sweeping zone. Which solution is safest?</div><div class='op'><span class='k'>A.</span><span>Sweep through the wet spot quickly.</span></div><div class='op'><span class='k'>B.</span><span>Sweep around the wet spot, then dry it with paper towels or tell an adult.</span></div><div class='op'><span class='k'>C.</span><span>Ignore it and finish later.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>Sweep around the wet spot, then dry it</h1><div class='why'>Sweeping water spreads it and can cause slips.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 3 of 3: Check the result</h1><div class='uline'></div><div class='scn'><div class='sit'>You swept crumbs out of a corner with a small brush. How do you check if the solution worked?</div><div class='op'><span class='k'>A.</span><span>Assume it worked.</span></div><div class='op'><span class='k'>B.</span><span>Look in the corner again to see if crumbs are gone.</span></div><div class='op'><span class='k'>C.</span><span>Ask someone to sweep it again.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>Look in the corner again</h1><div class='why'>Step 4 says to check the result after trying a solution.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: What If? Solve the Sweeping Problem</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADL0lEQVR4nO2cTW6kQAyFPw9IWVZLOUCOQh8djpIDRIJlJNCbRZWryGTTSPNDM/aiRANPasvt8vNPtYljsv04CIBAnAuBxi9XyjIDg1akGTSm1V9K6zn1CMQB0ZgkSWs2N4MkSCsMczF3e6oxbP78CHfitFb7StLcZWfPV2Nayy4QNr8YYnjvMbMepttmdqcTsBnD/A+/VSB+N6Lff0hrL5ZXDLoVls1EWvuviHPqEYhjiLKPM9mLIH1a3u+nN4np5m/mQH9mPQLxMGIxyzs66dPcyJv5Akw3MDMzu59Yj0A8KD1DzdCHGcHSY8O85VtGAsiRHYj8/AKIXTZWEnI1ji55Jiflp8HbL4DwmkwqlZiSl6U1p2lAl83NMHeKmsxFELn+spndk/LeDoDZW3mQP0+3zTSeWI9APCoa6VScmOb2a93bi9szzJ0khZ9fADHMZCf2bKxTq8EDnewO5P1gup1Wj0A8LDu+JlU2V0N5XlLE8wsh+MWnncGr7Pd1qQzvnHoE4oBkI+cdvUVxt35rueAM/px6BOKAFPvO4AlbpXTO4TxxV3C4SyBoRi4zE7PfI0mlpZZ8v494fgFEiefFtM2x5ZWYVoIr2/859QjE49ID3WplAYb3FwFbr+n2kd/RZF5vH+aotz89osVpKERONZTrS1Cfg8NdA7GP55XIfVsg5uGug6itlELfMl8D3LHzPdVfRNj86RG0bmmrw7W5SKdvQOTnV0Jsluvtu9r6sh+Cs7tbP+rtV0B4HS61qQgnbbvWuWdtEc+vgZjsRd4m78TwbqVh7o00YOnRWMbjzqpHIB4W5+PtCEs5x7JvnauOzYSfPz+inlJrbdTC6wpbLxPOEBzuKohak2lRvEm3q87UQH9OPQJxBDFZEWfrnfb19hzefSjur32rQPw5RA9pBth6Bm2eoi2vK9NtRtObMFIp21jU2y+A6IGth/QBLK9iupcnAjDS1sNiQMr3zqlHIA7I7ixyHYfZXY27JXO9c+oRiAOyP39Oa7kA0Jov9ScQHO75Ed9GXusgpFfeva/mM3Ln1CMQB2T/fzJJdbi5pG4liXMuH35+BYTF/0b9d4ifVFf9sS8NXS4AAAAASUVORK5CYII='><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play on the big screen or on Chromebooks.</div><div class='ln'>Justify step: explain WHY your answer fits before or after you tap.</div><div class='ln'>Local copy: cycle-a-transitions-u2-l10-L3-game.html (same folder as this deck)</div><div class='url'><a class='gamelink' href='https://ferndaleinclusion.com/games/cycle-a-transitions-u2-l10-L3-game.html' target='_blank' rel='noopener'>https://ferndaleinclusion.com/games/cycle-a-transitions-u2-l10-L3-game.html</a></div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>My Clean-Up Routine Binder · Sweeping Skills Check and Problem Solving</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>✅ Review the skills check standard.</span></div><div class='st'><span class=n>2.</span><span>🧹 Complete the sweeping skills check.</span></div><div class='st'><span class=n>3.</span><span>🧩 Solve “What if?” problems with 4 steps.</span></div><div class='st'><span class=n>4.</span><span>📒 Record the result, then self-check.</span></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Strong Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>🧩 Name the problem, think of solutions, choose safely, try and check.</div><div class='ln'>✅ A skills check measures independence and quality.</div><div class='ln'>➡️ Next lesson: Laundry</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 2 · Lesson 10</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

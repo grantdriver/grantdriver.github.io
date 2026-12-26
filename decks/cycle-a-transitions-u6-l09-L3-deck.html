@@ -1,0 +1,145 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Route Walk Practice: Follow My Map</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#0b1f4d;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf7ee;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde8a6}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#dbe5f5;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#0b1f4d;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#1d4fa3;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#1d4fa3;
+  box-shadow:0 10px 0 #0b1f4d;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#1d4fa3}
+.pill{display:inline-block;background:#ffc82e;color:#0b1f4d;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#1d4fa3;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#1d4fa3;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde8a6;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#1d4fa3;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#1d4fa3;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde8a6;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#0b1f4d}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#1d4fa3;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#1d4fa3;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#0b1f4d;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde8a6;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #1d4fa3;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #0b1f4d;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#1d4fa3;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#1d4fa3;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>
+section.L2{--fs:31px}
+section.gameslide .vid .url a.gamelink{color:#1d4fa3;text-decoration:underline}
+section.gameslide .vid .qr img{width:270px;height:270px}section.gameslide .vid .qr{padding:12px}
+.docwrap{display:flex;gap:.7em;flex:1;min-height:0}
+.doc{flex:1.35;background:#fff;border:2px solid #b9c4d6;border-radius:10px;padding:.5em .75em;font-size:.66em;line-height:1.32;box-shadow:0 4px 12px rgba(11,31,77,.08);overflow:hidden}
+.doc .dh{font-weight:800;font-size:1.12em;border-bottom:3px solid #f2b705;padding-bottom:.15em;margin-bottom:.3em}
+.doc .dm{font-size:.86em;color:#4a5876;font-weight:600;margin-bottom:.25em}
+.doc p{margin:.22em 0}
+.doc table{border-collapse:collapse;width:100%;margin:.25em 0;font-size:.95em}
+.doc td,.doc th{border:1.5px solid #8d99ad;padding:.18em .4em;text-align:left;vertical-align:top}
+.doc th{background:#eef3f8}
+.doc ul{margin:.2em 0 .2em 1.1em;padding:0}
+.doc .sig{margin-top:.3em;font-style:italic}
+.dqs{flex:1;display:flex;flex-direction:column;gap:.4em}
+.dqs .q{background:#fff;border:2px solid #f5d36a;border-radius:14px;padding:.4em .6em;font-size:.66em;font-weight:600;line-height:1.3}
+.dqs h3{margin:0 0 .2em;font-size:.72em}
+.scn{display:flex;flex-direction:column;gap:.45em}
+.scn .sit{background:#fff7dc;border:2px solid #f5d36a;border-radius:16px;padding:.45em .75em;font-size:.8em;font-weight:600;line-height:1.3}
+.scn .op{background:#fff;border:2px solid #cfdcf0;border-radius:14px;padding:.35em .7em;font-size:.74em;font-weight:600;line-height:1.28;display:flex;gap:.5em}
+.scn .op .k{color:#1d4fa3;font-weight:800}
+.rub{border-collapse:collapse;width:100%;font-size:.6em;background:#fff}
+.rub td,.rub th{border:2px solid #b9c4d6;padding:.3em .5em;vertical-align:top;text-align:left}
+.rub th{background:#eef3f8;font-weight:800}
+.rub td:first-child{font-weight:700;width:22%}
+section.docslide .docwrap{align-items:stretch}
+section.docslide .doc{font-size:.74em;display:flex;flex-direction:column}
+section.docslide .dqs .q{font-size:.62em}
+</style></head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🚶</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</span></div><h1 class='big'>Route Walk Practice: Follow My Map</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Lesson Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Learn + Document</span><span class='tm'></span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Practice, Game + Project</span><span class='tm'></span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'></span><span class='mn'>15 min</span></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Warm-Up &amp; Objective</h1><div class='uline'></div><div class='rows'><div class='card'><b class='hl'>Objective:</b> I can follow my planned route on an in-school walk, find landmarks, use safety steps, record results, and reflect on what worked and what to improve.</div><div class='card'><b class='hl'>Warm-up:</b> What could help you notice if you took a wrong turn?</div><div class='card'>Warm-Up → Review → Learn → Document → Practice → Game → Project → Wrap-Up</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Lesson: More Public Manners</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>Name two movie theater manners.</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>Name two store manners.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🚶</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Route Walk Steps 🚶</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span><b class='hl'>Review</b> your route map before starting.</span></div><div class='st'><span class=n>2.</span><span><b class='hl'>Follow</b> the route in order.</span></div><div class='st'><span class=n>3.</span><span><b class='hl'>Find</b> each landmark.</span></div><div class='st'><span class=n>4.</span><span><b class='hl'>Use</b> safety steps at crossings.</span></div><div class='st'><span class=n>5.</span><span><b class='hl'>Record</b> results and reflect.</span></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔄</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>If You Miss a Turn 🔄</h1><div class='uline'></div><div class='rows'><div class='card'><b class='hl'>Stop</b> and stay calm.</div><div class='card'><b class='hl'>Check</b> your map and the last landmark.</div><div class='card'><b class='hl'>Go back</b> to the last landmark if needed.</div><div class='card'><b class='hl'>Ask</b> staff if you are unsure.</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='docslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Real-World Document</span></div><h1 class=''>Read the Practice Checklist</h1><div class='uline'></div><div class='docwrap'><div class='doc'><div class='dh'>Route Walk Practice Checklist (practice sample)</div><div class='dm'>A route walk checklist records what happened on a practice walk. Practice sample only.</div><table><tr><th>Check</th><th>Done?</th><th>Notes</th></tr><tr><td>Followed the route in order</td><td>☑</td><td>Missed one turn and went back.</td></tr><tr><td>Found both landmarks</td><td>☑</td><td>Library door and gym sign.</td></tr><tr><td>Used safety steps at hallway crossings</td><td>☑</td><td>Stopped and looked.</td></tr><tr><td>Arrived at the destination</td><td>☑</td><td>Main office.</td></tr></table><p><b>Reflection:</b> I missed a turn because I did not check the landmark. Next time I will check each landmark before turning.</p></div><div class='dqs'><h3>Read and analyze</h3><div class='q'>What happened when the walker missed a turn?</div><div class='q'>Which landmarks did the walker find?</div><div class='q'>What will the walker do next time?</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Optional Choice Board</span></div><h1 class=''>Optional Choice Board: Route Checks</h1><div class='uline'></div><div class='cols'><div class='card col' style='border-color:#1d4fa3'><div class='ch' style='background:#1d4fa3;color:#ffffff'>☐ Option</div><div class='ci'>🗺️ Look at the map</div><div class='ci'>📍 Find a landmark</div><div class='ci'>🔢 Follow step numbers</div></div><div class='card col' style='border-color:#f2b705'><div class='ch' style='background:#f2b705;color:#0b1f4d'>☐ Option</div><div class='ci'>🔄 Go back to last landmark</div><div class='ci'>🧑‍🏫 Ask staff</div><div class='ci'>✅ Check off steps</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 1 of 3: Missed turn</h1><div class='uline'></div><div class='scn'><div class='sit'>You realize you missed a turn. What is best?</div><div class='op'><span class='k'>A.</span><span>Keep walking and hope.</span></div><div class='op'><span class='k'>B.</span><span>Stop, check your map and last landmark, and go back if needed.</span></div><div class='op'><span class='k'>C.</span><span>Run.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>Stop, check your map and last landmark, and go back if needed.</h1><div class='why'>Checking helps you get back on route.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 2 of 3: Landmark</h1><div class='uline'></div><div class='scn'><div class='sit'>Why should you find landmarks during the walk?</div><div class='op'><span class='k'>A.</span><span>They confirm you are on the right route.</span></div><div class='op'><span class='k'>B.</span><span>They slow you down only.</span></div><div class='op'><span class='k'>C.</span><span>They are decorations.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>They confirm you are on the right route.</h1><div class='why'>Landmarks confirm location.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 3 of 3: Reflection</h1><div class='uline'></div><div class='scn'><div class='sit'>Which reflection is specific?</div><div class='op'><span class='k'>A.</span><span>“It was fine.”</span></div><div class='op'><span class='k'>B.</span><span>“I missed a turn because I did not check the landmark. Next time I will check each landmark before turning.”</span></div><div class='op'><span class='k'>C.</span><span>“Walk.”</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>“I missed a turn because I did not check the landmark…”</h1><div class='why'>It explains what happened and a next step.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Route Walk Practice</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADTklEQVR4nO2cTY6kOBBGXwyWammkPkAdBW7WmpvBUeoALZllSUZfL2wDmatiNFND0hGLFEn6SYQC2/HnNHFO1r9OAuDEtQg0PV1F1ddgUEZKoCnmNijma+rhxCkiSpIyDJKK4QdlYAkwv2cYEkj118vq4cQJYjWzHpj71exnAljemvU/3uq0n83sO5/Kie8gho+A/rZQrT/SCVjt/30qJ/5tIjzfGMq07jIsq4mYn4ZcUw8nzhGdpATMfZ3YxWmb3yXmvo0cVJy76+rhxJeJxczMAhA/rRl5NfZlfe7BzMxsvLAeTnxRQlvMgSGtwBKwcgUYEaDs7IDH57cg5r7OaStOW8zVkYNOmujEkMBGVmPuL6uHE18WTVHFtJoASbkkYaTUCehUwvUhlTfimno4cY5YzX7q02yMko1L9dPNSjpm39RX85zMHQjKFFeqzntLwOa2AMQ67RlSJ0k+z29ADGk1s341iJKNbZVv0slGAGLG9/M7EGUhr1750iNYjeHjTQYhG4RWX1l+ZCNeVA8nTkgpr1TpDtWW4rRtH1uF7Zp6OHFCqs33vZttj1eu1bQHD/6aejhxQiSpROW1lhr3uGz7ulvfbf76RO2K2KdzqZU3mzMk2N8Ij8/vQNTFXIk6zw/7+cNVTdu4zV+fCJS6KV1m7hPMYymuBc39rzJGs7V8+5A83/7yBM1Vy1AS7FHbVq6HTT25D3cP4pBW3w1fGyH3D7Z+OF/bX5+oNt88c/a66dBcutomWa7c5i9P0FLte0DeEuyH+K0M9bX9HkRLwsSjpfdCS+169ljtTsSxTP6UmDmUznX44Zp6OHGGmPvVGPRppSemtbGzFdKAJaCptsddVQ8nviyHfHv1zGsq9lg619Y24/P89YnHesp+QK2F5tWXB9yHuwux1U72XXyXFrhPLUXj+/k9iNmq1DvxMd+eHjrdv+2pnPjviAAxAayhdccALD9K+l3zew5GrHka83z7DYgArAHiLyB+mqAeZxBsZxoWA2K5d009nPiHxBKwsR1DNrOApvK1k6bFzyLfj9jOI9rYNvByHL2eY+nkfa93IGob+zFWe8q8t7pai+muqYcTJ+T4fzJR9YDa3hJZgrgSmnusdg/C/H+j/jjiN9bSw7KVKITwAAAAAElFTkSuQmCC'><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play on the big screen or on Chromebooks.</div><div class='ln'>Justify step: explain WHY your answer fits before or after you tap.</div><div class='ln'>Local copy: cycle-a-transitions-u6-l09-L3-game.html (same folder as this deck)</div><div class='url'><a class='gamelink' href='https://ferndaleinclusion.com/games/cycle-a-transitions-u6-l09-L3-game.html' target='_blank' rel='noopener'>https://ferndaleinclusion.com/games/cycle-a-transitions-u6-l09-L3-game.html</a></div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>My Community Navigation Book · Route Practice</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>🗺️ Review map.</span></div><div class='st'><span class=n>2.</span><span>🚶 Follow route.</span></div><div class='st'><span class=n>3.</span><span>📝 Record results.</span></div><div class='st'><span class=n>4.</span><span>💬 Reflect.</span></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Strong Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>🚶 Follow your route and check landmarks.</div><div class='ln'>💬 Reflect on what worked and what to improve.</div><div class='ln'>➡️ Next lesson: Showcase: My Community Book</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 6 · Lesson 9</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

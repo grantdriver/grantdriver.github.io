@@ -1,0 +1,117 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Planning a Bus Trip</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#1c2f4f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf8f1;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde9a9}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#cfe8e4;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#1c2f4f;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#2f9e97;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#2f9e97;
+  box-shadow:0 10px 0 #1c2f4f;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#2f9e97}
+.pill{display:inline-block;background:#ffc82e;color:#1c2f4f;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#2f9e97;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#2f9e97;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde9a9;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#2f9e97;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#2f9e97;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#1c2f4f}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#2f9e97;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#2f9e97;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#1c2f4f;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #2f9e97;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #1c2f4f;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#2f9e97;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#2f9e97;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>section.gameslide .vid .qr img{width:280px;height:280px}section.gameslide .vid .qr{padding:12px}</style></head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🗺️</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</span></div><h1 class='big'>Planning a Bus Trip</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Lesson Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Learn</span><span class='tm'></span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Practice, Game + Project</span><span class='tm'></span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'></span><span class='mn'>15 min</span></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Check-In &amp; Objective</h1><div class='uline'></div><div class='rows'><div class='card'>Show 1–5 on your fingers for energy.</div><div class='card'>I can plan a trip with departure and arrival times.</div><div class='card'>Warm-Up → Review → Learn → Practice → Game → Project → Wrap-Up</div></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Lesson: Reading a Bus Schedule</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>💬 Explain how to find a time on a schedule.</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>📅 Why check weekday or weekend?</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Trip Plan: Route 12, Trip A 🚌</h1><div class='uline'></div><div class='cols'><div class='card col' style='border-color:#1d4fa3'><div class='ch' style='background:#1d4fa3;color:#ffffff'>Leave</div><div class='ci'>🚏 Board at Transit Center</div><div class='ci'>🕒 Departs 8:30</div></div><div class='card col' style='border-color:#f2b705'><div class='ch' style='background:#f2b705;color:#0b1f4d'>Arrive</div><div class='ci'>📚 Get off at Library</div><div class='ci'>🕒 Arrives 8:42</div></div><div class='card col' style='border-color:#1f8a4c'><div class='ch' style='background:#1f8a4c;color:#ffffff'>Plan ahead</div><div class='ci'>⏰ Arrive at the stop 5 minutes early</div><div class='ci'>💵 Have the fare ready</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🗺️</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Plan a Bus Trip 🗺️</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>1️⃣ 🚏 Choose the stop where I get on.</span></div><div class='st'><span class=n>2.</span><span>2️⃣ 🏁 Choose the stop where I get off.</span></div><div class='st'><span class=n>3.</span><span>3️⃣ 🔢 Find the route.</span></div><div class='st'><span class=n>4.</span><span>4️⃣ 🕒 Find departure and arrival times.</span></div><div class='st'><span class=n>5.</span><span>5️⃣ ⏰ Plan to arrive early.</span></div></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Choice Board</span></div><h1 class=''>Choice Board: Trip Part to Plan</h1><div class='uline'></div><div class='cols'><div class='card col' style='border-color:#1d4fa3'><div class='ch' style='background:#1d4fa3;color:#ffffff'>☐ Pick one</div><div class='ci'>🚏 Where I get on</div><div class='ci'>🏁 Where I get off</div><div class='ci'>🔢 Route number</div></div><div class='card col' style='border-color:#f2b705'><div class='ch' style='background:#f2b705;color:#0b1f4d'>☐ Or one</div><div class='ci'>🕒 Departure time</div><div class='ci'>🏁 Arrival time</div><div class='ci'>⏰ When to arrive at the stop</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>🃏 Card 1 of 4</span></div><div class='card votecard'><div class='vic'><span class='ic'>🕒</span></div><div class='q'>Route 12 Trip A departs the Transit Center at 8:30 and arrives at the library at 8:42. How long is the ride?</div></div><div class='vote'><span class='vl'>Pick!</span><span class='vbtn'>1 ⏱️ 12 minutes</span><span class='vbtn'>2 ⏱️ 30 minutes</span><span class='vbtn'>3 ⏱️ 42 minutes</span></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>✅ Answer · Card 1 of 4</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #1c2f4f'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>⏱️ 12 minutes</h1><div class='why'>From 8:30 to 8:42 is 12 minutes.</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>🃏 Card 2 of 4</span></div><div class='card votecard'><div class='vic'><span class='ic'>⏰</span></div><div class='q'>The bus departs at 8:30. When should you arrive at the stop?</div></div><div class='vote'><span class='vl'>Pick!</span><span class='vbtn'>1 ⏰ About 8:25</span><span class='vbtn'>2 ⏰ 8:35</span><span class='vbtn'>3 ⏰ 9:30</span></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>✅ Answer · Card 2 of 4</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #1c2f4f'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>⏰ About 8:25</h1><div class='why'>Arrive about 5 minutes early, around 8:25.</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>🃏 Card 3 of 4</span></div><div class='card votecard'><div class='vic'><span class='ic'>🏁</span></div><div class='q'>What is an arrival time?</div></div><div class='vote'><span class='vl'>Pick!</span><span class='vbtn'>1 🏁 When the bus gets to your stop</span><span class='vbtn'>2 🚏 When the bus leaves</span><span class='vbtn'>3 💵 The fare</span></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>✅ Answer · Card 3 of 4</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #1c2f4f'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>🏁 When the bus gets to your stop</h1><div class='why'>The arrival time is when the bus gets to your stop.</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>🃏 Card 4 of 4</span></div><div class='card votecard'><div class='vic'><span class='ic'>🔢</span></div><div class='q'>Why write the route number on the plan?</div></div><div class='vote'><span class='vl'>Pick!</span><span class='vbtn'>1 🔢 To board the correct bus</span><span class='vbtn'>2 🎨 For decoration</span><span class='vbtn'>3 ❌ No reason</span></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>✅ Answer · Card 4 of 4</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #1c2f4f'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>🔢 To board the correct bus</h1><div class='why'>The route number helps you board the correct bus.</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Put the Bus Trip Steps in Order!</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADFElEQVR4nO2cQY7bMAxFHysDs3SAOUCPotys6M3so8wN5OUANtiFKFkZYNq6aFJHpRZBbOUBFmiJ5BcVUY617ctBAJw4F4FO+7dRlaiq+RsAMQFR1/KjcT3nOJw40HQaVVV1RTUB5EtVYgKdCKU3vwxu8y6ITUQuAOMK8U0EFhGdAPmm75J/OYvII5/KiUcQs7wo8wWYv67AuKLTMmBvxD96KifuS2xCTEHlurwoEFSu4/pT4hFP5cTfJQYgKLDla4V3UZZXJE7boCyv1hv1cU/lxD2J27h9/fzDmsdwz08Mdf4CBJWYyMs6LEO+W+4Bnp93QFiuVmeyagpq9wComToEz9W6IFDNgkuoWbkl5MQUNMsxWachX55zHE4cIeZLUGLapGbgyJWgOV23CA+IaROdzjsOJ3672TwfbYp/7J3GtRVgfZ53QGRNNX/LTn00FXb351mUjQk8bu+BaFX2CZo5rVr9ufW6P++DyNN5N7xFbimYkalrO2RHcM5xOHGgWXJG0Mb6MVHnuaolbOPqNu+CsD1S2y0teZnlamAbLdSXwW3+/IRVSrSh2r6sa/NRKirc5k9P0JRLZDkm63DrbZrWiDXnHIcTB1o2spaKKLtMbUepl/L8vA+i+PMEu+F3daZcUvI3t/nzEyVyq8u6arvbUtK0UFy+2/z5iaLDjcXwuxjXBnJl/9zX9g6IG39ejRyrHmv+3N4D1157ILhRXIs/3zO0NqrPkvw5x+HEgVYq2NtDDM3+OYTmnIP78z6IqO8iIlbQDuOK7PvnOYZbBuTK5vXtXRBVe62Kq7bFUK32qu7P+yDK2p5oSqDKvst+DzyG64Zo5/kExYsXRa5Ebu7PuyJmsdbUuMa3wQ4w5VNM5sof+FRO3I8YYEwA25Dn9HxBdL4gMG71lEtQWAR90FM5cU+CG+GNXVa3j6l2YL3nHIcTf0bkkH0Z8glVEXnRvSwqrwLfL08wDid+0dpqVy15mZVKlVyt3Vr1ef70xMf/mWi3VlNoBVjfP++FuDmXWv5H5IPsWupkwPPzHgjx/43674gf6Jwfg3DaqCgAAAAASUVORK5CYII='><div class='qcap'>Scan to open the game</div></div><div class='info'><div class='ln'>Play together on the big screen or Chromebooks.</div><div class='ln'>Tap 🔈 Read. Say your answer and WHY before tapping!</div><div class='ln'>Click the link or scan the QR code.</div><div class='url'><a href='https://ferndaleinclusion.com/games/cycle-b-transitions-u6-l04-L2.html' target='_blank' rel='noopener' style='color:inherit'>https://ferndaleinclusion.com/games/cycle-b-transitions-u6-l04-L2.html</a></div></div></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>Outing Plan · Route Page 🗺️</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>🚏 Write where I get on.</span></div><div class='st'><span class=n>2.</span><span>🏁 Write where I get off.</span></div><div class='st'><span class=n>3.</span><span>🕒 Write departure and arrival times.</span></div><div class='st'><span class=n>4.</span><span>⏰ Write when to arrive at the stop.</span></div></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Great Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>🗺️ Great bus trip plans!</div><div class='ln'>➡️ Next lesson: Transit and Map Apps 📱</div></div></div><div class='flabel'>Cycle B · Transitions Level 2 · Unit 6 · Lesson 4</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

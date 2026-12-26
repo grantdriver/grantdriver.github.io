@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Assertive Practice in Real Settings</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#1c2f4f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf8f1;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde9a9}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#cfe8e4;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#1c2f4f;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#2f9e97;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#2f9e97;
+  box-shadow:0 10px 0 #1c2f4f;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#2f9e97}
+.pill{display:inline-block;background:#ffc82e;color:#1c2f4f;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#2f9e97;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#2f9e97;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde9a9;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#2f9e97;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#2f9e97;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#1c2f4f}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#2f9e97;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#2f9e97;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#1c2f4f;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #2f9e97;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #1c2f4f;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#2f9e97;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#2f9e97;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>
+section.gameslide .vid .qr img{width:260px;height:260px}section.gameslide .vid .qr{padding:12px}
+.docwrap{display:flex;gap:.8em;align-items:stretch;flex:1;min-height:0}
+.doc{flex:1.35;background:#fff;border:2px solid #b9c6dc;border-radius:10px;padding:.55em .8em;font-size:.8em;line-height:1.34;box-shadow:0 4px 12px rgba(11,31,77,.08);overflow:hidden;align-self:flex-start}
+.doc .dh{font-weight:800;font-size:1.12em;border-bottom:2px solid #1c2f4f;padding-bottom:.2em;margin-bottom:.35em;display:flex;justify-content:space-between;gap:.5em}
+.doc .dh .tag{font-size:.72em;font-weight:700;color:#2f9e97;white-space:nowrap}
+.doc .dl{margin:.18em 0;font-weight:500}
+.doc table{border-collapse:collapse;width:100%;margin:.25em 0;font-size:.95em}
+.doc td,.doc th{border:1.5px solid #8d9bb5;padding:.18em .4em;text-align:left;vertical-align:top}
+.doc th{background:#eef3f8}
+.doc .sig{margin-top:.35em;font-style:italic}
+.dqs{flex:1;display:flex;flex-direction:column;gap:.4em;align-self:flex-start}
+.dqs .q{background:#fff;border:2px solid #f5d36a;border-radius:14px;padding:.35em .6em;font-size:.7em;font-weight:600;line-height:1.3}
+.dqs .qh{font-size:.66em;font-weight:800;color:#2f9e97}
+table.lt{border-collapse:collapse;width:100%;font-size:.64em;background:#fff}
+table.lt td,table.lt th{border:2px solid #b9c6dc;padding:.3em .5em;text-align:left;vertical-align:top;font-weight:600}
+table.lt th{background:#1c2f4f;color:#fff}
+.rub{display:flex;gap:.8em}
+.rub .card{flex:1}
+.rub h3{margin:0 0 .3em;font-size:.8em}
+.rub .ri{font-size:.62em;font-weight:600;margin:.25em 0;line-height:1.3}
+.scen{background:#fff;border-left:8px solid #2f9e97;border-radius:12px;padding:.45em .8em;font-size:.7em;font-weight:600;line-height:1.32;margin-bottom:.45em}
+</style>
+</head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🎭</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 10</span></div><h1 class='big'>Assertive Practice in Real Settings</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Lesson Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Learn + Document</span><span class='tm'></span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Problem Solving, Game + Project</span><span class='tm'></span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'></span><span class='mn'>15 min</span></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Warm-Up &amp; Objective</h1><div class='uline'></div><div class='rows'><div class='card'>Where do you find it hardest to speak up: school, work, or the community? Why?</div><div class='card'><b class='hl'>Objective:</b> I can write assertive scripts for school, work, and community, then revise them after partner feedback.</div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Lesson: Assertive Communication</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>What makes a reply assertive?</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>Read your assertive phrase and explain why it works.</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Assertive Scripts Across Settings 🎭</h1><div class='uline'></div><div class='cols'><div class='card col' style='border-color:#1d4fa3'><div class='ch' style='background:#1d4fa3;color:#ffffff'>School</div><div class='ci'>Ask a teacher for directions in steps.</div><div class='ci'>Ask a group to include your idea.</div></div><div class='card col' style='border-color:#f2b705'><div class='ch' style='background:#f2b705;color:#0b1f4d'>Work</div><div class='ci'>Ask a supervisor about a schedule change.</div><div class='ci'>Ask for a checklist.</div></div><div class='card col' style='border-color:#1f8a4c'><div class='ch' style='background:#1f8a4c;color:#ffffff'>Community</div><div class='ci'>Ask a store clerk for help.</div><div class='ci'>Tell a friend you cannot go along with a plan.</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 10</div><div class='band'></div></section><section class='docslide 'L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Real-World Document</span></div><h1 class=''>Read a Sample Feedback Form</h1><div class='uline'></div><div class='docwrap'><div class='doc'><div class='dh'><span>Sample Partner Feedback Form</span><span class='tag'>Sample · practice only</span></div><div class='dl'>Speaker: Jordan · Partner: Sam · Setting: Work</div><div class='dl'>Script: “Hi Mr. Diaz, I noticed my shift on the new schedule is different from last week. Could you confirm my hours? I want to be on time.”</div><table><tr><th>Feedback question</th><th>Partner rating (3/2/1)</th><th>Partner comment</th></tr><tr><td>Was the message clear?</td><td>3</td><td>I understood exactly what you wanted.</td></tr><tr><td>Was the tone respectful?</td><td>3</td><td>Calm voice and polite words.</td></tr><tr><td>Did it suggest a solution or next step?</td><td>2</td><td>You asked to confirm, but not what to do if it changes again.</td></tr><tr><td>One suggestion</td><td>—</td><td>Add: “Could you tell me how I will hear about future changes?”</td></tr></table></div><div class='dqs'><div class='qh'>🔎 Read closely, then discuss:</div><div class='q'>What did the partner say was strong about the script?</div><div class='q'>Which row scored lowest, and what was the suggestion?</div><div class='q'>Revise Jordan’s script using the suggestion.</div><div class='q'>Why is partner feedback useful before a real conversation?</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Video</span></div><h1 class=''>🎬 Video: Self Advocacy</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeAQAAAADlUEq3AAACrElEQVR4nO2bTYrkMAxGn8aGWjo36KOkbtBHGuZmyVHqAA3OsiBGs5CduLsZ6CmmGg/Ii5CftxAIyZ8kR5Qvr/Lj6yw4/D0wupx3aUcXguoCqGZQ1b19T/sgNjv8AU6qzVFB5UoRZt2Ra1ILUFVV1WUkmx1+BxcRmQAowpxBZAqqyxZhnYBVRJ5vhsMPwbG7n28XZX3ZI1Cirq93gfQtZjj8T+D15S7y83ZRIChzBrt8rxkO/62Safugag6qmgGSKnMOaurG9kFXMkPCn7Xo50td7sEh4RpgtjIw56CdPp27z+7BEWHLou0hKBxFoWqfSj0GB4WPYi+oag7msiZigloMLgCzx+CQcK9f5oyFn2XRugW2Fo0rmTHhpmSS1njTXFOpfbW41N09OCpc258LbUecWyq14FxSlTOeRQeFI+vrHiFlxPov6S7KVqQG4hYBStSnmuHww/ARfjuWLG1HVLXGTC31vZoYFz6yaFOgJl1MyeiRT13JDAvTvLVTFSiddOl0jsfgoDB9nszv+tlHKegV/cgwrfXC0YlpjdCurM+eRQeGbYY7BQWKyLXtg60oLKK/pueb4fCDcLQAW69FakkBCKlE2CZ0ncIuEPbnmuHww/BxtCl0PZl6aZ1t63a7khkTPjox53ywypqOsfLQ98EhYc4Gdn0k9JG3cBw5dA8OCXfF/FlNtGMVHwLRPTgi3M/oF7DWGtZQy3DOmXwfHBZepS4bMa1ysUBsJ36LACDXgWx2+Fw2lgDKcUo0o+uEsJrrgsIW8dnEoLD5DdJb97IWgNsEbEKbPb0NYrPDf4S3y9Ffq/PBqm5uEf9vYlD4bFvTn3TqjqnVSaFXE4PCkVoKFjDVku5iRcT6chfmW9whvfmfL6PC785sd7OJFojVv8Hng6PC4v/w/ufwbzSwZ9YG0UfqAAAAAElFTkSuQmCC'><div class='qcap'>Watch video</div></div><div class='info'><div class='ln'>Length: 3:27</div><div class='ln'>Explains that self-advocacy means speaking up for what you need, at school and at work.</div><div class='ln'>Watch for 1 idea you can use in your work today.</div><div class='url'>https://www.youtube.com/watch?v=z2sJ8KmH8ro</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Problem Solving</span></div><h1 class=''>Scenario: Saying No in the Community</h1><div class='uline'></div><div class='scen'>📄 At the mall, a friend wants you to skip the bus home and walk across a busy road instead, even though you planned to take the bus with your group. You want to say no and keep the friendship.</div><div class='steps'><div class='st' style='font-size:.78em'><span class='n'>1.</span><span>What is the problem?</span></div><div class='st' style='font-size:.78em'><span class='n'>2.</span><span>Write an assertive script for this situation.</span></div><div class='st' style='font-size:.78em'><span class='n'>3.</span><span>What feedback might a partner give? Revise your script once.</span></div></div><div class='note'>Problem-solving steps: Identify the problem → Compare options → Decide → Check → Explain.</div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 10</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Sequence a Calm Request</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADOElEQVR4nO2cTW7jMAyFP44NzFIGeoAcRb1Bj1TMkXoD+yg9wADysoANzkKirGQVA9OM4yEXQWLlASZo8eeRsij7ZP2xEwCOOBYCHbdvQZWoqhAWiKlTYgKiLvansBxTD0fsEB2DqqouaJYEEFR1BFRTpzoGWx3d5udArCIyALAK0wAwi8grwHT5sm8i8si7csQjENPQqbzSaXbmURfk/bP/x3fliL+NuLLo3C/EjxcUOgU6FcJyY/Rj6uGIHdLE8zFoid1jWCDm8N610d7j+TkQs4iI9ACrbCv6a1iF6fKVY7yI5Bh/WD0ccaf0xKZC71Syu597YP6ZlyQm6p+8Pn96ROPRgbYgL4V70Gruzn37KRA5TlOTNivI7VrJ4FV1LD+PqYcjdsiWpZU9nbd9IWjytWhkjarb/PkR2YW3RgayfUfAWFioNfsx9XDEDqn7t5i2BvUtnmc+Nq96PH9+RM3hSmelhO1UnH5prwSP5ydCcOXRSz/F8vZOG99e/uw2f3oENxRclkrBWWvVvIDb/ASI2jVfLEtLdi1LKJV6Cepu8+dH9MDaa6bg5gGFpSd+SmbepDRaEkxvijzorhzxnYgmZc+RPVrmduPqiaWOP6YejtghOlKIt1KpZ0bOFvJzoLold8fUwxH3S+6xCAhK+N1DSCjzywKsotNbAuYBYlrRB92VI74TQdNewco0y9FVG56G0mc/ph6O2CElnle+PVrLxepzG4MF3LefAmF1WagFeaJhYa+eiPxxTD0csUO2VkqdfqoD7XUsKlELd7f50yOMgrPkfeNk8rYvTfStv+o2f3qEnWRophyv+uflMEvn3Ot5EJWT6SrZavMRtcdSuNfC0xxTD0fskOa8WpvD2SOQ3Trg+/xEiGjenWlYJRdn02CPALNI0z9/2F054jsRkxRprkb9EqbLAtNFlavB96Pq4Yh7JZOtwFom3ScBnYakApuh84537vU0CDuXOg2ryPvtIOQq2zFVeT2yHo64UwrfHhbas2mpHYLOOZxzMmdBXNvcfuZe+VaVp+YROKYejtgh7XsmNktT8/a66v3zsyCu3idDnZRI1leLNjPh8+2nQYi/N+q/Q/wByVoXptmS4N4AAAAASUVORK5CYII='><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play on Chromebooks or the big screen.</div><div class='ln'>After each answer, a justify step asks you to explain your reason.</div><div class='ln'>Local copy: cycle-b-transitions-u1-l10-L3-game.html (same folder as this deck)</div><div class='url'>https://ferndaleinclusion.com/games/cycle-b-transitions-u1-l10-L3-game.html</div></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>My Assertive Scripts: School, Work, and Community</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>Write an assertive script for each setting.</span></div><div class='st'><span class=n>2.</span><span>Practice with a partner and record feedback.</span></div><div class='st'><span class=n>3.</span><span>Revise one script using the feedback.</span></div><div class='st'><span class=n>4.</span><span>Complete the self-check rubric.</span></div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Self-Monitoring</span></div><h1 class=''>Self-Check Before You Finish</h1><div class='uline'></div><div class='rub'><div class='card'><h3>✅ Self-check rubric</h3><div class='ri'>☐ I wrote a script for each setting.</div><div class='ri'>☐ My scripts are clear and respectful.</div><div class='ri'>☐ I recorded partner feedback.</div><div class='ri'>☐ I revised one script.</div><div class='ri'>☐ I explained what I changed.</div></div><div class='card gold'><h3>🧰 Optional supports</h3><div class='ri'>🖍️ Highlight key words in the document.</div><div class='ri'>📋 Use the problem-solving steps: Identify → Compare → Decide → Check → Explain.</div><div class='ri'>💬 Starter: “The evidence shows ___ because ___.”</div><div class='ri'>👥 Check your reasoning with a partner.</div></div></div><div class='note'>Rate yourself: 3 = I did this well · 2 = mostly · 1 = I need to revise. Revise anything rated 1 or 2.</div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 10</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Great Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>🎭 You wrote, practiced, and revised assertive scripts.</div><div class='ln'>➡️ Next lesson: Rehearse the Practice Meeting 🎤</div></div></div><div class='flabel'>Cycle B · Transitions Level 3 · Unit 1 · Lesson 10</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

@@ -1,0 +1,145 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Rights and Choices</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#0b1f4d;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf7ee;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde8a6}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#dbe5f5;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#0b1f4d;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#1d4fa3;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#1d4fa3;
+  box-shadow:0 10px 0 #0b1f4d;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#1d4fa3}
+.pill{display:inline-block;background:#ffc82e;color:#0b1f4d;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#1d4fa3;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#1d4fa3;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde8a6;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#1d4fa3;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#1d4fa3;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde8a6;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#0b1f4d}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#1d4fa3;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#1d4fa3;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#0b1f4d;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde8a6;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #1d4fa3;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #0b1f4d;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#1d4fa3;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#1d4fa3;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>
+section.L2{--fs:31px}
+section.gameslide .vid .url a.gamelink{color:#1d4fa3;text-decoration:underline}
+section.gameslide .vid .qr img{width:270px;height:270px}section.gameslide .vid .qr{padding:12px}
+.docwrap{display:flex;gap:.7em;flex:1;min-height:0}
+.doc{flex:1.35;background:#fff;border:2px solid #b9c4d6;border-radius:10px;padding:.5em .75em;font-size:.66em;line-height:1.32;box-shadow:0 4px 12px rgba(11,31,77,.08);overflow:hidden}
+.doc .dh{font-weight:800;font-size:1.12em;border-bottom:3px solid #f2b705;padding-bottom:.15em;margin-bottom:.3em}
+.doc .dm{font-size:.86em;color:#4a5876;font-weight:600;margin-bottom:.25em}
+.doc p{margin:.22em 0}
+.doc table{border-collapse:collapse;width:100%;margin:.25em 0;font-size:.95em}
+.doc td,.doc th{border:1.5px solid #8d99ad;padding:.18em .4em;text-align:left;vertical-align:top}
+.doc th{background:#eef3f8}
+.doc ul{margin:.2em 0 .2em 1.1em;padding:0}
+.doc .sig{margin-top:.3em;font-style:italic}
+.dqs{flex:1;display:flex;flex-direction:column;gap:.4em}
+.dqs .q{background:#fff;border:2px solid #f5d36a;border-radius:14px;padding:.4em .6em;font-size:.66em;font-weight:600;line-height:1.3}
+.dqs h3{margin:0 0 .2em;font-size:.72em}
+.scn{display:flex;flex-direction:column;gap:.45em}
+.scn .sit{background:#fff7dc;border:2px solid #f5d36a;border-radius:16px;padding:.45em .75em;font-size:.8em;font-weight:600;line-height:1.3}
+.scn .op{background:#fff;border:2px solid #cfdcf0;border-radius:14px;padding:.35em .7em;font-size:.74em;font-weight:600;line-height:1.28;display:flex;gap:.5em}
+.scn .op .k{color:#1d4fa3;font-weight:800}
+.rub{border-collapse:collapse;width:100%;font-size:.6em;background:#fff}
+.rub td,.rub th{border:2px solid #b9c4d6;padding:.3em .5em;vertical-align:top;text-align:left}
+.rub th{background:#eef3f8;font-weight:800}
+.rub td:first-child{font-weight:700;width:22%}
+section.docslide .docwrap{align-items:stretch}
+section.docslide .doc{font-size:.74em;display:flex;flex-direction:column}
+section.docslide .dqs .q{font-size:.62em}
+</style></head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>⚖️</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</span></div><h1 class='big'>Rights and Choices</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Lesson Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Learn + Document</span><span class='tm'></span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Practice, Game + Project</span><span class='tm'></span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'></span><span class='mn'>15 min</span></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Warm-Up &amp; Objective</h1><div class='uline'></div><div class='rows'><div class='card'><b class='hl'>Objective:</b> I can explain student rights and matching responsibilities, tell a right from a preference, and explain my choices with reasons.</div><div class='card'><b class='hl'>Warm-up:</b> What is one choice you made today? Why did you make it?</div><div class='card'>Warm-Up → Review → Learn → Document → Practice → Game → Project → Wrap-Up</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Lesson: Solving Problems</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>Why should you compare the likely results of each option?</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>Give an example of a problem that needs an adult right away.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>⚖️</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Rights and Responsibilities ⚖️</h1><div class='uline'></div><div class='two'><div class='card'><h3>Right</h3><div class='bigic ic'>⚖️</div><div class='ln'>Something you are entitled to.</div><div class='ln'>Example: the right to learn.</div></div><div class='card gold'><h3>Responsibility</h3><div class='bigic ic'>🤝</div><div class='ln'>Something you are expected to do.</div><div class='ln'>Example: letting others learn.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔎</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Rights, Preferences, and Choices 🔎</h1><div class='uline'></div><div class='rows'><div class='card'>A <b class='hl'>right</b> is protected for everyone, such as being treated with respect.</div><div class='card'>A <b class='hl'>preference</b> is something you like, such as sitting by a window.</div><div class='card'><b class='hl'>Choices</b> come with results. Explaining your choice shows you thought it through.</div><div class='card'>If a right is not respected, speak up <b class='hl'>calmly</b> and ask for help if needed.</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='docslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Real-World Document</span></div><h1 class=''>Read a Rights &amp; Responsibilities Summary</h1><div class='uline'></div><div class='docwrap'><div class='doc'><div class='dh'>Student Rights & Responsibilities Summary · Ferndale High School (practice sample)</div><div class='dm'>Practice sample written for classroom use; not the official district handbook.</div><table><tr><th>Right</th><th>What it means</th><th>Matching responsibility</th></tr><tr><td>Right to learn</td><td>Every student can take part in classes and activities.</td><td>Attend class, follow directions, and let others learn.</td></tr><tr><td>Right to be treated with respect</td><td>Students are treated fairly regardless of disability, background, or beliefs.</td><td>Treat classmates and staff with respect.</td></tr><tr><td>Right to privacy</td><td>Student records and personal information are kept private.</td><td>Respect others’ privacy; do not share their information.</td></tr><tr><td>Right to ask questions and speak up</td><td>Students may ask questions and share concerns respectfully.</td><td>Speak respectfully and listen to others.</td></tr><tr><td>Right to supports in my plan</td><td>Students receive the supports listed in their education plan.</td><td>Use supports as intended and ask when a support is missing.</td></tr></table></div><div class='dqs'><h3>Read and analyze</h3><div class='q'>Which responsibility matches the right to privacy?</div><div class='q'>What should a student do if a support in their plan is missing?</div><div class='q'>How does the right to speak up connect to self-advocacy?</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Optional Choice Board</span></div><h1 class=''>Optional Choice Board: Rights</h1><div class='uline'></div><div class='cols'><div class='card col' style='border-color:#1d4fa3'><div class='ch' style='background:#1d4fa3;color:#ffffff'>☐ Option</div><div class='ci'>📚 Right to learn</div><div class='ci'>🤝 Right to respect</div><div class='ci'>🔒 Right to privacy</div></div><div class='card col' style='border-color:#f2b705'><div class='ch' style='background:#f2b705;color:#0b1f4d'>☐ Option</div><div class='ci'>🗣️ Right to speak up</div><div class='ci'>🧰 Right to supports</div><div class='ci'>🛡️ Right to be safe</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 1 of 3: Right or preference?</h1><div class='uline'></div><div class='scn'><div class='sit'>Which one is a right, not just a preference?</div><div class='op'><span class='k'>A.</span><span>Sitting in the back row</span></div><div class='op'><span class='k'>B.</span><span>Being treated with respect</span></div><div class='op'><span class='k'>C.</span><span>Eating pizza for lunch</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>Being treated with respect</h1><div class='why'>Respect is protected for every student; the others are preferences.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 2 of 3: Responsibility</h1><div class='uline'></div><div class='scn'><div class='sit'>Which responsibility matches the right to learn?</div><div class='op'><span class='k'>A.</span><span>Let others learn and follow class directions.</span></div><div class='op'><span class='k'>B.</span><span>Share classmates’ grades.</span></div><div class='op'><span class='k'>C.</span><span>Ignore the teacher.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>Let others learn and follow class directions</h1><div class='why'>Responsibilities go with rights; letting others learn protects everyone’s right to learn.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 3 of 3: Speaking up calmly</h1><div class='uline'></div><div class='scn'><div class='sit'>A support listed in your plan, extra time on tests, is not offered. Which response is best?</div><div class='op'><span class='k'>A.</span><span>Yell at the teacher in front of the class.</span></div><div class='op'><span class='k'>B.</span><span>Say nothing.</span></div><div class='op'><span class='k'>C.</span><span>After class, calmly say, “My plan includes extra time on tests. Could we make sure I get it?”</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #0b1f4d'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>Calmly ask after class</h1><div class='why'>A calm, specific request respects everyone and is most likely to solve the problem.</div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Rights, Responsibilities, and Choices</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADIUlEQVR4nO2cTY6cMBBGXwWkLN03mKPQN8iZcjM4yhxgJHoZyejLwi4DsxqizIQm5QWiaT+Jkrv+7TZxbCzfDgIQxLkINO7uJOX6bFBGmkFjyj4p5XPKEcQhIkmSMgyS7E4nBmXg0cP0UpdbkqTxxHIE8dFRlTjldicBnYqKa+5Uv62TzylHEH9GDK898OjRyGJ2pxOwmDT/w7cK4m8T/bvPAjDoMjwWEym/m3JOOYI4RlQ7vvHdY8owvUhMN585SPrKtwriE4mHmZm5Nk+3xYD1Akw3MDMzu59YjiA+OHqGlqEP8wLQyeodGInyzCdFfn4Boim2laDt0aOfRe07aaQTwwx2ZzGm22nlCOLDwwsudX1rGp6yp2ktXR9q1nZOOYI4TAz6ZZAyTGbFi5u9ZBjm1akvFjWZKxC49a4mvFxqicY1fkxVzyWFnl+AGGY8Wk8S063TWoMHOtkdqFYg/PnzE62mKi+2rr6bdknhz69FpIzdWczsRZ6SlUXGL6/fpZHw59cgWt9UcgeuFsHn2k3bRfDnlCOIA2M1695VldyO1xiudtLLiDV/eqKk4a7OQC2/1zVfw/habw9//vyE2/YZdootr8T4XbH30T+/ANEDXTbosg0j2PD6XcDSa7q9lTmazOvtwxz19qcnVj/dNFnNlWvn1OeI4a5BbMrqJTXHV3p7oe2HC9v+/MR2x1tdc9/jutZj2YT2seZPT2ws+rrpcd0XWRP3MjVs+zUINhn4mKTtIvsXkatdiyh+GvaFt9ZT94StaXys+RWIyfrSPze7dVr7562Rxrr/+eveKojPI1rk5mZd1YSzbZ0rr7HeOeUI4sBY+ym7A2qemlfLD0QMdxWi1WR2kVsdnrhvGm6h51cgJqujLvej39Xb591O9y97qyA+j/Beqofs5eG7Xupaig3bfgGiB5YeUuun/HgrR1rqybUE8DAglWfnlCOIA2NzFrlW3nc1+HFzKUH+OeUI4sDYnj/Hl7tU2X0T9PYnEDHc8xN7f57bthn/OLa+mud055QjiANj+38ySfWAWgvfPInrFLXXyxAW/xv13xG/ARrP9gsQEp+7AAAAAElFTkSuQmCC'><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play on the big screen or on Chromebooks.</div><div class='ln'>Justify step: explain WHY your answer fits before or after you tap.</div><div class='ln'>Local copy: cycle-a-transitions-u1-l09-L3-game.html (same folder as this deck)</div><div class='url'><a class='gamelink' href='https://ferndaleinclusion.com/games/cycle-a-transitions-u1-l09-L3-game.html' target='_blank' rel='noopener'>https://ferndaleinclusion.com/games/cycle-a-transitions-u1-l09-L3-game.html</a></div></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>Rights and Choices Page</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>📄 Read the rights and responsibilities summary.</span></div><div class='st'><span class=n>2.</span><span>⚖️ Match rights and responsibilities.</span></div><div class='st'><span class=n>3.</span><span>🔎 Tell rights from preferences.</span></div><div class='st'><span class=n>4.</span><span>🗣️ Write a calm speak-up script, then self-check.</span></div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Strong Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>⚖️ Rights come with responsibilities.</div><div class='ln'>🗣️ Speak up calmly when a right is not respected.</div><div class='ln'>➡️ Next lesson: Boundaries</div></div></div><div class='flabel'>Cycle A · Transitions Level 3 · Unit 1 · Lesson 9</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

@@ -1,0 +1,145 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Good Friend or Not? Using Evidence</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#1c2f4f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf8f1;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde9a9}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#cfe8e4;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#1c2f4f;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#2f9e97;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#2f9e97;
+  box-shadow:0 10px 0 #1c2f4f;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#2f9e97}
+.pill{display:inline-block;background:#ffc82e;color:#1c2f4f;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#2f9e97;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#2f9e97;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde9a9;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#2f9e97;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#2f9e97;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#1c2f4f}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#2f9e97;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#2f9e97;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#1c2f4f;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #2f9e97;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #1c2f4f;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#2f9e97;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#2f9e97;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style><style>
+section.L2{--fs:31px}
+section.gameslide .vid .url a.gamelink{color:#1d4fa3;text-decoration:underline}
+section.gameslide .vid .qr img{width:270px;height:270px}section.gameslide .vid .qr{padding:12px}
+.docwrap{display:flex;gap:.7em;flex:1;min-height:0}
+.doc{flex:1.35;background:#fff;border:2px solid #b9c4d6;border-radius:10px;padding:.5em .75em;font-size:.66em;line-height:1.32;box-shadow:0 4px 12px rgba(11,31,77,.08);overflow:hidden}
+.doc .dh{font-weight:800;font-size:1.12em;border-bottom:3px solid #f2b705;padding-bottom:.15em;margin-bottom:.3em}
+.doc .dm{font-size:.86em;color:#4a5876;font-weight:600;margin-bottom:.25em}
+.doc p{margin:.22em 0}
+.doc table{border-collapse:collapse;width:100%;margin:.25em 0;font-size:.95em}
+.doc td,.doc th{border:1.5px solid #8d99ad;padding:.18em .4em;text-align:left;vertical-align:top}
+.doc th{background:#eef3f8}
+.doc ul{margin:.2em 0 .2em 1.1em;padding:0}
+.doc .sig{margin-top:.3em;font-style:italic}
+.dqs{flex:1;display:flex;flex-direction:column;gap:.4em}
+.dqs .q{background:#fff;border:2px solid #f5d36a;border-radius:14px;padding:.4em .6em;font-size:.66em;font-weight:600;line-height:1.3}
+.dqs h3{margin:0 0 .2em;font-size:.72em}
+.scn{display:flex;flex-direction:column;gap:.45em}
+.scn .sit{background:#fff7dc;border:2px solid #f5d36a;border-radius:16px;padding:.45em .75em;font-size:.8em;font-weight:600;line-height:1.3}
+.scn .op{background:#fff;border:2px solid #cfdcf0;border-radius:14px;padding:.35em .7em;font-size:.74em;font-weight:600;line-height:1.28;display:flex;gap:.5em}
+.scn .op .k{color:#1d4fa3;font-weight:800}
+.rub{border-collapse:collapse;width:100%;font-size:.6em;background:#fff}
+.rub td,.rub th{border:2px solid #b9c4d6;padding:.3em .5em;vertical-align:top;text-align:left}
+.rub th{background:#eef3f8;font-weight:800}
+.rub td:first-child{font-weight:700;width:22%}
+section.docslide .docwrap{align-items:stretch}
+section.docslide .doc{font-size:.74em;display:flex;flex-direction:column}
+section.docslide .dqs .q{font-size:.62em}
+</style></head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔍</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Cycle A · SEL Level 3 · Block 5 · Session 2</span></div><h1 class='big'>Good Friend or Not? Using Evidence</h1><div class='uline'></div><div class='plabel'>LESSON PLAN</div><div class='agenda'><span class='ic'>📝</span><span class='lb'>Verbal Check-In</span><span class='tm'></span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Session Review</span><span class='tm'></span><span class='mn'>5 min</span><span class='ic'>🔍</span><span class='lb'>Learn, Analyze + Game</span><span class='tm'></span><span class='mn'>35 min</span><span class='ic'>📒</span><span class='lb'>Project Page</span><span class='tm'></span><span class='mn'>20 min</span><span class='ic'>👋</span><span class='lb'>Closing</span><span class='tm'></span><span class='mn'>10 min</span></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🔋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Check-In</span></div><h1 class=''>Verbal Check-In</h1><div class='uline'></div><div class='lines'><div class='ln'>Show your energy on your fingers.</div><div class='ln'>Say one word for how you feel, and one thing you want to get done today.</div></div><div class='vote'><span class='vbtn'>1 😴</span><span class='vbtn'>2 😕</span><span class='vbtn'>3 🙂</span><span class='vbtn'>4 😀</span><span class='vbtn'>5 🤩</span></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>💻</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Check-In</span></div><h1 class=''>Weekly Self-Check-In Form</h1><div class='uline'></div><div class='rows'><div class='card'><b class='hl'>First class of the week:</b> complete the weekly self-check-in Google Form (link in the SEL Canvas course).</div><div class='card'>Type your 2-letter code and rate each question 1 to 5.</div><div class='card'>Other days: verbal check-in only.</div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Session: What Makes a Good Friend?</h1><div class='uline'></div><div class='two'><div class='card'><h3>Explain</h3><div class='bigic ic'>💬</div><div class='ln'>Name two qualities of a healthy friendship.</div></div><div class='card gold'><h3>Apply</h3><div class='bigic ic'>👀</div><div class='ln'>Why does sharing a friend’s secret break trust?</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔍</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Decision Steps 🔍</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span><b class='hl'>Read</b> the situation carefully.</span></div><div class='st'><span class=n>2.</span><span><b class='hl'>Find</b> evidence: words, actions, and how people feel.</span></div><div class='st'><span class=n>3.</span><span><b class='hl'>Decide</b>: good friend move or not.</span></div><div class='st'><span class=n>4.</span><span><b class='hl'>Explain</b> with “because” and evidence.</span></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>⚖️</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Pressure or Respect? ⚖️</h1><div class='uline'></div><div class='two'><div class='card'><h3>Pressure</h3><div class='bigic ic'>🚫</div><div class='ln'>“You have to…”</div><div class='ln'>Threats to end the friendship</div><div class='ln'>Making someone feel bad for saying no</div></div><div class='card gold'><h3>Respect</h3><div class='bigic ic'>✅</div><div class='ln'>Listening to reasons</div><div class='ln'>Accepting no</div><div class='ln'>Disagreeing calmly</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='docslide 'L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Real-World Document</span></div><h1 class=''>Read the Evidence Chart</h1><div class='uline'></div><div class='docwrap'><div class='doc'><div class='dh'>Friend Move Scenarios: Evidence Chart (practice samples)</div><div class='dm'>Evidence helps decide whether a move supports a healthy friendship. Practice samples only.</div><table><tr><th>#</th><th>Situation</th><th>Evidence to consider</th></tr><tr><td>1</td><td>A classmate saves you a seat and asks how your day is going.</td><td>Welcoming, caring</td></tr><tr><td>2</td><td>A friend says, “You have to do what I say, or I won’t be your friend.”</td><td>Pressure, not respectful</td></tr><tr><td>3</td><td>A friend disagrees with you but listens to your reasons.</td><td>Respectful disagreement</td></tr><tr><td>4</td><td>A classmate copies your work and says you have to let them.</td><td>Unfair, pressure</td></tr><tr><td>5</td><td>A friend apologizes after hurting your feelings.</td><td>Responsible, caring</td></tr></table><p><b>Decision steps:</b> 1. Read the situation. 2. Find evidence. 3. Decide: good friend move or not. 4. Explain with “because.”</p></div><div class='dqs'><h3>Read and analyze</h3><div class='q'>Which situations show pressure?</div><div class='q'>Why is Situation 3 a good friend move even though the friends disagree?</div><div class='q'>What could the friend in Situation 2 say instead?</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Optional Choice Board</span></div><h1 class=''>Optional Choice Board: Evidence to Look For</h1><div class='uline'></div><div class='cols'><div class='card col' style='border-color:#1d4fa3'><div class='ch' style='background:#1d4fa3;color:#ffffff'>☐ Option</div><div class='ci'>💬 Words used</div><div class='ci'>🎬 Actions</div><div class='ci'>🙂 How people feel</div></div><div class='card col' style='border-color:#f2b705'><div class='ch' style='background:#f2b705;color:#0b1f4d'>☐ Option</div><div class='ci'>⚖️ Fair or unfair</div><div class='ci'>🔒 Trust</div><div class='ci'>🙌 Including or leaving out</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 1 of 3: Pressure</h1><div class='uline'></div><div class='scn'><div class='sit'>A friend says, “You have to do what I say, or I won’t be your friend.” Is this a good friend move?</div><div class='op'><span class='k'>A.</span><span>Yes, friends should agree.</span></div><div class='op'><span class='k'>B.</span><span>No, it uses pressure and does not respect your choice.</span></div><div class='op'><span class='k'>C.</span><span>Yes, because they are honest.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #1c2f4f'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>No, it uses pressure and does not respect your choice.</h1><div class='why'>Pressure and threats do not support a healthy friendship.</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 2 of 3: Disagreement</h1><div class='uline'></div><div class='scn'><div class='sit'>Two friends disagree about which game to play, but they listen to each other’s reasons. Is this a good friend move?</div><div class='op'><span class='k'>A.</span><span>No, friends should never disagree.</span></div><div class='op'><span class='k'>B.</span><span>Yes, they disagree respectfully and listen.</span></div><div class='op'><span class='k'>C.</span><span>No, one friend must win.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #1c2f4f'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>Yes, they disagree respectfully and listen.</h1><div class='why'>Respectful disagreement can be part of a healthy friendship.</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Scenario 3 of 3: Apology</h1><div class='uline'></div><div class='scn'><div class='sit'>A friend apologizes after hurting your feelings. What does this show?</div><div class='op'><span class='k'>A.</span><span>The friend takes responsibility and cares.</span></div><div class='op'><span class='k'>B.</span><span>The friend is weak.</span></div><div class='op'><span class='k'>C.</span><span>Nothing.</span></div></div><div class='note'>Choose the best response and justify it with evidence.</div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Practice</span></div><div class='ans' style='background:#e4f4ea;border-color:#1f8a4c'><div class='acirc' style='background:#1f8a4c;box-shadow:0 10px 0 #1c2f4f'><span class='ic'>✅</span></div><div><h1 style='color:#1a7340'>The friend takes responsibility and cares.</h1><div class='why'>A sincere apology shows responsibility and care.</div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='gameslide 'L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Good Friend or Not? Evidence Sort</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADK0lEQVR4nO2czW3kMAyFP64N5KjpYEvxdJCSFtvZuJQUEEA+BrDx9qAfa5IcxsAmsQ3yMPCPHmCCokg+SmNimyy/NgLAEftCoFu9kqR8G2Z0C1L5mcugMO9TD0dsQgRJ0gxMZunpEDvZn7gYsJhdaWbEbvVwxKOSnTjMyeOl2CXzAl2ZDPXtzf38bIhOdgVg6mHQjJn1SPFHv8oRX40IM3YNM4wXYJCUrn72qxzx/xA90AlYgPBqGq2bNV5ee43PSy+mCwxxgUHf91WO+EpED5PdPQmv1tRv4/Pca7y8kgeFnerhiMelr/4L0IkhktI3oJMNccEIXR3k9fnhEazFt6owaG6HSOsQz9sPjyhJeajFWbnN1o+dpNilKwa3+fERyeaS5lSap1pcMS8ApVKH7Ptenx8fUZgYZTKuYVwzO1MNn1nYferhiA2S4vmg+c76sY3iDLHy8m7z4yMasjVd3agxnk4Mym6f2BmP5ydAlFCefLqrKXsn3ajMeyhv3c9PgMgBvKnQ1tIt1pU/JXdym58CQXLntUM+1HwtpfFAaaenuL9PPRyxQdbMXLe8erdJW63P61KwTz0csUFy2I6Q87X0uKZvkKZAWQDc5odHUPw3/6zWb94CZUa4zY+PeJ+3ryt6W7PHlbtxmx8eUSjWSrvear5GKHx7Xv4TLbdPPRyxQXIDRXMl2Cstd3cLOb/fpx6O2CDF5m1QL7V4pWOq23sOdwpE2uxWtzkz9UhxMd0mM+mlz3k7LOZ7nc+A+LDDueFk1tuy69nj+UkQQbIri6UdzgDSixnjZTH9tR4Ib8ZoTzK77FcPRzwqa96+NlVK/5wmg6+53j71cMQGyZskgE/qsrvWOX6O5RyIZudj4tszE5P3vTbhPa8CbvPDI+7OpcbP+ufveBq3+eERPYQIsPSMV9JxBjFd0pHU0kztBNOT7Ju+yhFfibg7l5rIVnhHu+aR3j8/CeLDWeRq+HaLTBnnOdwZEPd+Pq9tclbDN9unPJ6fAFEN2jbX1v75OgXqv4zsUw9HbEJMZmbWw/j7rSHds7kns7zAT2Z23bEejnhQ2nPHD4mfSz084h98zDjLkbYApgAAAABJRU5ErkJggg=='><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play on the big screen or on Chromebooks.</div><div class='ln'>Justify step: explain WHY your answer fits before or after you tap.</div><div class='ln'>Local copy: cycle-a-sel-b5-s02-L3-game.html (same folder as this deck)</div><div class='url'><a class='gamelink' href='https://ferndaleinclusion.com/games/cycle-a-sel-b5-s02-L3-game.html' target='_blank' rel='noopener'>https://ferndaleinclusion.com/games/cycle-a-sel-b5-s02-L3-game.html</a></div></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Project</span></div><h1 class=''>Conversation Practice Notes · Good Friend or Not?</h1><div class='uline'></div><div class='steps'><div class='st'><span class=n>1.</span><span>🔍 Review decision steps.</span></div><div class='st'><span class=n>2.</span><span>📊 Read the evidence chart.</span></div><div class='st'><span class=n>3.</span><span>⚖️ Decide and explain.</span></div><div class='st'><span class=n>4.</span><span>✅ Self-check.</span></div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Closing</span></div><h1 class='big'>Strong Work Today!</h1><div class='uline'></div><div class='card closecard'><div class='ln'>🔍 Use evidence to judge friend moves.</div><div class='ln'>⚖️ Pressure is not a good friend move; respectful disagreement is OK.</div><div class='ln'>➡️ Next session: Starting a Talk</div></div></div><div class='flabel'>Cycle A · SEL Level 3 · Block 5 · Session 2</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

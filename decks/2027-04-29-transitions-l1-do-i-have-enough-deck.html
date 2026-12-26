@@ -1,0 +1,117 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Do I Have Enough? Price Tag Check!</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#1c2f4f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf8f1;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde9a9}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#cfe8e4;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#1c2f4f;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#2f9e97;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#2f9e97;
+  box-shadow:0 10px 0 #1c2f4f;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#2f9e97}
+.pill{display:inline-block;background:#ffc82e;color:#1c2f4f;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#2f9e97;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#2f9e97;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde9a9;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#2f9e97;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#2f9e97;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#1c2f4f}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#2f9e97;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#2f9e97;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#1c2f4f;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #2f9e97;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #1c2f4f;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#2f9e97;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#2f9e97;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style></head><body><section class='L1'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>✅</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Transitions · Thursday · Blue · 3rd period</span></div><h1 class='big'>Do I Have Enough? Price Tag Check!</h1><div class='uline'></div><div class='plabel'>TODAY'S PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'>11:00–11:10</span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Time Review</span><span class='tm'>11:10–11:15</span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Direct Instruction</span><span class='tm'>11:15–11:30</span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Guided Practice + Game</span><span class='tm'>11:30–12:05</span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'>12:05–12:20</span><span class='mn'>15 min</span></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><section class='L1'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Check-In &amp; Schedule</h1><div class='uline'></div><div class='rows'><div class='card'>Show 1–5 on your fingers for energy.</div><div class='card'>I can compare the cash in my hand ($5 or $10) to a price tag and say “Yes, enough!” or “Not enough yet.”</div><div class='card'>Warm-Up → Review → Learn → Practice → Game → Wrap-Up</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><section class='L1'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Time Review</h1><div class='uline'></div><div class='rows'><div class='card'>🏷️ Where do we look to find an item’s price?</div><div class='card'>💵 What bills make $7?</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><section class='L1'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>✅</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>The “Do I Have Enough?” Rule ✅</h1><div class='uline'></div><div class='rows'><div class='card'>1️⃣ Count <b class='hl'>My Cash</b> first ($5 or $10).</div><div class='card'>2️⃣ Read the <b class='hl'>Price Tag</b>.</div><div class='card'>3️⃣ My Cash is <b class='hl'>SAME or BIGGER</b> → <b class='hl'>✅ YES, ENOUGH!</b></div><div class='card'>4️⃣ Price Tag is <b class='hl'>BIGGER</b> → <b class='hl'>🛑 NOT ENOUGH YET</b> (save or pick a cheaper item!).</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><section class='L1'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>💵</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Practice With a $5 Bill 💵</h1><div class='uline'></div><div class='rows'><div class='card'>🍌 Bananas ($2): $5 is bigger than $2 → <b class='hl'>✅ YES!</b></div><div class='card'>🥛 Milk ($3): $5 is bigger than $3 → <b class='hl'>✅ YES!</b></div><div class='card'>🧥 Hoodie ($15): $15 is bigger than $5 → <b class='hl'>🛑 NOT ENOUGH!</b></div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><section class='L1'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>💵</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Practice With a $10 Bill 💵</h1><div class='uline'></div><div class='rows'><div class='card'>🥛 Milk ($3) + 🍞 Bread ($2) = <b class='hl'>$5</b>: $10 is bigger → <b class='hl'>✅ YES!</b></div><div class='card'>🎧 Headphones ($12): $12 is bigger than $10 → <b class='hl'>🛑 NOT ENOUGH!</b></div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><section class='L1'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Video</span></div><h1 class=''>🎬 Video: Grocery Store Shopping</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeAQAAAADlUEq3AAACg0lEQVR4nO2bTWrkQAxGn8aGLN0wB8hR3DcLczP7KH2AQPVywOabRf243JlFaEhQQFo0dvVbCISq9EllE5+2/dfnWQj4e2C0tCcl0MIgLe1V2ur/0+bE54BPpmWSJG1omTage61PkqQlIugW3s3sAnB/EXPaza4MsrebGesFWM3s690I+Cl4PL3tpvXyDuvlfdT6uo3G9C1uBPw03EdwFth8G8nZCCDYv8ONgJ+GT8ddqotzGsScAKY4B33DfS26TNt/f4pFBF3CJcFyltHkwyTBtMHc/R8R9AmvFwB2ywurjUi3kbKL3s3gbmZXRz4H/AFe7UXMkuwtDbIru5VyZpJqkJ35HHC2vHcuQN42iw29rF9yORO7qEe41CqzVIrPrgxlEHN01ZzDXedTyyTVCA6S0tDSLyoZt3BTEyXfcme7NLWlohYTRA46hWmHHLmpfbS3F2gqP8fXic8Bn+xxppSfppJ+5OClHGknPgd8stJ6oWybeXFOxwE5qCWnE58DPlmNYJUP9czjKEPzWuyiPuGSeXOd8D4k4iEzIgedwt1kvupBOh1fXiFy0CvMoRdqoGpKZj1IkYehJpzC/TmYM48q5tX6NEB01bzCvR7MpctU0q9uoKXEiV3UKdxm9LWh1uRDubWWoE3rnfgc8MnK6ZfoM6811DowctAnfJrR5+KzJSJw6rRFBD3Cj3e265Cwnn5Mh1CMCDqF61016Jqju5nZmNfgPn69GwE/BzdFv50vOanFEojZhGP4FMFupFv7a0XMR2f7B8H3F9mVQXa9j+jP60bcVfMMj5S6cwfYTXP6jQAEf+2QE4rvB33CpzvbtElS6mvROqWIXdQjbPEN7w+H/wHo8n0hi9r56gAAAABJRU5ErkJggg=='><div class='qcap'>Watch video</div></div><div class='info'><div class='ln'>Length: 3:01</div><div class='ln'>Quick review clip (0:00–1:30): checking prices before putting items in the cart.</div><div class='ln'>Watch for 1 idea you can share after!</div><div class='url'>https://www.youtube.com/watch?v=_7dHUN2ORDk</div></div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><section class='L1'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 1 of 4</h1><div class='uline'></div><div class='rows'><div class='card'>🍌 You have $5. Bananas are $2. Do you have enough?</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><section class='L1'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 2 of 4</h1><div class='uline'></div><div class='rows'><div class='card'>🧥 You have $5. A Hoodie is $15. Do you have enough?</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><section class='L1'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 3 of 4</h1><div class='uline'></div><div class='rows'><div class='card'>🛒 You have $10. Milk ($3) + Bread ($2) = $5 total. Do you have enough?</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><section class='L1'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 4 of 4</h1><div class='uline'></div><div class='rows'><div class='card'>🎧 You have $10. Headphones are $12. Do you have enough?</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><section class='L1'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Do I Have Enough?</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADUUlEQVR4nO2cW4rjOhCGvzo25FGGXkCWouxgljT0zuyl9AIG5MeAzX8eJNnuaRgSmDnj6FQ9OL7kAwtZdbdNPCfrP08C4MS5CDRue0oAdJISKEsCjWGpfwrLOcfhxFNEkCQtMA31EZiuEsxmUKc7PwHjicfhxKNSFnFY0EhXNH3M89uJqAWilvwwaPR13hgR7kZMnTTOPcBqTHYR0/A378qJP0jEj4v0fr0bAHajEzEdTf7fuCsnfjeBxmrPs1GPWsg2fgzlXN3kc+cchxNPEbOZmfXFh3sfQCNrXuxZrU8DmJmZ3U48DicelJ54iNA7ET8uynsAFtPKfojH5w0QR91eHPXqsh/CtFSj9yjX7S9P1NSLtK3kLptyYmLbdGXt+5w3QCClorjLYj8kYZasBfJxce58zl+eyJN8UOtKnQ5rP9aJ11gUwDnH4cTj0sPcQ9RqgrUXgBF+9Jq+JTQNScDaE9Pbf3ZXTvxJYtPenarZ3iSonqt7ktvz1yeq4q5J97rZczJH587teSvEanaroXnNs64GdGIaVqtufM7TnHccTjwo2W+PaTsRaiFNqlXzWB161+0tEMWeZ5f9U930YM/j9lh4fN4EEdNqTMNq2YNnvhSnLSv4bN7vWdXrfTjtOJx4WEpHVJC+br74cB6ft0B8qpZWPb63yOTumK0pzu15C8QhBVemO/voBwPOfsHnvAWih5CoKbgckuUrmoZuATpZCd0uMsKPc47DiSek1Ei3LPu4X9qMejnn9rwNYvPhtr7XUAote0Yu/zF6b1QjxCE+36qltTMuddrb47YQ/pzjcOJx6fPPZADzmwBkhCSm693E/CaL49oDa4/b8waIQ11tT7aWmno4FNK3cN3X+csTNe5O7BZ7c+lqg9QunnttgDj0w2X3PE/yXlPPz0HZ+Jy3QUxWJDtt09CJ+GH2aYmXdnfPt7dA5JwM2UFjNeK4mkBY9uEAI9R2d8JJx+HEE3J4L1U1VisRGp9fVXMfrhGi/+lYsKKScQXL5+YBMV/E9M1jtfaI/N7xbFY/NrHUTxCEBbu9zDic+CVRPiZSeyZ6zK4LTNcFcufj3MNkPf6diUaIw3upnez7Vj8HsBsA4W72vdj4047DiQfF/LtR/zviXxP6zoRqv9k8AAAAAElFTkSuQmCC'><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play together on the big screen or Chromebooks.</div><div class='ln'>Tap 🔈 Read. Say your answer and WHY before tapping!</div><div class='url'>https://ferndaleinclusion.com/games/transitions-unit5-do-i-have-enough-L1.html</div></div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><section class='L1'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Apply</span></div><h1 class=''>Money Skills Packet · Page 8 (Do I Have Enough?)</h1><div class='uline'></div><div class='rows'><div class='card'>✍️ Write your name on the line.</div><div class='card'>✏️ Complete the prompts on printables p2.</div><div class='card'>🙋 Staff can read aloud or scribe.</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><section class='L1'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>✅</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Wrap-Up</span></div><h1 class=''>Wrap-Up &amp; Exit Ticket</h1><div class='uline'></div><div class='rows'><div class='card'>💬 “I have $___ and it costs $___ — YES, I have enough!” · “Not enough yet—I can save!”</div><div class='card'>➡️ Next: Mon 5/3: Unit 5 Week 5 — Cash Transactions: Pay at the Counter!</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 1</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

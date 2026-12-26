@@ -1,0 +1,117 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Mapping Walking Routes: Reading a Simple Map</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#1c2f4f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf8f1;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde9a9}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#cfe8e4;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#1c2f4f;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#2f9e97;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#2f9e97;
+  box-shadow:0 10px 0 #1c2f4f;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#2f9e97}
+.pill{display:inline-block;background:#ffc82e;color:#1c2f4f;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#2f9e97;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#2f9e97;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde9a9;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#2f9e97;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#2f9e97;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#1c2f4f}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#2f9e97;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#2f9e97;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#1c2f4f;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #2f9e97;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #1c2f4f;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#2f9e97;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#2f9e97;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style></head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🗺️</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Transitions · Monday · Gold · 7th period</span></div><h1 class='big'>Mapping Walking Routes: Reading a Simple Map</h1><div class='uline'></div><div class='plabel'>TODAY'S PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'>11:00–11:10</span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Time Review</span><span class='tm'>11:10–11:15</span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Direct Instruction</span><span class='tm'>11:15–11:30</span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Guided Practice + Game</span><span class='tm'>11:30–12:05</span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'>12:05–12:20</span><span class='mn'>15 min</span></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Check-In &amp; Schedule</h1><div class='uline'></div><div class='rows'><div class='card'>Show 1–5 on your fingers for energy.</div><div class='card'>I can find the start, destination, landmarks, and route line on a simple walking map and explain what each map symbol means.</div><div class='card'>Warm-Up → Review → Learn → Practice → Game → Wrap-Up</div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Time Review</h1><div class='uline'></div><div class='rows'><div class='card'>💡 What do you do if you see white reverse lights on a parked car?</div><div class='card'>🛣️ If a road has no sidewalk, which way do you walk?</div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>⭐</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Parts of a Simple Walking Map 🗺️</h1><div class='uline'></div><div class='rows'><div class='card'>⭐ <b class='hl'>START:</b> Where your walk begins (often a green circle or star).</div><div class='card'>🏁 <b class='hl'>DESTINATION:</b> Where you want to go (often a flag or red pin).</div><div class='card'>🏫 <b class='hl'>LANDMARKS:</b> Places you pass that help you know where you are (library, office, gym, store).</div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>➡️</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Route Lines &amp; the Map Key 🔑</h1><div class='uline'></div><div class='rows'><div class='card'>➡️ <b class='hl'>ROUTE LINE:</b> The dotted or colored line that shows the path to walk.</div><div class='card'>🔑 <b class='hl'>MAP KEY (Legend):</b> A small box that tells what each symbol means.</div><div class='card'>🧭 <b class='hl'>Tip:</b> Trace the route with your finger from START to DESTINATION before you walk!</div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🗺️</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Our Week 3 Project Page 📒</h1><div class='uline'></div><div class='rows'><div class='card'>Today we build <b class='hl'>Page 5: Reading a Simple Walking Map</b>.</div><div class='card'>Wednesday (half day) we will <b class='hl'>plan and draw our own route</b> for Page 6!</div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Video</span></div><h1 class=''>🎬 Video: Community Places (0:21–1:43)</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeAQAAAADlUEq3AAACtUlEQVR4nO2bQW7cMAxFPysDWcpAD5CjKDfIkXI16Sg9QAB5OYCN3wUlWZ5VOuikLEAuBrb1FgQIUvqkRogv2/Hj6yzg8PfAYB5PJMkcd5DcASAQSZ8AIO5GfHb4YsyRJLmDrIFApMaNGUBbaKE14rPD9/AhIiuA8noTZhwCIFA+aiDKCqCIyPPdcPgheLm8BQpiIIBjIbBDUj2+ww2H/w68iTBvIiLyQpT1kH/ihsN/Ai8ANOkAIOyS6gpi+6npx7J+AonPdsPhh+EF2EamxU9hed0XlPebaPAAoK1HKz47PNsyEgzAtkAQAeiOiAWSKsa660GLMJhjU3wqGljRdEXiqQxVVxjx2eGLkRUAItkEYB0qP+5QRZ8U8QhahMGMQKTatX3Wz6Flo35rsTTis8MX0xxMNfD8aXmJtjBS0ojPDl9sJJgWy7bxRbb+GhDY0tRz0CTc9rxEaqBIshXVloijve05aBLWE2h/mtNvOtiQvg+ahfv0oYZeMbWodl2RZ86Izw5f4bIGorzeBIk3kY9fC4BNRNWE9twiibLa8dnhybqOD2whO+VD7Uyq8CpqFe6bXAU0eH3P66NfXfB90DBc5GWIhkP0tayB2iZ9AwBsy9PdcPhBuPdA66in5GiJskvBVmON+OzwxZoKPFsvaqGrid7e9nsyRuFpu7u/86S9UlX09J6MVXjckwk7gKO9lvcdKKuO7IXY1ie74fDD8DQfBKIWy5F5Y0HbbZ6DFuHp/DJtfFnvzgCTPPSTjE34rm82ghcmlT/ucRvx2eE7eOh4VYHajjlE3vrdX9WD3lWzCWOUyKYrcm+E9pQE0EdMRnx2+GKXCOLsgU7De5/RW4bvI9jHhReB34f3Rnx2+GIXHd8jmMagPveZoUfQKDyfRXM8gxfYr4qOK1AeQZOw+H94/3P4N4tFZmR3ii+dAAAAAElFTkSuQmCC'><div class='qcap'>Watch video</div></div><div class='info'><div class='ln'>Length: 6:47 · play 0:21–1:43</div><div class='ln'>Play the library (0:21) and post office (1:43) place segments before marking places on the map. Stop before 1:43 ends if the next segment starts.</div><div class='ln'>Watch for 1 idea you can share after!</div><div class='url'>https://www.youtube.com/watch?v=Wpbu4I1_eNA&amp;t=21s</div></div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 1 of 5</h1><div class='uline'></div><div class='rows'><div class='card'>⭐ On a school map, a green star is labeled “You are here.” What does the star show?</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 2 of 5</h1><div class='uline'></div><div class='rows'><div class='card'>🏁 A red flag is drawn on the library. What does the flag show?</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 3 of 5</h1><div class='uline'></div><div class='rows'><div class='card'>🔑 You see a small box in the corner with symbols and words. What is it, and why is it helpful?</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 4 of 5</h1><div class='uline'></div><div class='rows'><div class='card'>➡️ A dotted blue line goes from the classroom to the gym, passing the office. What does the dotted line show?</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 5 of 5</h1><div class='uline'></div><div class='rows'><div class='card'>🏫 Why are landmarks like the office or library helpful on a walking route?</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Reading a Walking Map!</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADO0lEQVR4nO2cXWrcMBCAv6kMeZQgB8hR5Bv0SCFHyg3so+QABe1jwGb6oB9rWwpZaFKvOvNg1j8fWIw1mj+tKLfJ/u1GAIw4F4Eu7Zeqaj6NCcCrqiZQ1a0+5LdzjsOIG0QXr6qqG7r4otqs/abuelDVxXQ+BrGLSGhXvGo+XYPLhl9mgFVEvvKtjPgyIpv1y4TM7MIqD6ov4V+/lRF/kZi63zHt6Cpu03UGwG0S0+M/eCsjPpPo13NNTomqSkxOdcFpFVvPByJ6v33x258PRUzn909MxC5CdyrxbULiW7H5EtOeb9RHLD6/e+IqVgOKWfdarHx+BFBNQFSb53dPTMA+EV8fVaICa3Dka1wCxNeAxPS4CbhNvuitjPhMosxfAF1wWmI1juVdy7WoG7aej0A023447y0L669ddpz57QMRMl9EZAZEnjZEwi75hgSnImEXeU5f/VZGfA6RJ3H13GqQTg7OXL4Bvj6i5sPdP5GVfKg7fwL4rffWi+SP4ZzjMOIWYn3akDlH4LvAZYKiX1XWp5qTiWm3GssQBF1oni2637KPXgLyVG4UU2C2/f6JEo3hi6NezXq/ikML4iwnMwZxmdCFXYBdygKefbhd6rR/F8CpvoTzjsOIj0q17c1bzwetfl3tmAGLzwch+vLZkYkpZdQjB4+t5+MQNUIrwTccUfmRce2id9P5/RN1nnNkXJuS4cp5t/h8EKI0MsfW5kzXH9HceK/Zebf1fATit9ndTH0x6621PVpv1CAER9vbYcK7TQy5caK2UNh6PgLREqu9lS9bWPSq5GL185GIkmmTOWdddskpmjU4lbnV2taQu6TOOw4jPiglIK+uWlnKj/U89a2xlnsdgaiZttoJc2xP7KrmS8vGm86HIFYpkqtpL8Ep8U2kFU8hZ94By7ePQEzgExyNrgAKiqwhKfAu4OtuRfxJx2HEDVI2qdR8e9m79EueBtojZtvvnpiuzvZJ15BQcCq5vz09bnAJKJcHZf3+45zjMOIG6ed5rayUhufUN7m3RrlzjsOIG+TXNvau7/WopFO3qVrudQziIiIiE6wBZPbvUpVM64d7F3ku+djTjsOID4rY/0b9d8RPg6kNNszmcGQAAAAASUVORK5CYII='><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play together on the big screen or Chromebooks.</div><div class='ln'>Tap 🔈 Read. Say your answer and WHY before tapping!</div><div class='url'>https://ferndaleinclusion.com/games/transitions-unit6-mapping-routes-L2.html</div></div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Apply</span></div><h1 class=''>Community Navigation Book · Page 5 (Reading a Simple Walking Map 🗺️)</h1><div class='uline'></div><div class='rows'><div class='card'>✍️ Write your name on the line.</div><div class='card'>✏️ Complete the prompts on printables p2.</div><div class='card'>🙋 Staff can read aloud or scribe.</div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>✅</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Wrap-Up</span></div><h1 class=''>Wrap-Up &amp; Exit Ticket</h1><div class='uline'></div><div class='rows'><div class='card'>💬 “The start is ___.” · “The destination is ___.” · “A landmark on my route is ___.”</div><div class='card'>➡️ Next: Wed 5/26 (⏱️ Half Day 9:22–10:08): Mapping Walking Routes — Plan &amp; Draw My Route! 🗺️✏️</div></div></div><div class='flabel'>Unit 6 · Community Navigation &amp; Mobility · Level 2</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

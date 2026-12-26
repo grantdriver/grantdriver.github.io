@@ -1,0 +1,117 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>What Workers Do: Tools, Places &amp; Job Tasks</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#0b1f4d;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf7ee;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde8a6}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#dbe5f5;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#0b1f4d;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#1d4fa3;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#1d4fa3;
+  box-shadow:0 10px 0 #0b1f4d;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#1d4fa3}
+.pill{display:inline-block;background:#ffc82e;color:#0b1f4d;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#1d4fa3;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#1d4fa3;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde8a6;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#1d4fa3;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#1d4fa3;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde8a6;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#0b1f4d}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#1d4fa3;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#1d4fa3;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#0b1f4d;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde8a6;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #1d4fa3;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #0b1f4d;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#1d4fa3;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#1d4fa3;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style></head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🛠️</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Transitions · Wednesday · Gold · 7th period</span></div><h1 class='big'>What Workers Do: Tools, Places &amp; Job Tasks</h1><div class='uline'></div><div class='plabel'>TODAY'S PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'>11:00–11:10</span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Time Review</span><span class='tm'>11:10–11:15</span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Direct Instruction</span><span class='tm'>11:15–11:30</span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Guided Practice + Game</span><span class='tm'>11:30–12:05</span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'>12:05–12:20</span><span class='mn'>15 min</span></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Check-In &amp; Schedule</h1><div class='uline'></div><div class='rows'><div class='card'>Show 1–5 on your fingers for energy.</div><div class='card'>I can match real jobs to their workplaces, tools, and daily tasks, and pick 2 classroom job tasks to try for my Passport.</div><div class='card'>Warm-Up → Review → Learn → Practice → Game → Wrap-Up</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Time Review</h1><div class='uline'></div><div class='rows'><div class='card'>Explain: What is the difference between a job and a career?</div><div class='card'>Apply: Name 1 school job and 1 community job you wrote on Page 2.</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🛠️</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Every Job Has 3 Parts 🧩</h1><div class='uline'></div><div class='rows'><div class='card'>1. <b class='hl'>Workplace</b> (where: indoor/outdoor, quiet/busy, standing/sitting)</div><div class='card'>2. <b class='hl'>Tools</b> (what you use: cart, broom, apron, checklist, scanner)</div><div class='card'>3. <b class='hl'>Tasks</b> (what you do step-by-step every shift)</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>👀</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Check the Environment! 🌡️</h1><div class='uline'></div><div class='rows'><div class='card'>Ask yourself: Do I prefer <b class='hl'>quiet</b> or <b class='hl'>busy</b>?</div><div class='card'>Do I like <b class='hl'>moving around</b> or <b class='hl'>sitting at a desk</b>?</div><div class='card'>Knowing your comfort zone helps you pick a good-fit job!</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>✅</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Safe Tool Use at Work 🧤</h1><div class='uline'></div><div class='rows'><div class='card'>Use each tool ONLY for its real job.</div><div class='card'>Ask staff if you are unsure how a tool works.</div><div class='card'>Clean and put tools back when your task is done!</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🛂</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Job Try-Out Passport · Page 3</h1><div class='uline'></div><div class='rows'><div class='card'>Pick 2 classroom or school job tasks to try out in Units 4 Wk 5–6.</div><div class='card'>List the workplace, tools, and 2 main steps for each!</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Video</span></div><h1 class=''>🎬 Video: Hospitality and Tourism</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeAQAAAADlUEq3AAACqElEQVR4nO2bwYrcMAyGf9WBHhPoA8yjeN6s7Js5D1Rwjgsxfw+SnWT2st12BhXkQ/BkvoNA/JZkKUJ8erVvn2eBgF8Dg2XsSBKYd5DcASARWXcAMO9ObA74AZ5Jc9kmAiBR7jDX6oMkWTzZHPAFbiKyAFiXROTazI0/axOsC4BVRJ5vRsBfgqeH31yXSgBtIra0C+aXmBHwv4FnO0pF5Dux3t6FrK83I+A/gScAiQAaADSVJLH9gOTaIJh/AZnPNiPgv4FVdHacssw7VH5vi2UyIiIid082BzzWNARmK9cGAIkCTJBcMf6PetAjbKIDgCPmkbWXgqMeJBn1oGM410Sstx3IFcC69ELC/gXk7s3mgHWRdchv5jgxk1b5LDOpMs2hQZcwzFFIVCHmmnhyaK6JevEWHvQJP8Y8C4tXNRYkssS9qEt4ZDKJ0LNThWiuVeeZJMODHmGNdJZyztab0NvugiM/VZk6sTngy+qiS0QmVX7IJM8pDqKacAv3bBNQv+lLPUVHimNceNAjfIqDJrqRzuTaGd2FB13CoxTcTYP2MPkdffuIg27h9bZbMLQefRPt9QJN5L5NALbp6WYE/EW4T8eM3VEZnquJxDhFncJ9Eqb2erDg2PWwqHMy4UGXsGYtOul0lZ8mpHrdZuJ0YnPAl9U92JMYld/McUVzSnac2BzwR1hkacI3EbHbmW0CMt91iE1k0dPWlc0B2+KxCoDejEiX+zXdhQY9wteZ7aMtkfoU8LwfodKJzQE/wGNme5UJLJsIcm0i956V6qG6Lo5sDvhY44gcd2mJp95EUSp6E27hRw+OiYpT08J8GXHQJXzxIDCG0/psBfq7iINOYesu2dXL8c1Z7w8WHB8whQc9wudctADWSdJxp5Gaxp2MY1jiG97/HP4NQPRNj3daGpoAAAAASUVORK5CYII='><div class='qcap'>Watch video</div></div><div class='info'><div class='ln'>Length: 3:58 · full</div><div class='ln'>Shows real workplaces, daily tasks, and tools inside one popular Career Cluster (Hospitality &amp; Tourism).</div><div class='ln'>Watch for 1 idea you can share after!</div><div class='url'>https://www.youtube.com/watch?v=yWZTdZqQlLE</div></div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 1 of 6</h1><div class='uline'></div><div class='rows'><div class='card'>🍳 Café Server / Prep: Workplace = kitchen/café (busy, indoor). Tools = apron, tray, cloth. Tasks = wipe tables, refill napkins.</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 2 of 6</h1><div class='uline'></div><div class='rows'><div class='card'>📚 Library Clerk: Workplace = library (quiet, indoor). Tools = book cart, scanner. Tasks = sort &amp; shelve books.</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 3 of 6</h1><div class='uline'></div><div class='rows'><div class='card'>🌱 Nursery Helper: Workplace = greenhouse/yard (outdoor, active). Tools = gloves, watering can. Tasks = water &amp; pot plants.</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 4 of 6</h1><div class='uline'></div><div class='rows'><div class='card'>🛒 Stock Clerk: Workplace = store aisles (indoor, standing). Tools = box cutter (staff), cart, checklist. Tasks = stock &amp; face items.</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 5 of 6</h1><div class='uline'></div><div class='rows'><div class='card'>🧹 Custodian Helper: Workplace = hallways/rooms (moving). Tools = broom, spray bottle, gloves. Tasks = sweep &amp; empty trash.</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 6 of 6</h1><div class='uline'></div><div class='rows'><div class='card'>💻 Office / Tech Aide: Workplace = office/lab (quiet, indoor). Tools = stapler, shredder, cables. Tasks = collate packets, plug in devices.</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Tools, Places &amp; Job Tasks</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADLUlEQVR4nO2cQa6jMAyGfw9IXaY36FHC1XqzcJQeYKSwrAT6ZxEbwpvFlEXfoxl7gXhPfBKRSez8dirEMVt+HQQAJ85FgKm660hmgCnMAAKJSJLkbA+F+ZzjcOIQEVavhhkyBBKYepAPEYxXfbD4Pp14HE68ajanZ+gUR1d9AkwASNpd8nneFjHeSMS8CDBdiJg7ygBAhp98KyfeScSHiAyBlCE8BYBF+3WB/4m3cuIdhGZuJWnDJMXdVShPABBJfudbOfFGYhIRkR4Yr4vwfpvB+xVgwiJA0JRdRERkOPE4nHjResRthz5dSsqO+LgQMYMAuvUCwPfnDRCat8cMXb0jSaZAkrkjImcgckb50/fnDRBlcwago0bsQOqKHkoA10fM++cchxOHiPAUvUwi5KMHYu7INInF8zADo/RwTaYFAraEkzvF1Twd8yrboKgz5xyHEwdMfZ6h/uV2MfVNHQ/A43kLhOnoFrstnpO6wIe1vALP4dog6omdwgxL2QEA6nNy9b7ncA0QtlcrRTNd5b98Bxbe6fO8CaK4ttqfV9W03NFq6ps86z5vgujI+02l9m1Zx3h7igxhhgxYBCbGnXccTrxopVZelLYqm+u4Nkl43t4YsYZtlV1NZ7WUjvYxIKoUe85xOHHAVEeHOX7rmClRvLTCqTzrfTItELY5Mx3O9mX7TfqWyPk8/3wCW/lMqy1WUtumuK7t2gF7znE4ccA0YmedyeWf5RMo87xqeXW9vQnC8va8eX9/l7F+AqXucs5xOHHAuFkKNp0TYAXVr0K8+/zjiVVug0msAKyM2rHK8Oh7tUaI6pxSSc/LZK8L5mtk97paG8SquliTRNUzUcxWgSLEu8/bIFbBBQDT1KOcV0vbUxboZTjzOJx4lRhFTXudw1MwXk2b05LLIt/8Vk68j+iBkAFg6YHwW0prOwBIJCDaIbk1uXt/+8cTf59L3SoredcU53p7i8R4myEDYJcwQ4bpUg6nMum5xfOPw4l/WDXPtTdqv2HbHWxw7bUVwhqfdIdm+VopmJcjDoBos8yJx+HEi7b7PRlU+ot1Suy6IV2TaYAQ/92o/474AytIB8NxBiGHAAAAAElFTkSuQmCC'><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play together on the big screen or Chromebooks.</div><div class='ln'>Tap 🔈 Read. Say your answer and WHY before tapping!</div><div class='url'>https://ferndaleinclusion.com/games/transitions-unit4-what-workers-do-L2.html</div></div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Apply</span></div><h1 class=''>Job Try-Out Passport · Page 3: My Workplace &amp; Tools Plan</h1><div class='uline'></div><div class='rows'><div class='card'>✍️ Write your name on the line.</div><div class='card'>✏️ Complete the prompts on printables p2.</div><div class='card'>🙋 Staff can read aloud or scribe.</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>✅</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Wrap-Up</span></div><h1 class=''>Wrap-Up &amp; Exit Ticket</h1><div class='uline'></div><div class='rows'><div class='card'>💬 “I work best in a ___ space.” · “For ___, I need ___ (tool) to ___ (task).”</div><div class='card'>➡️ Next: Fri 2/26: Friday cooking lab / outing (Grant handles). Next core lesson: Tue 3/2 (Unit 4 Wk 3: Work Soft Skills) 🤝.</div></div></div><div class='flabel'>Unit 4 · Employment &amp; Career Exploration · Level 2</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>

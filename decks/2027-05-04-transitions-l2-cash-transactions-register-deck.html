@@ -1,0 +1,117 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="cycle-view">@media screen{html{background:#e6ebf3}body{background:#e6ebf3!important;padding:10px 0 20px!important}body>section{margin-left:auto!important;margin-right:auto!important;box-shadow:0 2px 10px rgba(0,0,0,.18);margin-bottom:14px!important}}</style>
+<meta charset='utf-8'><title>Cash Transactions &amp; Checking Change!</title><style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Poppins','Nunito','Noto Color Emoji',sans-serif;color:#1c2f4f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.em,.ic{font-family:'Noto Color Emoji',sans-serif;font-weight:400}
+section{position:relative;width:13.333in;height:7.5in;overflow:hidden;background:#fbf8f1;page-break-after:always;break-after:page}
+section:last-child{page-break-after:auto;break-after:auto}
+.blob{position:absolute;z-index:0}
+.b-gold{right:-170px;top:-270px;width:620px;height:620px;border-radius:50%;background:#fde9a9}
+.b-gold.v2{right:-210px;top:-200px;width:560px;height:560px}
+.b-blue{left:-40px;bottom:0;width:320px;height:250px;background:#cfe8e4;border-radius:160px 170px 0 0}
+.b-blue.v2{width:280px;height:300px;border-radius:140px 150px 0 0}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:#1c2f4f;z-index:3}
+.band:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30%;background:#ffc82e}
+.flabel{position:absolute;right:62px;bottom:36px;font-size:19px;font-weight:600;color:#2f9e97;z-index:3}
+.circle{position:absolute;right:92px;top:58px;width:250px;height:250px;border-radius:50%;background:#2f9e97;
+  box-shadow:0 10px 0 #1c2f4f;display:flex;align-items:center;justify-content:center;z-index:2}
+.circle .ic{font-size:150px;line-height:1}
+.circle.m2 .ic{font-size:100px}.circle.m3 .ic{font-size:72px}
+.body{position:absolute;left:76px;top:50px;right:76px;bottom:84px;z-index:1;overflow:hidden;
+  display:flex;flex-direction:column;font-size:var(--fs);font-weight:500;line-height:1.3}
+.body.wc{right:390px}
+.L1{--fs:42px}.L2{--fs:36px}
+h1{font-size:1.78em;font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.big{font-size:2.55em;line-height:1.05}
+.uline{width:110px;height:7px;border-radius:4px;background:#f2b705;margin:.42em 0 .62em}
+.uline.blue{background:#2f9e97}
+.pill{display:inline-block;background:#ffc82e;color:#1c2f4f;font-weight:700;font-size:.6em;
+  padding:.3em 1em;border-radius:999px;line-height:1.25;white-space:nowrap}
+.pill.blue{background:#2f9e97;color:#fff}
+.pill.white{background:#fff;border:2px solid #f2b705}
+.tagrow{margin-bottom:.45em}
+.pills{display:flex;gap:.45em;flex-wrap:wrap;margin-top:.7em}
+.pills .pill{font-size:.72em}
+.hl{color:#2f9e97;font-weight:700}.hlg{color:#8a6500;font-weight:700}
+.card{background:#fff;border:2px solid #cfdcf0;border-radius:20px;box-shadow:0 6px 18px rgba(11,31,77,.08);padding:.55em .8em}
+.card.gold{border-color:#f5d36a}
+.lines .ln{margin:.32em 0;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:.38em}
+.rows .card{padding:.42em .75em;font-weight:600;line-height:1.28}
+.rows .card.first{background:#fde9a9;border-color:#f5d36a}
+.steps{display:flex;flex-direction:column;gap:.42em}
+.steps .st{display:flex;gap:.45em;font-weight:600;align-items:baseline}
+.steps .n{color:#2f9e97;font-weight:800;min-width:1.25em}
+.note{font-size:.66em;font-weight:600;color:#2f9e97;margin-top:.7em}
+.note.muted{color:#4a5876}
+.split{display:flex;gap:1.1em;align-items:flex-start}
+.split>.main{flex:1.25}.split>.side{flex:1}
+.side.card{border-color:#f5d36a;border-width:3px}
+.side h3,.card h3{margin:0 0 .3em;font-size:.84em;font-weight:700}
+.side .ln{font-size:.78em;margin:.22em 0;font-weight:500}
+.two{display:flex;gap:.8em;align-items:stretch}
+.two>.card{flex:1}
+.two .bigic{font-size:2.6em;line-height:1.1;margin:.15em 0}
+.two>.card{padding:.7em .9em}.two h3{font-size:1em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em .9em;flex:1;max-height:430px}
+.grid2 .card{display:flex;gap:.6em;align-items:center;padding:.6em .8em}
+.mini{flex:none;width:3.2em;height:3.2em;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.mini .ic{font-size:1.8em;line-height:1}
+.grid2 h3{margin:0;font-size:1.08em;font-weight:700;color:#1c2f4f}
+.grid2 .sub{font-size:.86em;font-weight:500;color:#33415f}
+/* agenda */
+.plabel{font-size:.62em;font-weight:700;letter-spacing:.12em;color:#2f9e97;margin:.1em 0 .35em}
+.agenda{display:grid;grid-template-columns:auto auto auto auto;column-gap:.75em;row-gap:.22em;align-items:center;font-size:.84em;width:max-content}
+.agenda .ic{font-size:.95em}.agenda .lb{font-weight:600}
+.agenda .tm{font-weight:700;color:#2f9e97;padding-left:1.2em}
+.agenda .mn{font-weight:500;color:#4a5876}
+.agenda .mn span{background:#ffc82e;color:#1c2f4f;font-weight:700;border-radius:999px;padding:.08em .65em;font-size:.82em}
+/* vote */
+.votecard{flex:1;display:flex;align-items:center;gap:1em;padding:.7em 1.1em;border-width:3px}
+.votecard .vic{flex:none;width:200px;height:200px;border-radius:50%;background:#fde9a9;display:flex;align-items:center;justify-content:center}
+.votecard .vic .ic{font-size:120px;line-height:1}
+.votecard .q{font-size:1.45em;font-weight:700;line-height:1.22}
+.vote{display:flex;align-items:center;gap:.55em;margin-top:.7em;flex-wrap:wrap;row-gap:.5em}
+.vote .vl{font-weight:800;font-size:1.05em;margin-right:.2em}
+.vbtn{background:#fff;border:3px solid #2f9e97;border-radius:999px;padding:.22em .9em;font-weight:700;font-size:.95em;box-shadow:0 4px 0 #1c2f4f;white-space:nowrap}
+.vbtn:nth-child(3){border-color:#f2b705}
+/* answer */
+.ans{flex:1;display:flex;align-items:center;gap:1.2em;border-radius:28px;padding:.8em 1.3em;border:4px solid}
+.ans .acirc{flex:none;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ans .acirc .ic{font-size:150px;line-height:1}
+.ans h1{font-size:3.1em}
+.ans .why{font-size:1.25em;font-weight:600;margin-top:.3em;line-height:1.25}
+/* recap */
+.cols{display:flex;gap:.7em;align-items:stretch;flex:1;min-height:0}
+.cols .col{flex:1;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cols .ch{padding:.38em .7em;font-weight:700;font-size:.95em}
+.cols .ci{padding:.3em .7em;font-size:.8em;font-weight:600;line-height:1.28;border-top:2px dashed #e1e7f2}
+.cols .ci:first-of-type{border-top:0}
+/* video */
+.vid{display:flex;gap:1.2em;align-items:center;flex:1}
+.vid .qr{flex:none;padding:16px;border-width:3px;border-color:#f5d36a}
+.vid .qr img{width:330px;height:330px;display:block}
+.vid .qcap{text-align:center;font-size:.58em;font-weight:700;color:#2f9e97;margin-top:.3em}
+.vid .info .ln{margin:.25em 0;font-weight:600}
+.vid .url{font-size:.6em;font-weight:600;color:#2f9e97;margin-top:.6em;word-break:break-all}
+/* closing */
+.closecard{border-color:#f5d36a;border-width:3px;padding:.6em .9em}
+.closecard .ln{font-weight:700;margin:.3em 0}
+</style></head><body><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🏪</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Transitions · Tuesday · Gold · 7th period</span></div><h1 class='big'>Cash Transactions &amp; Checking Change!</h1><div class='uline'></div><div class='plabel'>TODAY'S PLAN</div><div class='agenda'><span class='ic'>☀️</span><span class='lb'>Warm-Up</span><span class='tm'>11:00–11:10</span><span class='mn'>10 min</span><span class='ic'>🔁</span><span class='lb'>Last Time Review</span><span class='tm'>11:10–11:15</span><span class='mn'>5 min</span><span class='ic'>📣</span><span class='lb'>Direct Instruction</span><span class='tm'>11:15–11:30</span><span class='mn'>15 min</span><span class='ic'>🧩</span><span class='lb'>Guided Practice + Game</span><span class='tm'>11:30–12:05</span><span class='mn'>35 min</span><span class='ic'>🗂️</span><span class='lb'>Wrap-Up</span><span class='tm'>12:05–12:20</span><span class='mn'>15 min</span></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>📋</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Warm-Up</span></div><h1 class=''>Check-In &amp; Schedule</h1><div class='uline'></div><div class='rows'><div class='card'>Show 1–5 on your fingers for energy.</div><div class='card'>I can add 2–3 item prices, pay with cash, calculate exact change, and troubleshoot common self-checkout issues.</div><div class='card'>Warm-Up → Review → Learn → Practice → Game → Wrap-Up</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🔁</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Review</span></div><h1 class=''>Last Time Review</h1><div class='uline'></div><div class='rows'><div class='card'>🧾 If a receipt double-charges you for a drink, what should you do?</div><div class='card'>💵 If your total is $14.50 and you pay with $20.00, what is your change?</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🏪</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Regular Checkout vs. Self-Checkout 🏪</h1><div class='uline'></div><div class='rows'><div class='card'>🧑‍💼 <b class='hl'>Cashier Lane:</b> Cashier scans, tells you total, hands back change &amp; receipt.</div><div class='card'>🖥️ <b class='hl'>Self-Checkout:</b> Scan barcode → place in bag → tap <b class='hl'>Pay → Cash</b> → feed bills flat → take change &amp; receipt!</div><div class='card'>🆘 <b class='hl'>Stuck or double-scanned?</b> Tap <b class='hl'>“Call Attendant”</b> calmly—never panic or walk away!</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🧮</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>3-Step Cash Register Check 🧮</h1><div class='uline'></div><div class='rows'><div class='card'>1️⃣ Add items: Milk ($3.50) + Eggs ($4.00) + Bread ($2.50) = <b class='hl'>$10.00</b>.</div><div class='card'>2️⃣ Pick bills that cover total ($10.00 exact, or $20.00 bill).</div><div class='card'>3️⃣ Check change: <b class='hl'>Paid − Total = Change</b> ($20.00 − $10.00 = <b class='hl'>$10.00</b>).</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🏆</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Learn</span></div><h1 class=''>Preview: Thu 5/6 Unit 5 Showcase 🏆</h1><div class='uline'></div><div class='rows'><div class='card'>On Thursday, we present our <b class='hl'>$30 Purchase List &amp; Budget Plan</b> and run a live <b class='hl'>Mock Cash Checkout</b>!</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='body'><div class='tagrow'><span class='pill'>Video</span></div><h1 class=''>🎬 Video: Self-Checkout at the Grocery Store (Life Skills)</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeAQAAAADlUEq3AAACjUlEQVR4nO2bTW7jMAyFH0cGZinfoEdRbhb0ZvZR5gbKMoCNNwtRf20XnWASsAC5CJzoWxAgaPJRjBDftvPX91nA4dfA4NaemAOBeIDkAQCBSOUJAOJhxGeHP8CR1JDFuwAIlAs0tOWDJLlZ8tnhCT5FZAWwywKkfGoYr/kU7OVA5PluOPwQvEzfwoF9zQRwLsQtHIL4Ejcc/j9wvAvSHxER+U3sb3ch8+vdcPhf4cAeKLkAIDMg1wyU12si+Xw3HH4IHnvRLR5ffqh5L2oSXpC+VISBAiyQlNHOXQ9ahIcs66/SogwTD3Q9SNJz0DCccmBRDikD2NcqJPS0VERbPjtcjOQ0hFELReWrrI8lG4347PBk2rCUCRqJlFtrGkmk3Jod72RMwho8RM1BLYuRNRvLUzkw4rPDkw0hSxlaEVPWdqbORQ94DhqFwa1NthP7jJs1eLmCXgdtwiVGVT60RCRZDwBNSY+gSVhzcAP68KyHDND+1OugWbhKhVzlQ9EQ5bfKlIbUI2gSnipdbWKQqAqj39t7HbQLx2NYsCi2r4EATpELAOC2PN8Nhx+DNdW2Fsaeg0VNVD3oasIoXNVE1oalVr8wqIlWG4347PBkmn6cbgU5yXqVGV4HTcIlB2uM6ly0vTtHWe85aBY+Bft6Ct9FRNuZ2wIk3gWArlr4tqFRWJdBy0ZoU4bDtDvWA89Bm/Dnne1ioU1Ij14qjfjs8Ae4Tbb3t7vofC2fIpc6UCsv1X015LPD3dorcpqltbuJrVDBe9GfAQfWm8JTkHKgXHPV+++egybhKQcx3kj0AqkjGs9Bk/Bww1tXm1TC69Ugh9Aa8dnhycadbfQr3d6Lsm+OGvHZ4dHE/8P7w+G/LaZEHynXUccAAAAASUVORK5CYII='><div class='qcap'>Watch video</div></div><div class='info'><div class='ln'>Length: 2:03</div><div class='ln'>Compares regular cashier checkout vs. self-checkout, cash slots, and receipts.</div><div class='ln'>Watch for 1 idea you can share after!</div><div class='url'>https://www.youtube.com/watch?v=kqrXDbo58qM</div></div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 1 of 4</h1><div class='uline'></div><div class='rows'><div class='card'>🏪 Eagle Corner Store: Milk ($3.50) + Eggs ($4.00) + Bread ($2.50). What is the total, and what is your change from $20.00?</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 2 of 4</h1><div class='uline'></div><div class='rows'><div class='card'>☕ Cascade Café: Wrap ($7.25) + Chips ($2.00) + Water ($1.50). Total and exact change from $15.00 ($10 + $5)?</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 3 of 4</h1><div class='uline'></div><div class='rows'><div class='card'>🧼 Eagle Corner Store: Toothpaste ($3.75) + Soap ($2.50) + Tissues ($2.25). Total and change from $10.00?</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>🃏</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Practice</span></div><h1 class=''>Card 4 of 4</h1><div class='uline'></div><div class='rows'><div class='card'>🖥️ Self-Checkout Problem: The scanner beeps twice on 1 box of pasta ($2.00), showing $4.00 on screen. What do you do?</div><div class='card'>💬 Talk: What do you notice? What is the best step?</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='body'><div class='tagrow'><span class='pill'>Game</span></div><h1 class=''>🎮 Game: Cash Register Change Check!</h1><div class='uline'></div><div class='vid'><div class='card qr'><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAGGAQAAAABX+xtIAAADG0lEQVR4nO2cTY6cMBCF3wst9RJukKOYG+RI0dwMjpIDRILlSFgvi7Kxmdk0UXqGcaoWiBb9SZTc9etyUzgn8dtJAHDiWgQ0He409ZLdSRukpZOkLX+p366phxOniF5pVYMkAJEI2oCZNwD9KzEPgCT7MVxWDyceFU39BqDf8h0ATeiEsMDsPD1NX76mHk78HRF+3c2tIyyRADpxRCTC8olv5cS/Jm5vPhPoNsw/BGCNFFbgmOZdUw8nToglbVL27RbUizNHyuFSPHff3gSxkiSTwetliEy5vAX6lMORJDleWA8nHhUdxUw82zRycle+4HbeADEPkQAiOa6kJnQiScvhLIMHAI6IxDxcVg8nHpbccOkkLal009RLQF5uE0vePZ43Qaw3IOiVQLXSkRbPwwIgaINevntPpg1ij917wC5NmL1Bl9L4zuN5EwTerCpClb5J+bIBYem8VmuCuGH+8RvCeheDIjUTAHAXP/GtnHgmkazbKrQFFrutMROWLl+Unrqdt0DkRB2dyh6L+fHSfbPC3Ty/r3kLxHoDfy6RxaYBABwBlBbc/uCyejjxqFiiboa9AEiVeqdD6Qavz9siIlMzznx7JMd8l1L2vW0zXVkPJx6UZNNIhr231VHF89SA9fq8DaJK3/Lsm/YiPV2ysctzuCYIHBZ5b7X3yZnnoA7fP2+HyD3VJX8OS0nacn2+V+++5i0QVX1eRmSqS1B+6vG8FaLMMKOMOuaZ99q37+7/mno4cYqwvVTlvD078yyliPvQt3LiicQ8RJJDJLDSZt+A9a5q/xzrDXoZPvKtnHgeUe2fm53vd1U7ptp38Xj+9YlqXw22i2Lb5Hn1zembeA7XBlHPvabuTL3Ixfb3wv2aejhxhpiZBOhfbfg1759jP8UUbYLC++0tEPU5Fi31CeQ34T27erfzJohIcgCAfgNHO5kIaEIkR6SEnuMHv5UTzyLqs8jJzvNgTGrRdDnQw7zANfVw4oS8O3+eXDhQ0vh6/tnX/MsTh3iea/G811ZOtMDn29shjv8nsx9W6t+fVvR+eysE/X+j/jviD0ppErJtIQ/rAAAAAElFTkSuQmCC'><div class='qcap'>Scan to play</div></div><div class='info'><div class='ln'>Play together on the big screen or Chromebooks.</div><div class='ln'>Tap 🔈 Read. Say your answer and WHY before tapping!</div><div class='url'>https://ferndaleinclusion.com/games/transitions-unit5-register-change-L2.html</div></div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold'></div><div class='blob b-blue'></div><div class='circle'><span class='ic'>📒</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Apply</span></div><h1 class=''>Money Skills Packet · Page 9 (Cash Register Practice)</h1><div class='uline'></div><div class='rows'><div class='card'>✍️ Write your name on the line.</div><div class='card'>✏️ Complete the prompts on printables p2.</div><div class='card'>🙋 Staff can read aloud or scribe.</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><section class='L2'><div class='blob b-gold v2'></div><div class='blob b-blue v2'></div><div class='circle'><span class='ic'>✅</span></div><div class='body wc'><div class='tagrow'><span class='pill'>Wrap-Up</span></div><h1 class=''>Wrap-Up &amp; Exit Ticket</h1><div class='uline'></div><div class='rows'><div class='card'>💬 “My 3 items total $___, so my exact change from $___ is $___.” · “If self-checkout glitches, I tap Call Attendant.”</div><div class='card'>➡️ Next: Thu 5/6: 🏆 Unit 5 Showcase — Purchase List, $30 Budget Plan &amp; Live Cash Checkout!</div></div></div><div class='flabel'>Unit 5 · Financial Literacy &amp; Money · Level 2</div><div class='band'></div></section><script>
+(function(){
+ var out=[];
+ document.querySelectorAll('section').forEach(function(s,i){
+   var b=s.querySelector('.body'); if(!b) return;
+   var fs=parseFloat(getComputedStyle(b).fontSize), start=fs, n=0;
+   function over(){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}
+   while(over() && n<40 && fs>start*0.72){fs-=1;b.style.fontSize=fs+'px';n++;}
+   out.push({slide:i+1,start:start,final:fs,overflow:over()});
+ });
+ var d=document.createElement('script');d.type='application/json';d.id='fitreport';
+ d.textContent=JSON.stringify(out);document.body.appendChild(d);
+})();
+</script><script id="cycle-fit">(function(){var W=1280,H=720;function fit(){var vw=document.documentElement.clientWidth;var sc=Math.min(1,(vw-16)/W);var secs=document.querySelectorAll("body>section");for(var i=0;i<secs.length;i++){var el=secs[i];if(sc<1){el.style.transformOrigin="top left";el.style.transform="scale("+sc+")";el.style.marginLeft=((vw-16-W*sc)/2+8)+"px";el.style.marginRight="0";el.style.setProperty("margin-bottom",(14-(H*(1-sc)))+"px","important");}else{el.style.transform="";el.style.marginLeft="";el.style.marginBottom="";}}}fit();window.addEventListener("resize",fit);window.addEventListener("load",fit);})();</script>
+</body></html>
